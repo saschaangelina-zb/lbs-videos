@@ -86,8 +86,9 @@ if r.returncode: print(r.stderr[-2000:], file=sys.stderr); sys.exit(1)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
                 "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", final], check=True)
 os.remove(raw)
-hint = T["hint"].capitalize() if T["hint"].isupper() else T["hint"]
-hint = ". ".join(s.strip().capitalize() for s in hint.split(".") if s.strip()) + ("." if not hint.endswith(("?", "!")) else "")
+import re
+hint = " ".join(x[:1].upper() + x[1:] for x in re.split(r"(?<=[.?!])\s+", T["hint"].strip().lower()))
+if not hint.endswith((".", "?", "!")): hint += "."
 caption = CAP[n_run % len(CAP)].format(hint=hint) + "\n" + T["tags"] + " #lastballstanding #marblerace #satisfying #fyp"
 yt_title = f"Who Wins? {T['title'].title()} 🏆 #shorts"
 entry = dict(date=str(today), slot=SLOT, theme=slug, file=f"videos/{name}.mp4", seed=seed, gg=gg,
