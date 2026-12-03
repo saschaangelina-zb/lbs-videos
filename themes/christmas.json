@@ -1,0 +1,46 @@
+{
+"slug": "christmas",
+"title": "CHRISTMAS EDITION",
+"hint": "WHO SAVES CHRISTMAS?",
+"next": "What should battle next?",
+"tags": "#christmas #xmas #santa",
+"floaters": [
+"❄",
+"️",
+"⭐"
+],
+"items": [
+[
+"🎅",
+"Santa"
+],
+[
+"🦌",
+"Reindeer"
+],
+[
+"⛄",
+"Snowman"
+],
+[
+"🎄",
+"Tree"
+],
+[
+"🎁",
+"Gift"
+],
+[
+"🍪",
+"Cookie"
+],
+[
+"🔔",
+"Bell"
+],
+[
+"🧦",
+"Stocking"
+]
+]
+}

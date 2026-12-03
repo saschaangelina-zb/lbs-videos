@@ -1,0 +1,44 @@
+{
+"slug": "vehicles",
+"title": "VEHICLE EDITION",
+"hint": "FASTEST ONE WINS?",
+"next": "What should battle next?",
+"tags": "#cars #vehicles",
+"floaters": [
+"💨"
+],
+"items": [
+[
+"🚗",
+"Car"
+],
+[
+"🚀",
+"Rocket"
+],
+[
+"✈️",
+"Plane"
+],
+[
+"🚂",
+"Train"
+],
+[
+"🚁",
+"Helicopter"
+],
+[
+"🛸",
+"UFO"
+],
+[
+"🚢",
+"Ship"
+],
+[
+"🏍️",
+"Motorbike"
+]
+]
+}

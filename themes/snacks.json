@@ -1,0 +1,44 @@
+{
+"slug": "snacks",
+"title": "SNACK EDITION",
+"hint": "MOVIE NIGHT SNACK?",
+"next": "Which foods next?",
+"tags": "#snacks #food",
+"floaters": [
+"🍿"
+],
+"items": [
+[
+"🍿",
+"Popcorn"
+],
+[
+"🌭",
+"Hot Dog"
+],
+[
+"🥨",
+"Pretzel"
+],
+[
+"🧀",
+"Cheese"
+],
+[
+"🍟",
+"Fries"
+],
+[
+"🍫",
+"Chocolate"
+],
+[
+"🥜",
+"Peanuts"
+],
+[
+"🍪",
+"Cookie"
+]
+]
+}

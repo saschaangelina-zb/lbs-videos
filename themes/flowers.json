@@ -1,0 +1,44 @@
+{
+"slug": "flowers",
+"title": "FLOWER EDITION",
+"hint": "PRETTIEST ONE WINS.",
+"next": "What should battle next?",
+"tags": "#flowers #nature",
+"floaters": [
+"🌸"
+],
+"items": [
+[
+"🌹",
+"Rose"
+],
+[
+"🌻",
+"Sunflower"
+],
+[
+"🌷",
+"Tulip"
+],
+[
+"🌸",
+"Blossom"
+],
+[
+"🌵",
+"Cactus"
+],
+[
+"🍀",
+"Clover"
+],
+[
+"🌼",
+"Daisy"
+],
+[
+"🪷",
+"Lotus"
+]
+]
+}

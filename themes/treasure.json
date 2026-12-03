@@ -1,0 +1,44 @@
+{
+"slug": "treasure",
+"title": "TREASURE EDITION",
+"hint": "WHAT WOULD YOU TAKE?",
+"next": "What should battle next?",
+"tags": "#treasure #gold",
+"floaters": [
+"✨"
+],
+"items": [
+[
+"💎",
+"Diamond"
+],
+[
+"👑",
+"Crown"
+],
+[
+"🔮",
+"Crystal Ball"
+],
+[
+"🗝️",
+"Key"
+],
+[
+"💰",
+"Money"
+],
+[
+"🏆",
+"Trophy"
+],
+[
+"🎮",
+"Console"
+],
+[
+"🧸",
+"Teddy"
+]
+]
+}

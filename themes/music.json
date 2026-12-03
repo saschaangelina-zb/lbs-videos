@@ -1,0 +1,45 @@
+{
+"slug": "music",
+"title": "INSTRUMENT EDITION",
+"hint": "WHICH INSTRUMENT RULES?",
+"next": "What should battle next?",
+"tags": "#music #guitar #piano",
+"floaters": [
+"🎵",
+"🎶"
+],
+"items": [
+[
+"🎸",
+"Guitar"
+],
+[
+"🥁",
+"Drums"
+],
+[
+"🎹",
+"Piano"
+],
+[
+"🎺",
+"Trumpet"
+],
+[
+"🎻",
+"Violin"
+],
+[
+"🎷",
+"Sax"
+],
+[
+"🪗",
+"Accordion"
+],
+[
+"🎤",
+"Mic"
+]
+]
+}

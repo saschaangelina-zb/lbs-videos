@@ -1,0 +1,42 @@
+{
+"slug": "worldcup",
+"title": "WORLD CHAMPIONS EDITION",
+"hint": "8 WORLD CHAMPIONS. 1 WINS.",
+"next": "Which countries next?",
+"tags": "#worldcup #football #soccer",
+"floaters": [],
+"items": [
+[
+"BRA",
+"Brazil"
+],
+[
+"GER",
+"Germany"
+],
+[
+"ITA",
+"Italy"
+],
+[
+"ARG",
+"Argentina"
+],
+[
+"FRA",
+"France"
+],
+[
+"URU",
+"Uruguay"
+],
+[
+"ENG",
+"England"
+],
+[
+"ESP",
+"Spain"
+]
+]
+}

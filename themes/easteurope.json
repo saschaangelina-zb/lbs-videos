@@ -1,0 +1,34 @@
+{
+"slug": "easteurope",
+"title": "EASTERN EUROPE EDITION",
+"hint": "6 COUNTRIES. ONLY 1 SURVIVES.",
+"next": "Which countries next?",
+"tags": "#europe #countryballs",
+"floaters": [],
+"items": [
+[
+"POL",
+"Poland"
+],
+[
+"UKR",
+"Ukraine"
+],
+[
+"CZE",
+"Czechia"
+],
+[
+"HUN",
+"Hungary"
+],
+[
+"ROU",
+"Romania"
+],
+[
+"EST",
+"Estonia"
+]
+]
+}

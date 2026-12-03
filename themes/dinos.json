@@ -1,0 +1,44 @@
+{
+"slug": "dinos",
+"title": "WILD EDITION",
+"hint": "STRONGEST ANIMAL?",
+"next": "Which animals next?",
+"tags": "#animals #wild",
+"floaters": [
+"🌴"
+],
+"items": [
+[
+"🦖",
+"T-Rex"
+],
+[
+"🦍",
+"Gorilla"
+],
+[
+"🐘",
+"Elephant"
+],
+[
+"🦏",
+"Rhino"
+],
+[
+"🐊",
+"Croc"
+],
+[
+"🦛",
+"Hippo"
+],
+[
+"🐆",
+"Leopard"
+],
+[
+"🦬",
+"Bison"
+]
+]
+}

@@ -1,0 +1,42 @@
+{
+"slug": "westeurope",
+"title": "WESTERN EUROPE EDITION",
+"hint": "8 COUNTRIES. ONLY 1 SURVIVES.",
+"next": "Which countries next?",
+"tags": "#europe #countryballs #countries",
+"floaters": [],
+"items": [
+[
+"FRA",
+"France"
+],
+[
+"GER",
+"Germany"
+],
+[
+"ITA",
+"Italy"
+],
+[
+"ESP",
+"Spain"
+],
+[
+"POR",
+"Portugal"
+],
+[
+"NED",
+"Netherlands"
+],
+[
+"BEL",
+"Belgium"
+],
+[
+"SUI",
+"Switzerland"
+]
+]
+}

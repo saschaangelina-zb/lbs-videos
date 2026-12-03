@@ -1,0 +1,44 @@
+{
+"slug": "drinks",
+"title": "DRINK EDITION",
+"hint": "WHAT ARE YOU DRINKING?",
+"next": "What should battle next?",
+"tags": "#drinks #coffee #bubbletea",
+"floaters": [
+"🧊"
+],
+"items": [
+[
+"☕",
+"Coffee"
+],
+[
+"🧋",
+"Bubble Tea"
+],
+[
+"🥤",
+"Soda"
+],
+[
+"🍵",
+"Tea"
+],
+[
+"🧃",
+"Juice"
+],
+[
+"🥛",
+"Milk"
+],
+[
+"🥥",
+"Coconut"
+],
+[
+"💧",
+"Water"
+]
+]
+}

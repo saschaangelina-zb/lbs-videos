@@ -1,0 +1,33 @@
+{
+"slug": "alps",
+"title": "ALPS EDITION",
+"hint": "WHO RULES THE MOUNTAINS?",
+"next": "Which countries next?",
+"tags": "#alps #switzerland #countryballs",
+"floaters": [
+"❄",
+"️"
+],
+"items": [
+[
+"SUI",
+"Switzerland"
+],
+[
+"AUT",
+"Austria"
+],
+[
+"GER",
+"Germany"
+],
+[
+"ITA",
+"Italy"
+],
+[
+"FRA",
+"France"
+]
+]
+}

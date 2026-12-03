@@ -1,0 +1,44 @@
+{
+"slug": "asianfood",
+"title": "ASIAN FOOD EDITION",
+"hint": "FAVORITE ASIAN DISH?",
+"next": "Which foods next?",
+"tags": "#asianfood #sushi #ramen",
+"floaters": [
+"🥢"
+],
+"items": [
+[
+"🍣",
+"Sushi"
+],
+[
+"🍜",
+"Ramen"
+],
+[
+"🥟",
+"Dumpling"
+],
+[
+"🍙",
+"Onigiri"
+],
+[
+"🍛",
+"Curry"
+],
+[
+"🍚",
+"Rice"
+],
+[
+"🍤",
+"Tempura"
+],
+[
+"🥮",
+"Mooncake"
+]
+]
+}

@@ -1,0 +1,45 @@
+{
+"slug": "animals",
+"title": "ANIMAL EDITION",
+"hint": "KING OF THE JUNGLE?",
+"next": "Which animals next?",
+"tags": "#animals #lion #tiger #wolf",
+"floaters": [
+"🌿",
+"🍃"
+],
+"items": [
+[
+"🦁",
+"Lion"
+],
+[
+"🐯",
+"Tiger"
+],
+[
+"🐻",
+"Bear"
+],
+[
+"🐺",
+"Wolf"
+],
+[
+"🦊",
+"Fox"
+],
+[
+"🐼",
+"Panda"
+],
+[
+"🐸",
+"Frog"
+],
+[
+"🐵",
+"Monkey"
+]
+]
+}

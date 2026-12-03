@@ -1,0 +1,46 @@
+{
+"slug": "fruits",
+"title": "FRUIT EDITION",
+"hint": "WHICH FRUIT IS THE BEST?",
+"next": "What should battle next?",
+"tags": "#fruit #fruits",
+"floaters": [
+"🍓",
+"🍋",
+"🍉"
+],
+"items": [
+[
+"🍎",
+"Apple"
+],
+[
+"🍌",
+"Banana"
+],
+[
+"🍇",
+"Grapes"
+],
+[
+"🍓",
+"Strawberry"
+],
+[
+"🍉",
+"Watermelon"
+],
+[
+"🍍",
+"Pineapple"
+],
+[
+"🥭",
+"Mango"
+],
+[
+"🍒",
+"Cherry"
+]
+]
+}

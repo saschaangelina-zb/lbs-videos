@@ -1,0 +1,44 @@
+{
+"slug": "fantasy",
+"title": "FANTASY EDITION",
+"hint": "WHICH CREATURE WINS?",
+"next": "What should battle next?",
+"tags": "#fantasy #dragon #unicorn",
+"floaters": [
+"✨"
+],
+"items": [
+[
+"🦄",
+"Unicorn"
+],
+[
+"🐉",
+"Dragon"
+],
+[
+"👻",
+"Ghost"
+],
+[
+"🤖",
+"Robot"
+],
+[
+"👽",
+"Alien"
+],
+[
+"🧛",
+"Vampire"
+],
+[
+"🧜",
+"Mermaid"
+],
+[
+"🧞",
+"Genie"
+]
+]
+}

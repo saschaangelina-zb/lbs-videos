@@ -1,0 +1,42 @@
+{
+"slug": "bigpowers",
+"title": "WORLD POWERS EDITION",
+"hint": "8 POWERS. ONLY 1 SURVIVES.",
+"next": "Which countries next?",
+"tags": "#countries #countryballs #world",
+"floaters": [],
+"items": [
+[
+"USA",
+"USA"
+],
+[
+"CHN",
+"China"
+],
+[
+"IND",
+"India"
+],
+[
+"GBR",
+"UK"
+],
+[
+"FRA",
+"France"
+],
+[
+"GER",
+"Germany"
+],
+[
+"JPN",
+"Japan"
+],
+[
+"BRA",
+"Brazil"
+]
+]
+}

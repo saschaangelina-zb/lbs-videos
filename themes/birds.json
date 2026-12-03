@@ -1,0 +1,44 @@
+{
+"slug": "birds",
+"title": "BIRD EDITION",
+"hint": "WHO FLIES HIGHEST?",
+"next": "Which animals next?",
+"tags": "#birds #animals",
+"floaters": [
+"🪶"
+],
+"items": [
+[
+"🦅",
+"Eagle"
+],
+[
+"🦉",
+"Owl"
+],
+[
+"🦜",
+"Parrot"
+],
+[
+"🦩",
+"Flamingo"
+],
+[
+"🐧",
+"Penguin"
+],
+[
+"🦆",
+"Duck"
+],
+[
+"🦚",
+"Peacock"
+],
+[
+"🐓",
+"Rooster"
+]
+]
+}

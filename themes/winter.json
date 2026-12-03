@@ -1,0 +1,45 @@
+{
+"slug": "winter",
+"title": "WINTER EDITION",
+"hint": "WHO SURVIVES THE COLD?",
+"next": "What should battle next?",
+"tags": "#winter #snow",
+"floaters": [
+"❄",
+"️"
+],
+"items": [
+[
+"⛷️",
+"Skiing"
+],
+[
+"🏂",
+"Snowboard"
+],
+[
+"⛸️",
+"Skating"
+],
+[
+"🧣",
+"Scarf"
+],
+[
+"🧤",
+"Gloves"
+],
+[
+"🛷",
+"Sled"
+],
+[
+"☕",
+"Hot Coffee"
+],
+[
+"🍫",
+"Hot Choco"
+]
+]
+}

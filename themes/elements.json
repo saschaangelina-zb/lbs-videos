@@ -1,0 +1,44 @@
+{
+"slug": "elements",
+"title": "ELEMENT EDITION",
+"hint": "FIRE, WATER OR ICE?",
+"next": "What should battle next?",
+"tags": "#elements #fire #water",
+"floaters": [
+"✨"
+],
+"items": [
+[
+"🔥",
+"Fire"
+],
+[
+"💧",
+"Water"
+],
+[
+"⚡",
+"Lightning"
+],
+[
+"🌪️",
+"Wind"
+],
+[
+"🌊",
+"Wave"
+],
+[
+"🪨",
+"Rock"
+],
+[
+"🧊",
+"Ice"
+],
+[
+"🌿",
+"Nature"
+]
+]
+}

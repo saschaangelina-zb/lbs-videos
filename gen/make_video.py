@@ -1,0 +1,96 @@
+"""Pick the next theme, render one Last Ball Standing video and print post data as JSON.
+usage: python3 gen/make_video.py SLOT   (SLOT = 12, 18 or 21)
+"""
+import json, os, sys, glob, datetime, subprocess, random
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(os.path.join(ROOT, "gen")); sys.path.insert(0, ".")
+import sim
+
+SLOT = sys.argv[1] if len(sys.argv) > 1 else "12"
+LOG = os.path.join(ROOT, "state", "log.json")
+log = json.load(open(LOG)) if os.path.exists(LOG) else []
+today = datetime.date.today(); n_run = len(log)
+
+PALS = [
+ dict(top=[60,14,10],bottom=[20,6,4],glow=[80,40,10],accent=[255,190,40],accent2=[255,90,60],ring=[255,170,40],ringfinal=[255,60,40],stroke=[150,40,0],ballbg=[255,245,225]),
+ dict(top=[18,60,30],bottom=[6,24,12],glow=[40,80,30],accent=[255,210,60],accent2=[120,230,120],ring=[150,240,90],ringfinal=[255,120,40],stroke=[20,70,20],ballbg=[235,250,225]),
+ dict(top=[8,16,50],bottom=[4,6,20],glow=[30,50,110],accent=[255,210,60],accent2=[90,160,255],ring=[120,180,255],ringfinal=[255,200,60],stroke=[10,30,90],ballbg=[255,255,255]),
+ dict(top=[40,10,70],bottom=[10,4,30],glow=[90,30,120],accent=[255,230,60],accent2=[255,80,200],ring=[255,230,60],ringfinal=[255,80,200],stroke=[110,20,140],ballbg=[255,250,230]),
+ dict(top=[6,30,50],bottom=[2,8,20],glow=[30,120,110],accent=[120,255,200],accent2=[150,120,255],ring=[120,255,200],ringfinal=[170,130,255],stroke=[10,60,70],ballbg=[255,255,255]),
+ dict(top=[10,20,40],bottom=[4,8,16],glow=[20,60,90],accent=[90,255,170],accent2=[255,120,40],ring=[90,255,170],ringfinal=[255,120,40],stroke=[0,60,50],ballbg=[245,250,255]),
+ dict(top=[22,8,40],bottom=[6,4,18],glow=[50,20,80],accent=[255,70,170],accent2=[60,230,255],ring=[60,220,255],ringfinal=[255,40,120],stroke=[200,30,120],ballbg=[255,255,255]),
+ dict(top=[30,60,120],bottom=[10,16,40],glow=[60,90,150],accent=[255,220,90],accent2=[120,200,255],ring=[200,230,255],ringfinal=[255,200,60],stroke=[20,40,100],ballbg=[235,245,255]),
+ dict(top=[10,40,30],bottom=[60,8,12],glow=[60,20,20],accent=[255,215,90],accent2=[230,40,50],ring=[240,60,60],ringfinal=[255,215,90],stroke=[120,10,20],ballbg=[255,250,240]),
+ dict(top=[50,20,5],bottom=[15,5,2],glow=[90,50,10],accent=[255,140,30],accent2=[255,220,120],ring=[255,140,30],ringfinal=[255,60,30],stroke=[120,40,0],ballbg=[255,245,230]),
+ dict(top=[5,35,45],bottom=[2,10,18],glow=[10,90,100],accent=[0,240,220],accent2=[255,90,150],ring=[0,240,220],ringfinal=[255,90,150],stroke=[0,70,80],ballbg=[240,255,255]),
+ dict(top=[35,35,35],bottom=[8,8,8],glow=[70,70,70],accent=[255,255,255],accent2=[255,200,0],ring=[255,255,255],ringfinal=[255,200,0],stroke=[60,60,60],ballbg=[255,255,255]),
+]
+MELS = ["ode", "cancan", "mountain", "danube", "twinkle", "greensleeves", "sakura", "jingle"]
+BGS = ["bokeh", "stars", "dots", "both"]
+CAP = ["{hint} Who's your pick? 👇", "Pick yours before it starts 👀 {hint}", "{hint} Comment your favorite 👇",
+       "Only one survives the ring. {hint} 👇", "Watch till the end 👀 {hint}"]
+
+
+def season_ok(slug):
+    m, d = today.month, today.day
+    if slug == "christmas": return m == 12 and d <= 26
+    if slug == "newyear": return (m == 12 and d >= 27) or (m == 1 and d <= 3)
+    if slug == "winter": return m in (12, 1, 2)
+    return True
+
+
+themes = {os.path.basename(p)[:-5]: json.load(open(p)) for p in glob.glob(os.path.join(ROOT, "themes", "*.json"))}
+last_used = {}
+for i, e in enumerate(log): last_used[e["theme"]] = i
+recent = [e["theme"] for e in log[-8:]]
+cands = [s for s in themes if season_ok(s) and s not in recent]
+if not cands: cands = [s for s in themes if season_ok(s)]
+cands.sort(key=lambda s: last_used.get(s, -1))
+# prefer themes that performed well (views stored in log by the weekly review), else least recently used
+perf = {}
+for e in log:
+    if e.get("views") is not None: perf.setdefault(e["theme"], []).append(e["views"])
+pool = cands[:6]
+if perf and random.random() < 0.5:
+    pool.sort(key=lambda s: -(sum(perf.get(s, [0])) / max(1, len(perf.get(s, [0])))))
+slug = pool[0]
+T = themes[slug]
+cfg = dict(T)
+cfg["pal"] = PALS[(n_run * 5 + hash(slug) % 7) % len(PALS)]
+cfg["melody"] = MELS[n_run % len(MELS)]
+cfg["bg"] = BGS[n_run % len(BGS)]
+cfg["bgseed"] = n_run + 11
+cfg["floaters"] = [c for c in T.get("floaters", []) if c != "️"]
+cfgp = f"/tmp/theme_{slug}.json"; json.dump(cfg, open(cfgp, "w"), ensure_ascii=False)
+
+n = len(T["items"]); br = 58 if n >= 8 else 64 if n >= 6 else 70
+sim.BR = br; items = [(str(k), str(k)) for k in range(n)]
+off = (n_run * 997 + 123) % 90000
+best = None
+for gg in (0.6, 0.7):
+    for seed in range(off, off + 250):
+        t, el, w = sim.run_headless(seed, gap0=22, gap_growth=gg, items=items)
+        if w is None: continue
+        gaps = [b - a for a, b in zip([0] + el, el)]
+        if el[0] < 3 and 24 < t < 33 and max(gaps) < 8 and gaps[-1] > 3:
+            sc = -abs(t - 28) - max(gaps) + gaps[-1]
+            if best is None or sc > best[0]: best = (sc, seed, gg)
+    if best: break
+_, seed, gg = best
+os.makedirs(os.path.join(ROOT, "videos"), exist_ok=True)
+name = f"lbs_{today:%Y%m%d}_{SLOT}_{slug}"
+raw = f"/tmp/{name}_raw.mp4"; final = os.path.join(ROOT, "videos", name + ".mp4")
+env = dict(os.environ, THEME=cfgp, BALL_R=str(br), GG=str(gg), G0="22")
+r = subprocess.run(["python3", "auto.py", str(seed), raw], env=env, capture_output=True, text=True)
+if r.returncode: print(r.stderr[-2000:], file=sys.stderr); sys.exit(1)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
+                "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", final], check=True)
+os.remove(raw)
+hint = T["hint"].capitalize() if T["hint"].isupper() else T["hint"]
+hint = ". ".join(s.strip().capitalize() for s in hint.split(".") if s.strip()) + ("." if not hint.endswith(("?", "!")) else "")
+caption = CAP[n_run % len(CAP)].format(hint=hint) + "\n" + T["tags"] + " #lastballstanding #marblerace #satisfying #fyp"
+yt_title = f"Who Wins? {T['title'].title()} 🏆 #shorts"
+entry = dict(date=str(today), slot=SLOT, theme=slug, file=f"videos/{name}.mp4", seed=seed, gg=gg,
+             melody=cfg["melody"], caption=caption, yt_title=yt_title, status="rendered", views=None)
+log.append(entry); json.dump(log, open(LOG, "w"), ensure_ascii=False, indent=1)
+print(json.dumps(entry, ensure_ascii=False))

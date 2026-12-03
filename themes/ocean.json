@@ -1,0 +1,44 @@
+{
+"slug": "ocean",
+"title": "OCEAN EDITION",
+"hint": "WHO RULES THE SEA?",
+"next": "Which animals next?",
+"tags": "#ocean #sea #shark",
+"floaters": [
+"🫧"
+],
+"items": [
+[
+"🐙",
+"Octopus"
+],
+[
+"🦈",
+"Shark"
+],
+[
+"🐬",
+"Dolphin"
+],
+[
+"🐳",
+"Whale"
+],
+[
+"🦀",
+"Crab"
+],
+[
+"🐠",
+"Fish"
+],
+[
+"🐢",
+"Turtle"
+],
+[
+"🦑",
+"Squid"
+]
+]
+}

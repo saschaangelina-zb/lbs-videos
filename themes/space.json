@@ -1,0 +1,44 @@
+{
+"slug": "space",
+"title": "SPACE EDITION",
+"hint": "WHO SURVIVES SPACE?",
+"next": "What should battle next?",
+"tags": "#space #planets",
+"floaters": [
+"⭐"
+],
+"items": [
+[
+"🌍",
+"Earth"
+],
+[
+"🌙",
+"Moon"
+],
+[
+"☀️",
+"Sun"
+],
+[
+"🪐",
+"Saturn"
+],
+[
+"⭐",
+"Star"
+],
+[
+"☄️",
+"Comet"
+],
+[
+"🚀",
+"Rocket"
+],
+[
+"🛸",
+"UFO"
+]
+]
+}

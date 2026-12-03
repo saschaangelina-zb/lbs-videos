@@ -1,0 +1,44 @@
+{
+"slug": "bugs",
+"title": "BUG EDITION",
+"hint": "WHICH BUG SURVIVES?",
+"next": "Which animals next?",
+"tags": "#insects #bugs",
+"floaters": [
+"🍃"
+],
+"items": [
+[
+"🐝",
+"Bee"
+],
+[
+"🦋",
+"Butterfly"
+],
+[
+"🐞",
+"Ladybug"
+],
+[
+"🐜",
+"Ant"
+],
+[
+"🕷️",
+"Spider"
+],
+[
+"🦗",
+"Cricket"
+],
+[
+"🐌",
+"Snail"
+],
+[
+"🦂",
+"Scorpion"
+]
+]
+}

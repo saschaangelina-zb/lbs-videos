@@ -1,0 +1,44 @@
+{
+"slug": "breakfast",
+"title": "BREAKFAST EDITION",
+"hint": "BEST BREAKFAST?",
+"next": "Which foods next?",
+"tags": "#breakfast #food",
+"floaters": [
+"☕"
+],
+"items": [
+[
+"🥐",
+"Croissant"
+],
+[
+"🧇",
+"Waffle"
+],
+[
+"🥞",
+"Pancakes"
+],
+[
+"🍳",
+"Egg"
+],
+[
+"🥓",
+"Bacon"
+],
+[
+"🥣",
+"Cereal"
+],
+[
+"🍞",
+"Toast"
+],
+[
+"🥑",
+"Avocado"
+]
+]
+}

@@ -1,0 +1,44 @@
+{
+"slug": "pets",
+"title": "PET EDITION",
+"hint": "BEST PET? YOU DECIDE.",
+"next": "Which animals next?",
+"tags": "#pets #dog #cat",
+"floaters": [
+"🐾"
+],
+"items": [
+[
+"🐶",
+"Dog"
+],
+[
+"🐱",
+"Cat"
+],
+[
+"🐰",
+"Bunny"
+],
+[
+"🐹",
+"Hamster"
+],
+[
+"🐭",
+"Mouse"
+],
+[
+"🦔",
+"Hedgehog"
+],
+[
+"🐴",
+"Horse"
+],
+[
+"🐷",
+"Pig"
+]
+]
+}

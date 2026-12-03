@@ -1,0 +1,45 @@
+{
+"slug": "weather",
+"title": "WEATHER EDITION",
+"hint": "WHAT'S YOUR FAVORITE WEATHER?",
+"next": "What should battle next?",
+"tags": "#weather",
+"floaters": [
+"☁",
+"️"
+],
+"items": [
+[
+"☀️",
+"Sunny"
+],
+[
+"🌧️",
+"Rain"
+],
+[
+"⛈️",
+"Storm"
+],
+[
+"❄️",
+"Snow"
+],
+[
+"🌈",
+"Rainbow"
+],
+[
+"🌪️",
+"Tornado"
+],
+[
+"🌙",
+"Night"
+],
+[
+"🌫️",
+"Fog"
+]
+]
+}

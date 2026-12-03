@@ -1,0 +1,34 @@
+{
+"slug": "americas",
+"title": "AMERICAS EDITION",
+"hint": "6 COUNTRIES. ONLY 1 SURVIVES.",
+"next": "Which countries next?",
+"tags": "#america #countryballs",
+"floaters": [],
+"items": [
+[
+"USA",
+"USA"
+],
+[
+"BRA",
+"Brazil"
+],
+[
+"ARG",
+"Argentina"
+],
+[
+"CHL",
+"Chile"
+],
+[
+"COL",
+"Colombia"
+],
+[
+"URU",
+"Uruguay"
+]
+]
+}

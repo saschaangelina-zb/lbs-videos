@@ -1,0 +1,36 @@
+{
+"slug": "islands",
+"title": "ISLAND EDITION",
+"hint": "ISLAND NATIONS ONLY.",
+"next": "Which countries next?",
+"tags": "#islands #countryballs",
+"floaters": [
+"🌊"
+],
+"items": [
+[
+"ISL",
+"Iceland"
+],
+[
+"IRL",
+"Ireland"
+],
+[
+"JPN",
+"Japan"
+],
+[
+"PHI",
+"Philippines"
+],
+[
+"IDN",
+"Indonesia"
+],
+[
+"GBR",
+"UK"
+]
+]
+}

@@ -1,0 +1,44 @@
+{
+"slug": "emoji",
+"title": "EMOJI EDITION",
+"hint": "WHICH EMOJI ARE YOU?",
+"next": "What should battle next?",
+"tags": "#emoji #funny",
+"floaters": [
+"✨"
+],
+"items": [
+[
+"😂",
+"Laughing"
+],
+[
+"😍",
+"Love"
+],
+[
+"😎",
+"Cool"
+],
+[
+"🥶",
+"Freezing"
+],
+[
+"🤡",
+"Clown"
+],
+[
+"💀",
+"Skull"
+],
+[
+"😈",
+"Devil"
+],
+[
+"🤓",
+"Nerd"
+]
+]
+}

@@ -1,0 +1,44 @@
+{
+"slug": "veggies",
+"title": "VEGGIE EDITION",
+"hint": "THE HEALTHIEST BATTLE.",
+"next": "Which foods next?",
+"tags": "#vegetables #food",
+"floaters": [
+"🌱"
+],
+"items": [
+[
+"🥕",
+"Carrot"
+],
+[
+"🥦",
+"Broccoli"
+],
+[
+"🌽",
+"Corn"
+],
+[
+"🍆",
+"Eggplant"
+],
+[
+"🥔",
+"Potato"
+],
+[
+"🧅",
+"Onion"
+],
+[
+"🫑",
+"Pepper"
+],
+[
+"🍄",
+"Mushroom"
+]
+]
+}

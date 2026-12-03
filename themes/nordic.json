@@ -1,0 +1,37 @@
+{
+"slug": "nordic",
+"title": "NORDIC EDITION",
+"hint": "6 COUNTRIES. ONLY 1 SURVIVES.",
+"next": "Which countries next?",
+"tags": "#nordic #scandinavia #countryballs",
+"floaters": [
+"❄",
+"️"
+],
+"items": [
+[
+"SWE",
+"Sweden"
+],
+[
+"NOR",
+"Norway"
+],
+[
+"DEN",
+"Denmark"
+],
+[
+"FIN",
+"Finland"
+],
+[
+"ISL",
+"Iceland"
+],
+[
+"EST",
+"Estonia"
+]
+]
+}

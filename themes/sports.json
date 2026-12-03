@@ -1,0 +1,42 @@
+{
+"slug": "sports",
+"title": "SPORTS BALL EDITION",
+"hint": "WHICH SPORT IS THE BEST?",
+"next": "What should battle next?",
+"tags": "#sports #football #basketball",
+"floaters": [],
+"items": [
+[
+"⚽",
+"Football"
+],
+[
+"🏀",
+"Basketball"
+],
+[
+"🏈",
+"Rugby US"
+],
+[
+"⚾",
+"Baseball"
+],
+[
+"🎾",
+"Tennis"
+],
+[
+"🏐",
+"Volleyball"
+],
+[
+"🎱",
+"Billiards"
+],
+[
+"🏓",
+"Ping Pong"
+]
+]
+}

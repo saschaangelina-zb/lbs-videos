@@ -1,0 +1,42 @@
+{
+"slug": "asia",
+"title": "ASIA EDITION",
+"hint": "8 COUNTRIES. ONLY 1 SURVIVES.",
+"next": "Which countries next?",
+"tags": "#asia #countryballs",
+"floaters": [],
+"items": [
+[
+"JPN",
+"Japan"
+],
+[
+"KOR",
+"South Korea"
+],
+[
+"CHN",
+"China"
+],
+[
+"IND",
+"India"
+],
+[
+"THA",
+"Thailand"
+],
+[
+"IDN",
+"Indonesia"
+],
+[
+"VNM",
+"Vietnam"
+],
+[
+"PHI",
+"Philippines"
+]
+]
+}

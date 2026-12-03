@@ -1,0 +1,46 @@
+{
+"slug": "food",
+"title": "FOOD EDITION",
+"hint": "8 FOODS. ONLY 1 SURVIVES.",
+"next": "Which foods next?",
+"tags": "#food #foodbattle #pizza #sushi",
+"floaters": [
+"🍕",
+"🍟",
+"🍩"
+],
+"items": [
+[
+"🍕",
+"Pizza"
+],
+[
+"🍔",
+"Burger"
+],
+[
+"🍣",
+"Sushi"
+],
+[
+"🌮",
+"Taco"
+],
+[
+"🍩",
+"Donut"
+],
+[
+"🍜",
+"Ramen"
+],
+[
+"🍟",
+"Fries"
+],
+[
+"🍦",
+"Ice Cream"
+]
+]
+}

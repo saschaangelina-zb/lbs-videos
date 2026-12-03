@@ -1,0 +1,45 @@
+{
+"slug": "desserts",
+"title": "DESSERT EDITION",
+"hint": "SWEETEST WINS.",
+"next": "Which sweets next?",
+"tags": "#dessert #sweets #cake",
+"floaters": [
+"🍬",
+"🍭"
+],
+"items": [
+[
+"🧁",
+"Cupcake"
+],
+[
+"🍰",
+"Cake"
+],
+[
+"🍫",
+"Chocolate"
+],
+[
+"🍭",
+"Lollipop"
+],
+[
+"🍬",
+"Candy"
+],
+[
+"🍩",
+"Donut"
+],
+[
+"🍪",
+"Cookie"
+],
+[
+"🍦",
+"Ice Cream"
+]
+]
+}
