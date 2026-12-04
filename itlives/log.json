@@ -1,9 +1,27 @@
 {
+  "no_run_before": "2026-12-05",
   "last_read_video": "day018",
   "next_day": 19,
   "videos": [
-    {"day": 16, "views": 82, "likes": 3, "comments": 12, "note": "Salt, CTA water drop to save it"},
-    {"day": 17, "views": 63, "likes": 1, "comments": 1, "note": "Water/melt/buffet, CTA what it eats next"},
-    {"day": 18, "date": "2026-12-04", "file": "posted manually by Sascha", "note": "Burger #2, wings teaser, goal 10 comments = evolve"}
+    {
+      "day": 16,
+      "views": 82,
+      "likes": 3,
+      "comments": 12,
+      "note": "Salt, CTA water drop to save it"
+    },
+    {
+      "day": 17,
+      "views": 63,
+      "likes": 1,
+      "comments": 1,
+      "note": "Water/melt/buffet, CTA what it eats next"
+    },
+    {
+      "day": 18,
+      "date": "2026-12-04",
+      "file": "posted manually by Sascha",
+      "note": "Burger #2, wings teaser, goal 10 comments = evolve"
+    }
   ]
 }

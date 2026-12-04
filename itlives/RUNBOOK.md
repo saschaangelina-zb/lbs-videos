@@ -3,6 +3,7 @@
 Everything for this account lives in `itlives/`. The rest of this repo belongs to Last Ball Standing – do not touch it.
 
 ## Daily run
+0. If `itlives/log.json` has `no_run_before` and today's date (Europe/Zurich) is earlier than it: do nothing at all, end with one line. (Used to skip a day.)
 1. `git clone --depth 1 https://github.com/saschaangelina-zb/lbs-videos`, `cd lbs-videos`. Read `itlives/STATE.md` and `itlives/log.json`.
 2. **Read the comments** (Claude in Chrome on Sascha's computer, Chrome is logged in to TikTok):
    - Open https://www.tiktok.com/@itlivesinthecomments, open the newest video, open the comments, read ALL of them
