@@ -1,7 +1,6 @@
 {
-  "no_run_before": "2026-12-05",
-  "last_read_video": "day018",
-  "next_day": 19,
+  "last_read_video": "day019",
+  "next_day": 20,
   "videos": [
     {
       "day": 16,
@@ -21,7 +20,22 @@
       "day": 18,
       "date": "2026-12-04",
       "file": "posted manually by Sascha",
-      "note": "Burger #2, wings teaser, goal 10 comments = evolve"
+      "note": "Burger #2, wings teaser, goal 10 comments = evolve",
+      "views": 231,
+      "likes": 2,
+      "comments": 3
+    },
+    {
+      "day": 19,
+      "date": "2026-12-06",
+      "file": "made in chat, posted manually by Sascha",
+      "comments_used": [
+        "iDrinkDiesel: evolve!",
+        "Tyrone: (crude word, censored)",
+        "S3850: ."
+      ],
+      "note": "Goal progress 3/10, CTA 7 more comments = it evolves"
     }
-  ]
+  ],
+  "insight_2026-12-06": "Day 001 (pure birth video, no lore) has 15.2K views - by far the best. Days 002-019 mostly 60-230."
 }

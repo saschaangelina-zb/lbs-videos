@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.ndimage import gaussian_filter
 
-W, H, FPS, DUR = 1080, 1920, 30, 10.5
+W, H, FPS, DUR = 1080, 1920, 30, 11.5
 HW, HH = 540, 960
 CXh, CYh = 300, 440
 PXh, PYh = 100, 520
@@ -28,13 +28,14 @@ T_BACK = 6.2+O
 T_WOLF = -5.0
 T_BALL = -5.0
 F = 0.0
-CTA = 6.6
-BURG = (0.4, 1.4); T_BURG = 1.4; GLOW = (2.6, 6.4)
+CTA = 8.7
+BURG = (-10, -9); T_BURG = -9; GLOW = (1.0, 2.8)
+EVO = (0.4, 1.4); T_EVO = 1.4; DOT = (5.4, 6.1); T_DOT = 6.1; PROG = 7.3
 FUSE = (-3, -2.5); T_FUSE = -2.5
 SHAKE = (-20, -19); T_SALT = -100; SPEAK2 = (-5, -4)
 def shrink(t): return 1 + 0.07*win(t, T_BURG, T_BURG+1.1, 0.15, 0.5)
 PANEL_IN = (100, 101); SUCK = (102, 103); T_GULP = 103; T_BURP = 104; T_THREAT = 105
-ITEM1 = (100, 101); T_RUDE = 101
+ITEM1 = (3.0, 3.8); T_RUDE = 3.8
 ITEM2 = (102, 103); T_CURSE = 103
 ITEM3 = (104, 105); T_PEA = 105; T_SPIT = 106
 DIA = (-10, -9.5); T_DIA = -9.5; SHINE = (-10, -9.5); T_GEM = -5
@@ -137,7 +138,7 @@ def render_particles(t):
         cols = cols*(1-0.7*cr) + (0.55*rain + 0.45*np.array([0.85, 0.97, 1.0]))*0.7*cr
     pe_ = win(t, T_PEA, T_SPIT+0.2, 0.1, 0.2)
     if pe_ > 0: cols = cols*(1-0.5*pe_) + np.array([0.45, 0.9, 0.35])*0.5*pe_
-    w = bright*fade*np.where(drifter, 2.2, 1.0)*(1 + 0.35*magic(t) + 0.5*win(t, GLOW[0], DUR+1, 0.6, 0.3)*(0.6+0.4*math.sin(t*6)))
+    w = bright*fade*np.where(drifter, 2.2, 1.0)*(1 + 0.35*magic(t) + 0.6*win(t, T_EVO, T_EVO+1.6, 0.1, 0.6))
     ok = (px >= 0) & (px < HW) & (py >= 0) & (py < HH)
     xi = px[ok].astype(int); yi = py[ok].astype(int)
     for ch in range(3): np.add.at(buf[:, :, ch], (yi, xi), (w*cols[:, ch])[ok])
@@ -456,7 +457,7 @@ def draw_burger(im, x, y, s_, a=255):
     d.chord([x-68*s_, y+5*s_, x+68*s_, y+40*s_], 0, 180, fill=(225, 155, 75, a))
     for k in (-30, 0, 28): d.ellipse([x+k*s_-3*s_, y-40*s_, x+k*s_+3*s_, y-35*s_], fill=(255, 245, 220, a))
 def draw_wings(im, t, X, Y):
-    k = win(t, GLOW[0]+0.6, DUR+1, 0.8, 0.3)
+    k = max(win(t, T_EVO, T_EVO+1.6, 0.15, 0.6), 0.55*win(t, PROG, DUR+1, 0.5, 0.3))
     if k <= 0: return
     fl = 0.55 + 0.45*abs(math.sin(t*7))*abs(math.sin(t*2.3 + 1))
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(L)
@@ -474,6 +475,14 @@ def draw_wings(im, t, X, Y):
             L.alpha_composite(F, (int(cx_ - F.width/2), int(cy_ - F.height/2)))
     im.alpha_composite(L.filter(ImageFilter.GaussianBlur(12))); im.alpha_composite(L.filter(ImageFilter.GaussianBlur(3)))
 def draw_d18(im, t, X, Y, ey0):
+    if EVO[0] <= t < T_EVO+0.1:
+        p = ss((t-EVO[0])/(T_EVO-EVO[0])); x = W//2 + (X-W//2)*p + 40*math.sin(p*math.pi); y = 1280 + (ey0+60-1280)*p - 110*math.sin(p*math.pi)
+        f = ImageFont.truetype(FONT_B, max(10, int(70*(1-0.7*p))))
+        wl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(wl).text((x, y), "evolve!", font=f, fill=(225, 205, 255, int(255*(1-ss((p-0.85)/0.15)))), anchor="mm")
+        im.alpha_composite(wl.filter(ImageFilter.GaussianBlur(8))); im.alpha_composite(wl)
+    if DOT[0] <= t < T_DOT+0.05:
+        p = ss((t-DOT[0])/(T_DOT-DOT[0])); x = W//2 + (X-W//2)*p; y = 1280 + (ey0+60-1280)*p - 80*math.sin(p*math.pi)
+        ImageDraw.Draw(im).ellipse([x-7, y-7, x+7, y+7], fill=(255, 255, 255, 255))
     if BURG[0] <= t < T_BURG+0.1:
         p = ss((t-BURG[0])/(T_BURG-BURG[0]))
         x = W//2 + (X-W//2)*p + 40*math.sin(p*math.pi); y = 1280 + (ey0+60-1280)*p - 110*math.sin(p*math.pi)
@@ -489,7 +498,7 @@ def draw_gem(im, t, x, y):
 PREV = os.environ.get("PREV")
 proc = None if PREV else subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
     "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
-    "-pix_fmt", "yuv420p", "d18v.mp4"], stdin=subprocess.PIPE)
+    "-pix_fmt", "yuv420p", "d19v.mp4"], stdin=subprocess.PIPE)
 frames = [int(float(x)*FPS) for x in PREV.split(",")] if PREV else range(int(DUR*FPS))
 grain_rng = np.random.default_rng(3)
 for fi in frames:
@@ -520,8 +529,9 @@ for fi in frames:
         if False: mode = "x"
         elif False: mode = "happy"
         elif False: mode = "happy"
-        elif T_BURG <= t < T_BURG+1.1: mode = "happy"
-        elif GLOW[0]+0.4 <= t < GLOW[0]+1.4: mode = "wide"
+        elif T_EVO <= t < T_EVO+1.3: mode = "wide"
+        elif T_RUDE <= t < T_RUDE+1.5: mode = "happy"
+        elif T_DOT+0.2 <= t < T_DOT+1.1: mode = "normal"
         elif T_SALT <= t < T_SALT+1.2: mode = "x"
         elif T_SALT+1.2 <= t < SPEAK2[0]: mode = "wide"
         elif T_DIA <= t < T_FUSE+0.15: mode = "dia"
@@ -598,23 +608,32 @@ for fi in frames:
         if lab and t >= la:
             al2 = int(255*win(t, la, b, 0.1, 0.3))
             if al2: d.text((W//2, 1300), lab, font=fR, fill=labcol+(al2,), anchor="mm")
-    cap("iDrinkDiesel", "(The burger dog. Again.)", 0.1, 2.5)
-    al = int(255*win(t, T_BURG, 2.5, 0.1, 0.3))
-    if al: d.text((W//2, 1300), "Burger #2.", font=fR, fill=(255, 190, 110, al), anchor="mm")
-    al = int(255*win(t, GLOW[0], GLOW[0]+1.9, 0.2, 0.3))
-    if al: d.text((W//2, 1480), "Something is happening\u2026", font=fT, fill=(220, 210, 255, al), anchor="mm")
-    al = int(255*win(t, GLOW[0]+1.9, CTA, 0.2, 0.3))
-    if al: d.text((W//2, 1480), "It wants to evolve.", font=fR, fill=(225, 205, 255, al), anchor="mm")
+    cap("iDrinkDiesel", "\u201cevolve!\u201d", 0.1, 2.8)
+    al = int(255*win(t, T_EVO+0.1, 2.8, 0.1, 0.3))
+    if al: d.text((W//2, 1300), "Almost\u2026", font=fR, fill=(225, 205, 255, al), anchor="mm")
+    cap("Tyrone", "(Censored)", 2.9, 5.3)
+    al = int(255*win(t, T_RUDE+0.2, 5.3, 0.1, 0.3))
+    if al: d.text((W//2, 1300), "\u2026rude.", font=fR, fill=(255, 120, 140, al), anchor="mm")
+    cap("S3850", "(A single dot)", 5.3, PROG)
+    al = int(255*win(t, T_DOT+0.1, PROG, 0.1, 0.3))
+    if al: d.text((W//2, 1300), "It ate\u2026 a dot.", font=fR, fill=(220, 225, 245, al), anchor="mm")
+    al = int(255*win(t, PROG, CTA, 0.2, 0.3))
+    if al:
+        d.text((W//2, 1430), "3 comments. Not yet\u2026", font=fR, fill=(225, 205, 255, al), anchor="mm")
+        bx0, bx1, by_ = W//2 - 300, W//2 + 300, 1560
+        d.rounded_rectangle([bx0, by_-22, bx1, by_+22], 22, outline=(225, 205, 255, al), width=4)
+        d.rounded_rectangle([bx0+6, by_-16, bx0+6+int((600-12)*0.3*ss((t-PROG)/0.6)), by_+16], 16, fill=(225, 205, 255, al))
     if t >= CTA:
         al = int(255*ss((t-CTA)/0.35))
-        d.text((W//2, 1400), "10 comments", font=fBig, fill=(255, 255, 255, al), anchor="mm")
+        d.text((W//2, 1400), "7 more comments", font=fBig, fill=(255, 255, 255, al), anchor="mm")
         d.text((W//2, 1505), "= it evolves.", font=fBig, fill=(225, 205, 255, al), anchor="mm")
         bx0, bx1, by_ = W//2 - 300, W//2 + 300, 1640
         d.rounded_rectangle([bx0, by_-22, bx1, by_+22], 22, outline=(225, 205, 255, al), width=4)
-        d.text((W//2, by_+70), "0 / 10", font=ImageFont.truetype(MONO, 40), fill=(225, 205, 255, al), anchor="mm")
+        d.rounded_rectangle([bx0+6, by_-16, bx0+6+int((600-12)*0.3), by_+16], 16, fill=(225, 205, 255, al))
+        d.text((W//2, by_+70), "3 / 10", font=ImageFont.truetype(MONO, 40), fill=(225, 205, 255, al), anchor="mm")
     d.text((W//2, 1820), "@itlivesinthecomments", font=fM, fill=(150, 160, 200, 150), anchor="mm")
-    d.text((70, 150), "DAY 018", font=fM, fill=(150, 220, 255, 170))
-    d.text((W-70, 150), "NEXT FORM: 0/10", font=fM, fill=(225, 205, 255, 200), anchor="ra")
+    d.text((70, 150), "DAY 019", font=fM, fill=(150, 220, 255, 170))
+    d.text((W-70, 150), "NEXT FORM: 3/10", font=fM, fill=(225, 205, 255, 200), anchor="ra")
     if PREV:
         im.convert("RGB").resize((360, 640)).save(f"q_{fi}.png"); continue
     proc.stdin.write(im.convert("RGB").tobytes())
@@ -638,18 +657,18 @@ def gulp(f0=260, v=0.4):
     return (v*np.exp(-tl*11)*np.sin(2*np.pi*np.cumsum(f)/SR)).astype(np.float32)
 dr = (np.sin(2*np.pi*41*ts) + 0.7*np.sin(2*np.pi*55*ts+1))
 a += (0.08*dr).astype(np.float32)
-L = BURG[1]-BURG[0]; tl = np.arange(int(SR*L))/SR
-add((0.1*gaussian_filter(arng.normal(0, 1, len(tl)).astype(np.float32), 2)*np.sin(np.pi*tl/L)**2).astype(np.float32), BURG[0])
-add(gulp(200, 0.9), T_BURG); add(bell([659.3, 784], 0.05, 0.8), T_BURG+0.2)
-L = 4.0; tl = np.arange(int(SR*L))/SR
-choir = sum(np.sin(2*np.pi*f*tl + np.sin(tl*5+i)*0.3) for i, f in enumerate([261.6, 329.6, 392, 523.3]))
-add((0.035*choir*ss_arr if False else 0.035*choir*np.clip(tl/1.5, 0, 1)*np.clip((L-tl)/0.5, 0, 1)).astype(np.float32), GLOW[0])
-for k_ in range(12): add(bell([arng.uniform(1500, 3000)], 0.02, 0.6), GLOW[0] + arng.uniform(0, 3.5))
+add(gulp(380, 0.6), T_EVO)
+L = 1.5; tl = np.arange(int(SR*L))/SR
+choir = sum(np.sin(2*np.pi*f*tl) for f in (261.6, 329.6, 392, 523.3))*np.sin(np.pi*tl/L)
+add((0.05*choir).astype(np.float32), T_EVO)
+add(gulp(300, 0.6), T_RUDE); add(bell([880, 1108.7], 0.05, 0.6), T_RUDE+0.3)
+add(gulp(900, 0.2), T_DOT); add(bell([1568], 0.04, 0.5), T_DOT+0.1)
+for k_, f in enumerate([392, 440, 523.3]): add(bell([f], 0.04, 1.0), PROG+k_*0.15)
 add(thump(40, 0.9, 1.2), CTA); add(bell([523.3, 659.3, 784, 1046.5], 0.06, 2.4), CTA)
 a *= np.minimum(1, (DUR - ts)/0.4+0.3).astype(np.float32)
 a /= np.abs(a).max()/0.9
-with wave.open("d18a.wav", "wb") as w:
+with wave.open("d19a.wav", "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a*32767).astype(np.int16).tobytes())
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "d18v.mp4", "-i", "d18a.wav", "-c:v", "copy", "-c:a", "aac",
-    "-b:a", "192k", "-shortest", "itlivesinthecomments_day018.mp4"], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "d19v.mp4", "-i", "d19a.wav", "-c:v", "copy", "-c:a", "aac",
+    "-b:a", "192k", "-shortest", "itlivesinthecomments_day019.mp4"], check=True)
 print("ok")

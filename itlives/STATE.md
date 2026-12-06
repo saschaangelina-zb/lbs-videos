@@ -20,6 +20,7 @@ Goal: make money long-term with this account.
 - Day 018: burger #2 (iDrinkDiesel), ghostly wings flicker. OPEN GOAL: "10 comments = it evolves" (NEXT FORM 0/10).
   - If the day-018 video reaches 10 comments → next video: evolution with real glowing wings (permanent trait).
   - If not → show progress bar "x / 10" and "Not yet…", keep the goal running.
+- Day 019 (06.12.): ate "evolve!" (iDrinkDiesel), a censored word (Tyrone) and a single dot (S3850). Goal now 3/10 – CTA "7 more comments = it evolves". Count comments on day 018 + 019 together towards the 10.
 
 ## Regular fans (thank / tag them)
 srd.93 (most loyal, "its favorite human"), iDrinkDiesel (ginger, dango, salt, burger dog meme), nearyou2close, 04, gianni85226, LOWKI, Nlatuh.
@@ -34,6 +35,7 @@ srd.93 (most loyal, "its favorite human"), iDrinkDiesel (ginger, dango, salt, bu
 7. Credit commenters by their visible name in the video; tag them in the caption (@name).
 
 ## What works (data)
+- Day 001 (the pure birth video, mysterious, no lore needed) has 15.2K views – 20–60x more than any later video. Strangers love the aesthetic mystery; lore-heavy videos stay at 60–230. Lean into short, mysterious, beautiful moments.
 - Concrete stakes in the CTA work: "Comment a water drop to save it" → 12 comments. "Comment what it eats next" → ~1.
 - Views have been flat at ~60–90 per video since day 010; reach is the main problem.
 - Best visuals: big transformations (black hole, fusion, melting puddle, shrinking).
