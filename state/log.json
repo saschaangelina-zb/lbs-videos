@@ -1,105 +1,109 @@
 [
- {
-  "date": "2026-12-03",
-  "slot": "12",
-  "theme": "food",
-  "file": "videos/lbs_01_food.mp4",
-  "caption": "8 foods enter, only 1 survives 🍕🍔🍣 Which one are you rooting for? 👇\n#food #foodbattle #pizza #sushi #lastballstanding #marblerace #satisfying #fyp",
-  "yt_title": "Who Wins? Food Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-03",
-  "slot": "18",
-  "theme": "animals",
-  "file": "videos/lbs_02_animals.mp4",
-  "caption": "Who's the real king of the jungle? 🦁🐯🐺 Pick your animal before the end 👇\n#animals #lion #tiger #wolf #lastballstanding #marblerace #satisfying #fyp",
-  "yt_title": "Who Wins? Animal Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-03",
-  "slot": "21",
-  "theme": "westeurope",
-  "file": "videos/lbs_03_westeurope.mp4",
-  "caption": "8 countries. Only 1 survives 🇪🇺 Comment your country and let's see who wins 👇\n#europe #countryballs #countries #lastballstanding #marblerace #fyp",
-  "yt_title": "Who Wins? Western Europe Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-04",
-  "slot": "12",
-  "theme": "fruits",
-  "file": "videos/lbs_04_fruits.mp4",
-  "caption": "Best fruit? Let the ring decide 🍓🍉🍍 Who's your pick? 👇\n#fruit #fruits #satisfying #lastballstanding #marblerace #fyp",
-  "yt_title": "Who Wins? Fruit Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-04",
-  "slot": "18",
-  "theme": "christmas",
-  "file": "videos/lbs_05_christmas.mp4",
-  "caption": "Only one can save Christmas 🎅🎄⛄ Who's your favorite? 👇\n#christmas #xmas #santa #december #lastballstanding #marblerace #fyp",
-  "yt_title": "Who Wins? Christmas Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-04",
-  "slot": "21",
-  "theme": "sports",
-  "file": "videos/lbs_06_sports.mp4",
-  "caption": "The best sport? Let the balls decide ⚽🏀🎾 Comment your sport 👇\n#sports #football #basketball #tennis #lastballstanding #marblerace #fyp",
-  "yt_title": "Who Wins? Sports Ball Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-05",
-  "slot": "12",
-  "theme": "emoji",
-  "file": "videos/lbs_07_emoji.mp4",
-  "caption": "Which emoji are you? 😂💀🤡 Watch till the end 👀👇\n#emoji #funny #satisfying #lastballstanding #marblerace #fyp",
-  "yt_title": "Who Wins? Emoji Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-05",
-  "slot": "18",
-  "theme": "nordic",
-  "file": "videos/lbs_08_nordic.mp4",
-  "caption": "The Nordic battle 🥶❄️ Which country survives the ring? Comment yours 👇\n#nordic #scandinavia #countryballs #lastballstanding #marblerace #fyp",
-  "yt_title": "Who Wins? Nordic Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-05",
-  "slot": "21",
-  "theme": "weather",
-  "file": "videos/lbs_09_weather.mp4",
-  "caption": "Pick your weather before it falls ☀️🌧️❄️ Who wins? 👇\n#weather #satisfying #lastballstanding #marblerace #fyp",
-  "yt_title": "Who Wins? Weather Edition 🏆 #shorts",
-  "status": "scheduled",
-  "views": null
- },
- {
-  "date": "2026-12-06",
-  "slot": "12",
-  "theme": "pets",
-  "file": "videos/lbs_20261206_12_pets.mp4",
-  "seed": 9151,
-  "gg": 0.6,
-  "melody": "cancan",
-  "caption": "Watch till the end 👀 Best pet? You decide.\n#pets #dog #cat #lastballstanding #marblerace #satisfying #fyp",
-  "yt_title": "Who Wins? Pet Edition 🏆 #shorts",
-  "status": "rendered",
-  "views": null
- }
+  {
+    "date": "2026-12-03",
+    "slot": "12",
+    "theme": "food",
+    "file": "videos/lbs_01_food.mp4",
+    "caption": "8 foods enter, only 1 survives 🍕🍔🍣 Which one are you rooting for? 👇\n#food #foodbattle #pizza #sushi #lastballstanding #marblerace #satisfying #fyp",
+    "yt_title": "Who Wins? Food Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "18",
+    "theme": "animals",
+    "file": "videos/lbs_02_animals.mp4",
+    "caption": "Who's the real king of the jungle? 🦁🐯🐺 Pick your animal before the end 👇\n#animals #lion #tiger #wolf #lastballstanding #marblerace #satisfying #fyp",
+    "yt_title": "Who Wins? Animal Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "21",
+    "theme": "westeurope",
+    "file": "videos/lbs_03_westeurope.mp4",
+    "caption": "8 countries. Only 1 survives 🇪🇺 Comment your country and let's see who wins 👇\n#europe #countryballs #countries #lastballstanding #marblerace #fyp",
+    "yt_title": "Who Wins? Western Europe Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "12",
+    "theme": "fruits",
+    "file": "videos/lbs_04_fruits.mp4",
+    "caption": "Best fruit? Let the ring decide 🍓🍉🍍 Who's your pick? 👇\n#fruit #fruits #satisfying #lastballstanding #marblerace #fyp",
+    "yt_title": "Who Wins? Fruit Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "18",
+    "theme": "christmas",
+    "file": "videos/lbs_05_christmas.mp4",
+    "caption": "Only one can save Christmas 🎅🎄⛄ Who's your favorite? 👇\n#christmas #xmas #santa #december #lastballstanding #marblerace #fyp",
+    "yt_title": "Who Wins? Christmas Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "21",
+    "theme": "sports",
+    "file": "videos/lbs_06_sports.mp4",
+    "caption": "The best sport? Let the balls decide ⚽🏀🎾 Comment your sport 👇\n#sports #football #basketball #tennis #lastballstanding #marblerace #fyp",
+    "yt_title": "Who Wins? Sports Ball Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "12",
+    "theme": "emoji",
+    "file": "videos/lbs_07_emoji.mp4",
+    "caption": "Which emoji are you? 😂💀🤡 Watch till the end 👀👇\n#emoji #funny #satisfying #lastballstanding #marblerace #fyp",
+    "yt_title": "Who Wins? Emoji Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "18",
+    "theme": "nordic",
+    "file": "videos/lbs_08_nordic.mp4",
+    "caption": "The Nordic battle 🥶❄️ Which country survives the ring? Comment yours 👇\n#nordic #scandinavia #countryballs #lastballstanding #marblerace #fyp",
+    "yt_title": "Who Wins? Nordic Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "21",
+    "theme": "weather",
+    "file": "videos/lbs_09_weather.mp4",
+    "caption": "Pick your weather before it falls ☀️🌧️❄️ Who wins? 👇\n#weather #satisfying #lastballstanding #marblerace #fyp",
+    "yt_title": "Who Wins? Weather Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "12",
+    "theme": "pets",
+    "file": "videos/lbs_20261206_12_pets.mp4",
+    "seed": 9151,
+    "gg": 0.6,
+    "melody": "cancan",
+    "caption": "Watch till the end 👀 Best pet? You decide.\n#pets #dog #cat #lastballstanding #marblerace #satisfying #fyp",
+    "yt_title": "Who Wins? Pet Edition 🏆 #shorts",
+    "status": "scheduled",
+    "views": null,
+    "buffer_ids": [
+      "6b153c901c202fc1dc7998cb",
+      "6b153c906f7991d6c537ae2b"
+    ]
+  }
 ]
