@@ -88,5 +88,18 @@
   "yt_title": "Who Wins? Weather Edition 🏆 #shorts",
   "status": "scheduled",
   "views": null
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "12",
+  "theme": "pets",
+  "file": "videos/lbs_20261206_12_pets.mp4",
+  "seed": 9151,
+  "gg": 0.6,
+  "melody": "cancan",
+  "caption": "Watch till the end 👀 Best pet? You decide.\n#pets #dog #cat #lastballstanding #marblerace #satisfying #fyp",
+  "yt_title": "Who Wins? Pet Edition 🏆 #shorts",
+  "status": "rendered",
+  "views": null
  }
 ]
