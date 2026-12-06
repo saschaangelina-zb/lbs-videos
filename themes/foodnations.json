@@ -1,0 +1,45 @@
+{
+"slug": "foodnations",
+"title": "BEST FOOD COUNTRY EDITION",
+"hint": "WHO HAS THE BEST FOOD?",
+"next": "Which country is missing?",
+"tags": "#countryballs #food #countries",
+"floaters": [
+"🍝",
+"🍜"
+],
+"items": [
+[
+"ITA",
+"Italy"
+],
+[
+"JPN",
+"Japan"
+],
+[
+"IND",
+"India"
+],
+[
+"THA",
+"Thailand"
+],
+[
+"FRA",
+"France"
+],
+[
+"TUR",
+"Turkey"
+],
+[
+"GRE",
+"Greece"
+],
+[
+"KOR",
+"South Korea"
+]
+]
+}

@@ -1,5 +1,5 @@
 """Pick the next theme, render one Last Ball Standing video and print post data as JSON.
-usage: python3 gen/make_video.py SLOT   (SLOT = 12, 18 or 21)
+usage: python3 gen/make_video.py SLOT   (SLOT = full hour of the post, e.g. 12 or 21)
 """
 import json, os, sys, glob, datetime, subprocess, random
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,7 +49,13 @@ cands.sort(key=lambda s: last_used.get(s, -1))
 # prefer themes that performed well (views stored in log by the weekly review), else least recently used
 perf = {}
 for e in log:
-    if e.get("views") is not None: perf.setdefault(e["theme"], []).append(e["views"])
+    if e.get("views") is not None and not e.get("partial"): perf.setdefault(e["theme"], []).append(e["views"])
+# one flag theme + one emoji theme per day; which half of the day gets the flags alternates daily,
+# so theme kind and posting time can be compared separately in the weekly review
+is_flags = lambda s: all(len(c) == 3 and c.isupper() for c, _ in themes[s]["items"])
+evening = SLOT.isdigit() and int(SLOT) >= 17
+want_flags = (today.toordinal() % 2 == 0) == evening
+cands = [s for s in cands if is_flags(s) == want_flags] or cands
 pool = cands[:6]
 if perf and random.random() < 0.5:
     pool.sort(key=lambda s: -(sum(perf.get(s, [0])) / max(1, len(perf.get(s, [0])))))
@@ -67,16 +73,19 @@ n = len(T["items"]); br = 58 if n >= 8 else 64 if n >= 6 else 70
 sim.BR = br; items = [(str(k), str(k)) for k in range(n)]
 off = (n_run * 997 + 123) % 90000
 best = None
-for gg in (0.6, 0.7):
-    for seed in range(off, off + 250):
-        t, el, w = sim.run_headless(seed, gap0=22, gap_growth=gg, items=items)
-        if w is None: continue
-        gaps = [b - a for a, b in zip([0] + el, el)]
-        if el[0] < 3 and 24 < t < 33 and max(gaps) < 8 and gaps[-1] > 3:
-            sc = -abs(t - 28) - max(gaps) + gaps[-1]
-            if best is None or sc > best[0]: best = (sc, seed, gg)
+# (latest first elimination, shortest round, longest round, longest pause, shortest final); second row = fallback
+for first, tmin, tmax, pause, fin in ((2, 16, 22, 6, 2), (3, 14, 26, 8, 1)):
+    for gg in (0.9, 1.2, 1.6):
+        for seed in range(off, off + 250):
+            t, el, w = sim.run_headless(seed, gap0=22, gap_growth=gg, items=items)
+            if w is None: continue
+            gaps = [b - a for a, b in zip([0] + el, el)]
+            if el[0] < first and tmin < t < tmax and max(gaps) < pause and gaps[-1] > fin:
+                sc = -abs(t - 19) - max(gaps) + gaps[-1]
+                if best is None or sc > best[0]: best = (sc, seed, gg, round(t, 1), round(el[0], 1))
+        if best: break
     if best: break
-_, seed, gg = best
+_, seed, gg, round_s, first_out = best
 os.makedirs(os.path.join(ROOT, "videos"), exist_ok=True)
 name = f"lbs_{today:%Y%m%d}_{SLOT}_{slug}"
 raw = f"/tmp/{name}_raw.mp4"; final = os.path.join(ROOT, "videos", name + ".mp4")
@@ -92,6 +101,6 @@ if not hint.endswith((".", "?", "!")): hint += "."
 caption = CAP[n_run % len(CAP)].format(hint=hint) + "\n" + T["tags"] + " #lastballstanding #marblerace #satisfying #fyp"
 yt_title = f"Who Wins? {T['title'].title()} 🏆 #shorts"
 entry = dict(date=str(today), slot=SLOT, theme=slug, file=f"videos/{name}.mp4", seed=seed, gg=gg,
-             melody=cfg["melody"], caption=caption, yt_title=yt_title, status="rendered", views=None)
+             melody=cfg["melody"], bg=cfg["bg"], round_s=round_s, first_out=first_out, caption=caption, yt_title=yt_title, status="rendered", views=None)
 log.append(entry); json.dump(log, open(LOG, "w"), ensure_ascii=False, indent=1)
 print(json.dumps(entry, ensure_ascii=False))

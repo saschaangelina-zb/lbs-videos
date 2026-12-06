@@ -1,0 +1,22 @@
+# Last Ball Standing – Erkenntnisse (Wochenauswertung, neueste zuerst)
+
+Hinweise zu den Daten: `views/likes/comments` in log.json = TikTok + YouTube zusammen, Aufteilung in `by_channel`.
+`partial: true` = ein Kanal fehlt oder ist noch nicht gemessen (nächste Woche nachtragen); zählt nicht für die Themenwahl.
+Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
+
+## 2026-12-06 (Posts seit 29.11. abends)
+- Total 22'880 Views (TikTok 4'797 / 16 Posts, YouTube 18'083 / 15 Posts), 181 Likes, 15 Kommentare, 2 Shares. Davon sind 10 Videos automatisch erzeugt, der Rest ältere, von Hand gepostete.
+- Top: Westeuropa 2'447, K-Pop «Every winner» 1'876 (von Hand gepostet), Tiere 1'865.
+- Themen-Art: Westeuropa klar vorne (TikTok 12.9 s Wiedergabe, 6 Kommentare, 2 Shares). Aber Nordic (250 / 6.8 s) und Asien (226 / 6.0 s) waren auf TikTok nur Durchschnitt. «Länder gewinnen» ist also noch eine Vermutung, gestützt auf ein Video. Auf YouTube lagen alle 3 Länder-Videos (1'168–1'715) über dem Schnitt der Emoji-Videos.
+- Wiedergabedauer TikTok: meist 5–8 s von rund 33 s.
+- Videolänge: alle 30–34 s, also noch kein Vergleich möglich.
+- Zeiten (Schnitt TikTok / YouTube): 12 Uhr 360 / 890, 18 Uhr 390 / 1'157, 21 Uhr 435 / 1'292. 12 Uhr etwas schwächer, aber nur 3–4 Videos pro Slot, und das 21-Uhr-Plus kommt vor allem von Westeuropa. Zeiten bleiben 12/21.
+- Melodie/Hintergrund: nur 1 Video mit Melodie im Log, Hintergrund wurde nicht geloggt. Noch keine Aussage.
+- Fehler: Nordic auf YouTube (5.12., 18 Uhr) nicht gesendet, «daily posting limit» bei 3 Posts pro Tag. Liegt als Entwurf in Buffer und geht nicht von selbst raus.
+
+### Änderungen ab 2026-12-06, 21 Uhr
+1. Tempo: Runde 16–22 s statt 24–33 s, erster Rauswurf unter 2 s statt 3 s (Video ca. 22–28 s). Messen an: TikTok avg_watch, absolut und als Anteil der Länge.
+2. Themenwahl: pro Tag 1 Flaggen- und 1 Emoji-Thema, das Zeitfenster wechselt täglich. Messen an: Views nach Themen-Art und Slot getrennt.
+- Neue Themen: centraleurope, foodnations, travel, footballfans, hearts. Keine entfernt (noch keines mit 3 Läufen).
+- Log speichert neu `bg`, `round_s`, `first_out`.
+- Technik: temporäre Renderdateien (bis 65 MB) wurden mit ins Repo geladen, GitHub blockiert ab 100 MB. Jetzt per .gitignore ausgeschlossen.

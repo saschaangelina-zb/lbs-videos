@@ -1,0 +1,44 @@
+{
+"slug": "footballfans",
+"title": "FOOTBALL FANS EDITION",
+"hint": "WHO HAS THE LOUDEST FANS?",
+"next": "Which country is missing?",
+"tags": "#football #countryballs #soccer",
+"floaters": [
+"⚽"
+],
+"items": [
+[
+"TUR",
+"Turkey"
+],
+[
+"ARG",
+"Argentina"
+],
+[
+"BRA",
+"Brazil"
+],
+[
+"POL",
+"Poland"
+],
+[
+"ENG",
+"England"
+],
+[
+"GER",
+"Germany"
+],
+[
+"POR",
+"Portugal"
+],
+[
+"NED",
+"Netherlands"
+]
+]
+}

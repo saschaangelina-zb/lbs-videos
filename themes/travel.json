@@ -1,0 +1,44 @@
+{
+"slug": "travel",
+"title": "DREAM TRIP EDITION",
+"hint": "WHERE WOULD YOU GO?",
+"next": "Which country is missing?",
+"tags": "#travel #countryballs #countries",
+"floaters": [
+"🌴"
+],
+"items": [
+[
+"JPN",
+"Japan"
+],
+[
+"ISL",
+"Iceland"
+],
+[
+"GRE",
+"Greece"
+],
+[
+"THA",
+"Thailand"
+],
+[
+"BRA",
+"Brazil"
+],
+[
+"ITA",
+"Italy"
+],
+[
+"USA",
+"USA"
+],
+[
+"IDN",
+"Indonesia"
+]
+]
+}

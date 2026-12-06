@@ -1,0 +1,44 @@
+{
+"slug": "hearts",
+"title": "HEART COLOR EDITION",
+"hint": "WHAT'S YOUR COLOR?",
+"next": "What should battle next?",
+"tags": "#hearts #colors #aesthetic",
+"floaters": [
+"✨"
+],
+"items": [
+[
+"❤️",
+"Red"
+],
+[
+"🧡",
+"Orange"
+],
+[
+"💛",
+"Yellow"
+],
+[
+"💚",
+"Green"
+],
+[
+"💙",
+"Blue"
+],
+[
+"💜",
+"Purple"
+],
+[
+"🖤",
+"Black"
+],
+[
+"🤍",
+"White"
+]
+]
+}
