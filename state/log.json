@@ -337,7 +337,11 @@
   "first_out": 0.9,
   "caption": "Who has the loudest fans? Who's your pick? 👇\n#football #countryballs #soccer #lastballstanding #marblerace #satisfying #fyp",
   "yt_title": "Who Wins? Football Fans Edition 🏆 #shorts",
-  "status": "rendered",
-  "views": null
+  "status": "scheduled",
+  "views": null,
+  "buffer_ids": [
+   "6b15ba520b3f568c37d61494",
+   "6b15ba521c3199c0f2c847ec"
+  ]
  }
 ]
