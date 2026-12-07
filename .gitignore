@@ -1,3 +1,5 @@
 __pycache__/
 gen/video_*.mp4
 gen/audio_*.wav
+peglas/out/
+__pycache__/
