@@ -56,3 +56,4 @@ Known ship that worked: Maddie x Mateo.
 ## Already made but NOT yet distributed (0 views) – may be re-posted once, on their own day
 - tag_the_friend (engine/archive/tag_the_friend.py), pause_your_year (archive/pause_your_year.py)
 - your_type girls/boys (archive/your_type.py) – Sascha posts boys himself on 7 Dec 2026, girls later
+- skye_5min_snow (videos/peglas_2026-12-07.mp4, made + sent to Sascha 7 Dec) – first check if he posted it; if not, it is the next daily post

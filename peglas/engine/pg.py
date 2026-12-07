@@ -802,6 +802,7 @@ D = ASSETS
 MOUTH = {"sasha": (48, 77), "sienna": (49, 78), "skye": (46, 78), "ivy": (47, 77), "maddie": (39, 77),
          "enzo": (47, 80), "jaylen": (47, 80), "blaze": (47, 80), "mateo": (47, 79), "kenzo": (48, 79)}
 EYEBOX = [(18, 45, 55, 70), (49, 77, 55, 70)]     # x0, x1, y0, y1 (shared grid of all sprites)
+FACE_DX = {"maddie": -8}     # her face sits 8 px further left than the shared grid
 
 
 def skin_of(rgb, al):
@@ -817,6 +818,7 @@ def build(k):
     dist = np.abs(rgb - skin).sum(2)
     bl = a.copy(); info = {"skin": tuple(int(x) for x in skin)}
     for x0, x1, y0, y1 in EYEBOX:
+        x0 += FACE_DX.get(k, 0); x1 += FACE_DX.get(k, 0)
         box = np.zeros(al.shape, bool); box[y0:y1 + 1, x0:x1 + 1] = True
         scl = box & al & (rgb.sum(2) > 560) & (dist > 60)
         if scl.sum() < 3: continue

@@ -1,5 +1,11 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-07 (run 17:20, no analytics)
+- Chrome tools were missing in the session: no numbers, comments or posting. It is unknown whether your_type_boys went live today.
+- Made "Skye: 5 min away" (snow piles up on Maddie + Sasha). Hypothesis: visible escalation (clock + snow) keeps people
+  watching to the punchline, and "Tag her" raises comments/shares above ~0. Compare with the 600-690 test pool.
+- Tech: the foreground layer of winter_street ends early, keep the camera at <= 23. Maddie's blink fixed in pg.py (FACE_DX).
+
 ## 2026-12-07 (setup)
 - Plateau: nearly every distributed video gets 600–690 views = TikTok's first test pool. Goal: beat it via watch time
   (shorter, loopable, strong first frame) and easy comments.
