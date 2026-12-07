@@ -377,7 +377,11 @@
   "first_out": 1.5,
   "caption": "Favorite Asian dish? Comment your favorite 👇\n#asianfood #sushi #ramen #lastballstanding #marblerace #satisfying #fyp",
   "yt_title": "Who Wins? Asian Food Edition 🏆 #shorts",
-  "status": "rendered",
-  "views": null
+  "status": "scheduled",
+  "views": null,
+  "buffer_ids": [
+   "6b170becb26bdf8b62ecd92f",
+   "6b170beccc9a540686f1bec9"
+  ]
  }
 ]
