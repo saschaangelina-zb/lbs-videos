@@ -24,7 +24,13 @@ In the Chrome where TikTok is logged in as **@peglas5** (see step 4 for how to f
 
 ## 3. Build the video
 - Copy `engine/template_latest.py` (or an archive script) to `engine/archive/peglas_YYYY-MM-DD_<slug>.py` and write the new video.
-- Use `scenes.render(name, t)` backdrops + `pg.put(im, key, 6, x, scenes.feet(name))` characters (scale 5–7, integer!).
+- ALWAYS use the 2.5D sets in `engine/stage.py` (Sascha's style decision, 7 Dec 2026): layered pixel-art sets with
+  parallax camera, depth blur, pixel lighting, particles. Pattern:
+      st = stage.get("cafe"); cam = stage.cam(t, DUR, 30, 5)      # gentle camera move every video
+      im = st.back(t, cam); st.put(im, "sasha", 6, 100, cam, state=...); st.front(im, t, cam)
+  Sets: bedroom cafe street_night street_day winter_street park classroom party shop court_night beach.
+  Characters: integer scale (6 standard, 5 for groups). Set-x range 0..220 (screen shows 180). A new set may be added
+  to stage.py in the same style (low-res layers, lit, parallax) when a story needs it. engine/scenes.py = old flat sets, don't use.
   Mouth/blink: `pg.blink_state(t, seed, talking)`. Icons: `pg.icon(name, px)`. Text: `pg.text_raw`, `pg.bubble`.
 - Hook text in the top third from frame 1. Keep important text away from the bottom 400 px and right 160 px (TikTok UI).
 - 8–14 s. Original music + sfx with `pg.music(...)` (moods: cute, chill, hype, tense, cozy).

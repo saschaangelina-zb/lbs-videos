@@ -41,7 +41,7 @@ Known ship that worked: Maddie x Mateo.
 2. Short: 8–14 s. Hook readable in the first frame (top third). Loop-friendly ending.
 3. Relatable, funny, sympathetic situations; running gags; easy comments (numbers, "which one are you", tag a friend).
 4. Not always all 10: one character alone, only girls, only boys, a duo. Female audience → girl friendships, boys "as seen by girls" (your type, red/green flags) do well.
-5. Scenery must match the pixel characters: use `engine/scenes.py` backdrops (same pixel size as sprite scale 6).
+5. Look: 2.5D pixel style (Sascha's choice): `engine/stage.py` sets with depth, light and a slow camera move. Never flat backgrounds, never 3D or smooth 2D.
 6. Text on screen and captions in English; every sentence starts with a capital letter. Avoid apostrophes in big pixel text if it looks odd.
 7. Closed eyes = simple lines (the rig's "blink" frame). Don't show the website game as a reason to visit.
 8. Own original music only (pg.music); no copyrighted characters, brands, songs or real people.
