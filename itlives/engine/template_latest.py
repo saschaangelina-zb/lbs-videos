@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.ndimage import gaussian_filter
 
-W, H, FPS, DUR = 1080, 1920, 30, 11.5
+W, H, FPS, DUR = 1080, 1920, 30, 9.5
 HW, HH = 540, 960
 CXh, CYh = 300, 440
 PXh, PYh = 100, 520
@@ -28,14 +28,16 @@ T_BACK = 6.2+O
 T_WOLF = -5.0
 T_BALL = -5.0
 F = 0.0
-CTA = 8.7
+CTA = 6.5
 BURG = (-10, -9); T_BURG = -9; GLOW = (1.0, 2.8)
-EVO = (0.4, 1.4); T_EVO = 1.4; DOT = (5.4, 6.1); T_DOT = 6.1; PROG = 7.3
+EVO = (200, 201); T_EVO = 6.3; DOT = (200, 201); T_DOT = 201; PROG = 7.4
+def life(t):   # 1 = bright, 0.16 = almost gone; it comes back exactly at T_EVO
+    return 1 - 0.84*ss((t-1.9)/3.6) if t < T_EVO else 0.16 + 0.84*ss((t-T_EVO)/0.35)
 FUSE = (-3, -2.5); T_FUSE = -2.5
 SHAKE = (-20, -19); T_SALT = -100; SPEAK2 = (-5, -4)
-def shrink(t): return 1 + 0.07*win(t, T_BURG, T_BURG+1.1, 0.15, 0.5)
+def shrink(t): return 0.72 + 0.28*(life(t)-0.16)/0.84 + 0.10*win(t, T_EVO, T_EVO+0.9, 0.2, 0.5)
 PANEL_IN = (100, 101); SUCK = (102, 103); T_GULP = 103; T_BURP = 104; T_THREAT = 105
-ITEM1 = (3.0, 3.8); T_RUDE = 3.8
+ITEM1 = (200, 201); T_RUDE = 201
 ITEM2 = (102, 103); T_CURSE = 103
 ITEM3 = (104, 105); T_PEA = 105; T_SPIT = 106
 DIA = (-10, -9.5); T_DIA = -9.5; SHINE = (-10, -9.5); T_GEM = -5
@@ -138,7 +140,7 @@ def render_particles(t):
         cols = cols*(1-0.7*cr) + (0.55*rain + 0.45*np.array([0.85, 0.97, 1.0]))*0.7*cr
     pe_ = win(t, T_PEA, T_SPIT+0.2, 0.1, 0.2)
     if pe_ > 0: cols = cols*(1-0.5*pe_) + np.array([0.45, 0.9, 0.35])*0.5*pe_
-    w = bright*fade*np.where(drifter, 2.2, 1.0)*(1 + 0.35*magic(t) + 0.6*win(t, T_EVO, T_EVO+1.6, 0.1, 0.6))
+    w = life(t)*bright*fade*np.where(drifter, 2.2, 1.0)*(1 + 0.35*magic(t) + 0.6*win(t, T_EVO, T_EVO+1.6, 0.1, 0.6))
     ok = (px >= 0) & (px < HW) & (py >= 0) & (py < HH)
     xi = px[ok].astype(int); yi = py[ok].astype(int)
     for ch in range(3): np.add.at(buf[:, :, ch], (yi, xi), (w*cols[:, ch])[ok])
@@ -174,7 +176,7 @@ def render_particles(t):
             tip = (cx + sx*(0.70+tw)*Rb, cy - (0.80 + 0.55*e)*Rb)
             ex_ = b1[0] + u1*(b2[0]-b1[0]) + u2*(tip[0]-b1[0]); ey_ = b1[1] + u1*(b2[1]-b1[1]) + u2*(tip[1]-b1[1])
             ok = (ex_ >= 0) & (ex_ < HW) & (ey_ >= 0) & (ey_ < HH)
-            for ch in range(3): np.add.at(buf[:, :, ch], (ey_[ok].astype(int), ex_[ok].astype(int)), (ebr*ecol[:, ch]*1.4*e*shrink(t)**1.6)[ok])
+            for ch in range(3): np.add.at(buf[:, :, ch], (ey_[ok].astype(int), ex_[ok].astype(int)), (ebr*ecol[:, ch]*1.4*e*life(t)*shrink(t)**1.6)[ok])
     return buf, cx, cy
 
 def puppy_pos(t):
@@ -399,14 +401,14 @@ def draw_magic(im, t, X, Y):
             rr = r - i*14; dl.ellipse([X-rr, Y-rr, X+rr, Y+rr], outline=c+(a,), width=8)
         im.alpha_composite(L.filter(ImageFilter.GaussianBlur(6))); im.alpha_composite(L)
         d = ImageDraw.Draw(im)
-    mg = magic(t)
+    mg = magic(t)*life(t)
     if mg <= 0: return
     for (x0, y0, sp, sz, ph) in MOTES:
         y = H*(1 - ((y0 + t*sp) % 1.0)); x = x0 + 20*math.sin(t*0.7 + ph)
         a = int(200*mg*(0.5 + 0.5*math.sin(t*3 + ph)))
         d.ellipse([x-sz, y-sz, x+sz, y+sz], fill=(230, 210, 255, a))
     Rb = 92*1.42*2*shrink(t)
-    for (a0, rr, ph, sp) in GLIT:
+    for (a0, rr, ph, sp) in GLIT[:int(len(GLIT)*max(0, life(t)-0.16)/0.84)]:
         tw = math.sin(t*sp + ph)
         if tw > 0.55:
             x = X + rr*Rb*0.85*math.cos(a0 + t*0.2); y = Y + rr*Rb*0.8*math.sin(a0 + t*0.2); k = 12*(tw-0.55)/0.45 + 3
@@ -495,10 +497,14 @@ def draw_gem(im, t, x, y):
     if int(t*3) % 3 == 0:
         d = ImageDraw.Draw(im); d.line([x+18, y-30, x+30, y-42], fill=(255, 255, 255, 220), width=3)
 
+def lid(t):      # blinks, then slowly falling eyelids
+    b = 1 - 0.9*max(win(t, 0.95, 1.15, 0.08, 0.08), win(t, 3.1, 3.35, 0.1, 0.1))
+    return b*(0.3 + 0.7*(life(t)-0.16)/0.84)
+def gaze(t): return -16*win(t, 0.25, 1.05, 0.15, 0.15) + 16*win(t, 1.15, 2.1, 0.15, 0.2)
 PREV = os.environ.get("PREV")
 proc = None if PREV else subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
     "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
-    "-pix_fmt", "yuv420p", "d19v.mp4"], stdin=subprocess.PIPE)
+    "-pix_fmt", "yuv420p", "d20v.mp4"], stdin=subprocess.PIPE)
 frames = [int(float(x)*FPS) for x in PREV.split(",")] if PREV else range(int(DUR*FPS))
 grain_rng = np.random.default_rng(3)
 for fi in frames:
@@ -508,7 +514,7 @@ for fi in frames:
     img = core*1.8 + bloom*2.3 + wide*2.6
     img = 1 - np.exp(-img*1.1)
     img = (img + np.array([0.012, 0.012, 0.03]))*vign[:, :, None]
-    mg = magic(t)
+    mg = magic(t)*(0.25 + 0.75*life(t))
     if mg > 0:
         b1 = np.exp(-((yy - (250 + 50*np.sin(xx/80 + t*0.6)))/55)**2)
         b2 = np.exp(-((yy - (720 + 60*np.sin(xx/95 - t*0.45 + 1.0)))/70)**2)
@@ -554,7 +560,7 @@ for fi in frames:
             elif mode == "wide":
                 dl.ellipse([ex-30*es, ey0-40*es, ex+30*es, ey0+40*es], fill=(235, 250, 255, 255))
             else:
-                dl.ellipse([ex-25*es, ey0-34*es, ex+25*es, ey0+34*es], fill=(235, 250, 255, 255))
+                eh = 34*es*lid(t); dl.ellipse([ex-25*es, ey0-eh, ex+25*es, ey0+eh], fill=(235, 250, 255, int(255*(0.45+0.55*life(t)))))
         glow = layer.filter(ImageFilter.GaussianBlur(16))
         glc = Image.new("RGBA", (W, H), (90, 210, 255, 0)); glc.putalpha(glow.getchannel("A").point(lambda v: int(v*0.9)))
         im.alpha_composite(glc); im.alpha_composite(layer)
@@ -564,9 +570,9 @@ for fi in frames:
                 ex = X + s_*64*es + 2*math.sin(t*60); d2_.ellipse([ex-5, ey0-5, ex+5, ey0+5], fill=(10, 8, 25, 255))
         if mode == "normal":
             d2_ = ImageDraw.Draw(im); gy = 12 if (ITEM1[0] <= t < T_RUDE or ITEM2[0] <= t < T_CURSE or ITEM3[0] <= t < T_PEA) else 0
-            gxx = -14 if T_SPIT+0.3 <= t < T_SPIT+1.6 else 0
+            gxx = gaze(t)
             for s_ in (-1, 1):
-                ex = X + s_*64*es; ph = 22*es*(0.55 if (T_THREAT <= t < CTA) else 1)
+                ex = X + s_*64*es; ph = 22*es*lid(t)
                 d2_.ellipse([ex+gxx-7*es, ey0+gy-ph, ex+gxx+7*es, ey0+gy+ph], fill=(10, 8, 25, 255))
     draw_ring(im, t, X, Y + 20, False)
     draw_puppy_face(im, t)
@@ -608,32 +614,25 @@ for fi in frames:
         if lab and t >= la:
             al2 = int(255*win(t, la, b, 0.1, 0.3))
             if al2: d.text((W//2, 1300), lab, font=fR, fill=labcol+(al2,), anchor="mm")
-    cap("iDrinkDiesel", "\u201cevolve!\u201d", 0.1, 2.8)
-    al = int(255*win(t, T_EVO+0.1, 2.8, 0.1, 0.3))
-    if al: d.text((W//2, 1300), "Almost\u2026", font=fR, fill=(225, 205, 255, al), anchor="mm")
-    cap("Tyrone", "(Censored)", 2.9, 5.3)
-    al = int(255*win(t, T_RUDE+0.2, 5.3, 0.1, 0.3))
-    if al: d.text((W//2, 1300), "\u2026rude.", font=fR, fill=(255, 120, 140, al), anchor="mm")
-    cap("S3850", "(A single dot)", 5.3, PROG)
-    al = int(255*win(t, T_DOT+0.1, PROG, 0.1, 0.3))
-    if al: d.text((W//2, 1300), "It ate\u2026 a dot.", font=fR, fill=(220, 225, 245, al), anchor="mm")
-    al = int(255*win(t, PROG, CTA, 0.2, 0.3))
+    def ft(xy, txt, font, col, al):   # PIL ignores text alpha here, so fade the colour itself (dark background)
+        if al > 6: d.text(xy, txt, font=font, fill=tuple(int(c*al/255) for c in col)+(255,), anchor="mm")
+    al = int(255*(1-ss((t-2.1)/0.3)))
+    if al: ft((W//2, 1400), "It\u2019s waiting for you\u2026", fBig.font_variant(size=80), (255, 255, 255), al)
+    al = int(255*win(t, 2.5, 6.2, 0.3, 0.3))
     if al:
-        d.text((W//2, 1430), "3 comments. Not yet\u2026", font=fR, fill=(225, 205, 255, al), anchor="mm")
-        bx0, bx1, by_ = W//2 - 300, W//2 + 300, 1560
-        d.rounded_rectangle([bx0, by_-22, bx1, by_+22], 22, outline=(225, 205, 255, al), width=4)
-        d.rounded_rectangle([bx0+6, by_-16, bx0+6+int((600-12)*0.3*ss((t-PROG)/0.6)), by_+16], 16, fill=(225, 205, 255, al))
+        ft((W//2, 1380), "Without comments,", fR, (235, 240, 255), al)
+        ft((W//2, 1465), "it fades.", fR, (235, 240, 255), al)
+    al = int(255*win(t, 4.4, 6.2, 0.3, 0.3))
+    if al: ft((W//2, 1180), "h u n g r y .", ImageFont.truetype(MONO, 46), (225, 205, 255), al)
     if t >= CTA:
-        al = int(255*ss((t-CTA)/0.35))
-        d.text((W//2, 1400), "7 more comments", font=fBig, fill=(255, 255, 255, al), anchor="mm")
-        d.text((W//2, 1505), "= it evolves.", font=fBig, fill=(225, 205, 255, al), anchor="mm")
-        bx0, bx1, by_ = W//2 - 300, W//2 + 300, 1640
-        d.rounded_rectangle([bx0, by_-22, bx1, by_+22], 22, outline=(225, 205, 255, al), width=4)
-        d.rounded_rectangle([bx0+6, by_-16, bx0+6+int((600-12)*0.3), by_+16], 16, fill=(225, 205, 255, al))
-        d.text((W//2, by_+70), "3 / 10", font=ImageFont.truetype(MONO, 40), fill=(225, 205, 255, al), anchor="mm")
+        al = int(255*ss((t-CTA)/0.3))
+        ft((W//2, 1390), "Comment anything", fBig, (255, 255, 255), al)
+        ft((W//2, 1495), "to keep it alive.", fBig, (225, 205, 255), al)
+        al = int(255*ss((t-PROG)/0.3))
+        ft((W//2, 1625), "10 comments = it evolves.", fT, (150, 220, 255), al)
     d.text((W//2, 1820), "@itlivesinthecomments", font=fM, fill=(150, 160, 200, 150), anchor="mm")
-    d.text((70, 150), "DAY 019", font=fM, fill=(150, 220, 255, 170))
-    d.text((W-70, 150), "NEXT FORM: 3/10", font=fM, fill=(225, 205, 255, 200), anchor="ra")
+    d.text((70, 150), "DAY 020", font=fM, fill=(150, 220, 255, 170))
+    d.text((W-70, 150), "NEXT FORM: 10 COMMENTS", font=fM, fill=(225, 205, 255, 200), anchor="ra")
     if PREV:
         im.convert("RGB").resize((360, 640)).save(f"q_{fi}.png"); continue
     proc.stdin.write(im.convert("RGB").tobytes())
@@ -657,18 +656,18 @@ def gulp(f0=260, v=0.4):
     return (v*np.exp(-tl*11)*np.sin(2*np.pi*np.cumsum(f)/SR)).astype(np.float32)
 dr = (np.sin(2*np.pi*41*ts) + 0.7*np.sin(2*np.pi*55*ts+1))
 a += (0.08*dr).astype(np.float32)
-add(gulp(380, 0.6), T_EVO)
-L = 1.5; tl = np.arange(int(SR*L))/SR
+for k_, (tb, v) in enumerate([(0.3, .5), (1.2, .5), (2.1, .5), (3.1, .42), (4.2, .34), (5.5, .25)]):   # heartbeat slows down
+    add(thump(62, v), tb); add(thump(52, v*0.7), tb+0.2)
+for k_, f in enumerate([523.3, 440, 392, 329.6, 261.6]): add(bell([f], 0.045, 1.6), 2.3+k_*0.7)
+L = 2.2; tl = np.arange(int(SR*L))/SR
 choir = sum(np.sin(2*np.pi*f*tl) for f in (261.6, 329.6, 392, 523.3))*np.sin(np.pi*tl/L)
-add((0.05*choir).astype(np.float32), T_EVO)
-add(gulp(300, 0.6), T_RUDE); add(bell([880, 1108.7], 0.05, 0.6), T_RUDE+0.3)
-add(gulp(900, 0.2), T_DOT); add(bell([1568], 0.04, 0.5), T_DOT+0.1)
-for k_, f in enumerate([392, 440, 523.3]): add(bell([f], 0.04, 1.0), PROG+k_*0.15)
-add(thump(40, 0.9, 1.2), CTA); add(bell([523.3, 659.3, 784, 1046.5], 0.06, 2.4), CTA)
+add((0.06*choir).astype(np.float32), T_EVO)
+add(thump(40, 0.9, 1.2), T_EVO); add(bell([523.3, 659.3, 784, 1046.5], 0.06, 2.4), T_EVO+0.05)
+add(bell([784, 1046.5], 0.04, 1.5), PROG)
 a *= np.minimum(1, (DUR - ts)/0.4+0.3).astype(np.float32)
 a /= np.abs(a).max()/0.9
-with wave.open("d19a.wav", "wb") as w:
+with wave.open("d20a.wav", "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a*32767).astype(np.int16).tobytes())
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "d19v.mp4", "-i", "d19a.wav", "-c:v", "copy", "-c:a", "aac",
-    "-b:a", "192k", "-shortest", "itlivesinthecomments_day019.mp4"], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "d20v.mp4", "-i", "d20a.wav", "-c:v", "copy", "-c:a", "aac",
+    "-b:a", "192k", "-shortest", "itlivesinthecomments_day020.mp4"], check=True)
 print("ok")

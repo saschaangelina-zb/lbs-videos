@@ -21,6 +21,7 @@ Goal: make money long-term with this account.
   - If the day-018 video reaches 10 comments → next video: evolution with real glowing wings (permanent trait).
   - If not → show progress bar "x / 10" and "Not yet…", keep the goal running.
 - Day 019 (06.12.): ate "evolve!" (iDrinkDiesel), a censored word (Tyrone) and a single dot (S3850). Goal now 3/10 – CTA "7 more comments = it evolves". Count comments on day 018 + 019 together towards the 10.
+- Day 020 (07.12., sent to Sascha, not posted by the run): waiting video. It fades without comments, says "h u n g r y .", then wakes up with flickering wings. CTA "Comment anything to keep it alive. 10 comments = it evolves." No fans' comments eaten; day 019 comments still have to be eaten in the next video. If it was posted, count its comments towards the 10 too.
 
 ## Regular fans (thank / tag them)
 srd.93 (most loyal, "its favorite human"), iDrinkDiesel (ginger, dango, salt, burger dog meme), nearyou2close, 04, gianni85226, LOWKI, Nlatuh.

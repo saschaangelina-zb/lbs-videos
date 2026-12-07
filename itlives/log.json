@@ -35,7 +35,18 @@
         "S3850: ."
       ],
       "note": "Goal progress 3/10, CTA 7 more comments = it evolves"
+    },
+    {
+      "day": 20,
+      "date": "2026-12-07",
+      "time": "20:20 (made, not posted by the run)",
+      "file": "videos/itlives_day020.mp4",
+      "caption": "It's waiting for you… Without comments, it fades. What should it eat next? #itlivesinthecomments #digitalcreature #fyp",
+      "comments_used": [],
+      "experiment": "E1 visible stakes: it fades without comments; 9.5 s, no lore",
+      "status": "failed: no Chrome tools in the run, video sent to Sascha for manual posting"
     }
   ],
-  "insight_2026-12-06": "Day 001 (pure birth video, no lore) has 15.2K views - by far the best. Days 002-019 mostly 60-230."
+  "insight_2026-12-06": "Day 001 (pure birth video, no lore) has 15.2K views - by far the best. Days 002-019 mostly 60-230.",
+  "next_run_note": "Comments on day 019 have NOT been read yet (last_read_video day019 only means its own source comments were used). Read day 019 and later. If day 020 is visible on the profile, Sascha posted it: set its status to posted and use day 21. If not, reuse number 20."
 }
