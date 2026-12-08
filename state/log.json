@@ -397,7 +397,11 @@
   "first_out": 0.8,
   "caption": "Only one survives the ring. Sweetest wins. 👇\n#dessert #sweets #cake #lastballstanding #marblerace #satisfying #fyp",
   "yt_title": "Who Wins? Dessert Edition 🏆 #shorts",
-  "status": "rendered",
-  "views": null
+  "status": "scheduled",
+  "views": null,
+  "buffer_ids": [
+   "6b17de8407c0aaa851d5415b",
+   "6b17de858d4c04cb21ec058b"
+  ]
  }
 ]
