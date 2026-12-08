@@ -1,5 +1,10 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-08 (run 17:25, no analytics)
+- Chrome tools missing again (2nd day): no numbers, comments or posting. Status of your_type_boys and skye_5min_snow unknown.
+- Made "POV: You text Mateo" (messages pile up, he answers "k", then a playlist). Hypothesis: POV + left on read fits the
+  88 % female audience, and a yes/no question gets more comments than "tag her". Compare with skye_5min_snow.
+
 ## 2026-12-07 (run 17:20, no analytics)
 - Chrome tools were missing in the session: no numbers, comments or posting. It is unknown whether your_type_boys went live today.
 - Made "Skye: 5 min away" (snow piles up on Maddie + Sasha). Hypothesis: visible escalation (clock + snow) keeps people
