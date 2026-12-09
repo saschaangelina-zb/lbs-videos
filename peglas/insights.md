@@ -1,5 +1,11 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-09 (run 17:25, no analytics)
+- Chrome tools missing for the 3rd day in a row: no numbers, comments or posting. Status of skye_5min_snow and mateo_reply_playlist unknown.
+- Made "Sasha: Just one pic" (cafe, Sasha + Ivy duo): a pic counter races 1 -> 200 while Ivy's cocoa freezes and she falls asleep.
+  Hypothesis: a rising number is a strong retention hook (people wait for the end count), and "drop a number" is the easiest comment.
+- Backlog of unposted videos now 3 (07, 08, 09 Dec). Post one per day, oldest first, once the browser works again.
+
 ## 2026-12-08 (run 17:25, no analytics)
 - Chrome tools missing again (2nd day): no numbers, comments or posting. Status of your_type_boys and skye_5min_snow unknown.
 - Made "POV: You text Mateo" (messages pile up, he answers "k", then a playlist). Hypothesis: POV + left on read fits the

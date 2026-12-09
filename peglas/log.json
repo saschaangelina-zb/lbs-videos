@@ -2,34 +2,241 @@
   "account": "@peglas5",
   "note": "Stats as of 2026-12-07 (manual posts by Sascha). views/likes/comments.",
   "entries": [
-    {"date": "2026-11-25", "slug": "which_one_are_you", "views": 1700, "likes": 24, "comments": 0, "format": "which one are you (birth year)"},
-    {"date": "2026-11-26", "slug": "birth_year_what_did_you_get", "views": 676, "likes": 13, "comments": 0},
-    {"date": "2026-11-26", "slug": "crew_file_sasha", "views": 677, "likes": 9, "comments": 1},
-    {"date": "2026-11-26", "slug": "crew_file_sienna", "views": 625, "likes": 14, "comments": 1},
-    {"date": "2026-11-26", "slug": "crew_file_skye", "views": 659, "likes": 8, "comments": 1},
-    {"date": "2026-11-26", "slug": "crew_file_ivy", "views": 671, "likes": 6, "comments": 1},
-    {"date": "2026-11-26", "slug": "crew_file_maddie", "views": 5, "likes": 1, "comments": 1, "note": "5th post that day -> not distributed"},
-    {"date": "2026-11-27", "slug": "crew_file_enzo", "views": 677, "likes": 7, "comments": 0},
-    {"date": "2026-11-27", "slug": "crew_file_jaylen", "views": 0, "note": "multiple posts same day"},
-    {"date": "2026-11-27", "slug": "crew_file_blaze", "views": 2, "note": "multiple posts same day"},
-    {"date": "2026-11-27", "slug": "crew_file_mateo", "views": 613, "likes": 10, "comments": 0},
-    {"date": "2026-11-27", "slug": "crew_file_kenzo", "views": 657, "likes": 19, "comments": 0},
-    {"date": "2026-11-29", "slug": "dating_app_ships", "views": 662, "likes": 13, "comments": 0},
-    {"date": "2026-11-30", "slug": "group_chat_trip", "views": 644, "likes": 9, "comments": 0},
-    {"date": "2026-11-30", "slug": "group_chat_secret_santa", "views": 644, "likes": 14, "comments": 0},
-    {"date": "2026-11-30", "slug": "would_never_say", "views": 0, "note": "3rd post that day"},
-    {"date": "2026-12-01", "slug": "phonk_edit_pick_your_player", "views": 610, "likes": 6, "comments": 0},
-    {"date": "2026-12-01", "slug": "flags_boys", "views": 0, "note": "2nd post that day"},
-    {"date": "2026-12-01", "slug": "flags_girls", "views": 691, "likes": 18, "comments": 0},
-    {"date": "2026-12-01", "slug": "game_only_1_percent", "views": 640, "likes": 6, "comments": 3},
-    {"date": "2026-12-02", "slug": "million_dollars_voices", "views": 607, "likes": 10, "comments": 0},
-    {"date": "2026-12-02", "slug": "crew_reacts_cases", "views": 1, "note": "2nd post that day"},
-    {"date": "2026-12-03", "slug": "pause_2027", "views": 1, "note": "account throttled after many posts"},
-    {"date": "2026-12-04", "slug": "pov_cutest_website", "views": 649, "likes": 4, "comments": 0},
-    {"date": "2026-12-04", "slug": "tag_the_friend", "views": 0, "note": "2nd post that day -> can be reposted"},
-    {"date": "2026-12-06", "slug": "huss_jaylen_trend", "views": 646, "likes": 8, "comments": 0},
-    {"date": "2026-12-07", "slug": "your_type_boys", "status": "posted by Sascha (planned)"},
-    {"date": "2026-12-07", "time": "17:30", "slug": "skye_5min_snow", "script": "archive/peglas_2026-12-07_skye_snow.py", "video": "videos/peglas_2026-12-07.mp4", "characters": ["maddie", "sasha", "skye"], "scene": "winter_street", "format": "story gag, time jumps", "series": "Skye: 5 min away", "caption": "Skye is always 5 min away. Who is the Skye in your group? Tag her! #pixelart #peglas #bestfriends #alwayslate #winter", "experiment": "single-character series + tag-a-friend CTA + 2.5D set", "status": "sent", "note": "No Chrome tools in this run, NOT posted by Claude. Check @peglas5 first; if Sascha has not posted it, use it as the next daily post."},
-    {"date": "2026-12-08", "time": "17:30", "slug": "mateo_reply_playlist", "script": "archive/peglas_2026-12-08_mateo_reply.py", "video": "videos/peglas_2026-12-08.mp4", "characters": ["mateo"], "scene": "bedroom", "format": "POV, escalation + sweet twist", "series": "Mateo replies 3 days later", "caption": "Mateo replies 3 days later. Would you forgive him? Yes or no? #pixelart #peglas #pov #leftonread #texting", "experiment": "POV with one boy + yes/no question", "status": "sent", "note": "No Chrome tools in this run (2nd day in a row), NOT posted by Claude. Check @peglas5 first."}
+    {
+      "date": "2026-11-25",
+      "slug": "which_one_are_you",
+      "views": 1700,
+      "likes": 24,
+      "comments": 0,
+      "format": "which one are you (birth year)"
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "birth_year_what_did_you_get",
+      "views": 676,
+      "likes": 13,
+      "comments": 0
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "crew_file_sasha",
+      "views": 677,
+      "likes": 9,
+      "comments": 1
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "crew_file_sienna",
+      "views": 625,
+      "likes": 14,
+      "comments": 1
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "crew_file_skye",
+      "views": 659,
+      "likes": 8,
+      "comments": 1
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "crew_file_ivy",
+      "views": 671,
+      "likes": 6,
+      "comments": 1
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "crew_file_maddie",
+      "views": 5,
+      "likes": 1,
+      "comments": 1,
+      "note": "5th post that day -> not distributed"
+    },
+    {
+      "date": "2026-11-27",
+      "slug": "crew_file_enzo",
+      "views": 677,
+      "likes": 7,
+      "comments": 0
+    },
+    {
+      "date": "2026-11-27",
+      "slug": "crew_file_jaylen",
+      "views": 0,
+      "note": "multiple posts same day"
+    },
+    {
+      "date": "2026-11-27",
+      "slug": "crew_file_blaze",
+      "views": 2,
+      "note": "multiple posts same day"
+    },
+    {
+      "date": "2026-11-27",
+      "slug": "crew_file_mateo",
+      "views": 613,
+      "likes": 10,
+      "comments": 0
+    },
+    {
+      "date": "2026-11-27",
+      "slug": "crew_file_kenzo",
+      "views": 657,
+      "likes": 19,
+      "comments": 0
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "dating_app_ships",
+      "views": 662,
+      "likes": 13,
+      "comments": 0
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "group_chat_trip",
+      "views": 644,
+      "likes": 9,
+      "comments": 0
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "group_chat_secret_santa",
+      "views": 644,
+      "likes": 14,
+      "comments": 0
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "would_never_say",
+      "views": 0,
+      "note": "3rd post that day"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "phonk_edit_pick_your_player",
+      "views": 610,
+      "likes": 6,
+      "comments": 0
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "flags_boys",
+      "views": 0,
+      "note": "2nd post that day"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "flags_girls",
+      "views": 691,
+      "likes": 18,
+      "comments": 0
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "game_only_1_percent",
+      "views": 640,
+      "likes": 6,
+      "comments": 3
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "million_dollars_voices",
+      "views": 607,
+      "likes": 10,
+      "comments": 0
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "crew_reacts_cases",
+      "views": 1,
+      "note": "2nd post that day"
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "pause_2027",
+      "views": 1,
+      "note": "account throttled after many posts"
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "pov_cutest_website",
+      "views": 649,
+      "likes": 4,
+      "comments": 0
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "tag_the_friend",
+      "views": 0,
+      "note": "2nd post that day -> can be reposted"
+    },
+    {
+      "date": "2026-12-06",
+      "slug": "huss_jaylen_trend",
+      "views": 646,
+      "likes": 8,
+      "comments": 0
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "your_type_boys",
+      "status": "posted by Sascha (planned)"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "17:30",
+      "slug": "skye_5min_snow",
+      "script": "archive/peglas_2026-12-07_skye_snow.py",
+      "video": "videos/peglas_2026-12-07.mp4",
+      "characters": [
+        "maddie",
+        "sasha",
+        "skye"
+      ],
+      "scene": "winter_street",
+      "format": "story gag, time jumps",
+      "series": "Skye: 5 min away",
+      "caption": "Skye is always 5 min away. Who is the Skye in your group? Tag her! #pixelart #peglas #bestfriends #alwayslate #winter",
+      "experiment": "single-character series + tag-a-friend CTA + 2.5D set",
+      "status": "sent",
+      "note": "No Chrome tools in this run, NOT posted by Claude. Check @peglas5 first; if Sascha has not posted it, use it as the next daily post."
+    },
+    {
+      "date": "2026-12-08",
+      "time": "17:30",
+      "slug": "mateo_reply_playlist",
+      "script": "archive/peglas_2026-12-08_mateo_reply.py",
+      "video": "videos/peglas_2026-12-08.mp4",
+      "characters": [
+        "mateo"
+      ],
+      "scene": "bedroom",
+      "format": "POV, escalation + sweet twist",
+      "series": "Mateo replies 3 days later",
+      "caption": "Mateo replies 3 days later. Would you forgive him? Yes or no? #pixelart #peglas #pov #leftonread #texting",
+      "experiment": "POV with one boy + yes/no question",
+      "status": "sent",
+      "note": "No Chrome tools in this run (2nd day in a row), NOT posted by Claude. Check @peglas5 first."
+    },
+    {
+      "date": "2026-12-09",
+      "time": "17:30",
+      "slug": "sasha_one_pic",
+      "script": "archive/peglas_2026-12-09_sasha_one_pic.py",
+      "video": "videos/peglas_2026-12-09.mp4",
+      "characters": [
+        "sasha",
+        "ivy"
+      ],
+      "scene": "cafe",
+      "format": "counter escalation + loop ending",
+      "series": "Sasha selfie count",
+      "caption": "Sasha said just one pic. How many pics do you take before you eat? Drop a number! #pixelart #peglas #bestfriends #selfie #cozy",
+      "experiment": "girl duo + counter as retention hook + number comment",
+      "status": "sent",
+      "note": "No Chrome tools in this run (3rd day in a row), NOT posted by Claude."
+    }
   ]
 }
