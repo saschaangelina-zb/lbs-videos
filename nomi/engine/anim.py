@@ -2,7 +2,8 @@ import bpy, math, random, sys, os
 from mathutils import Vector
 
 # Build the scene from the approved concept (everything before the render call)
-src = open("/home/claude/form2/concept.py").read()
+HERE = os.path.dirname(os.path.abspath(__file__))
+src = open(os.path.join(HERE, "concept.py")).read()
 src = src.split("sc.render.filepath = OUT")[0]
 src = src.replace('ps = e.modifiers.new("fur", "PARTICLE_SYSTEM").particle_system.settings', 'raise RuntimeError("no fur in animation")')
 exec(src)
@@ -21,7 +22,7 @@ FPS = 24; DUR = 10.0; NF = int(FPS*DUR)
 RES = os.environ.get("RES", "540x960").split("x")
 SAMPLES = int(os.environ.get("SAMPLES", "12"))
 FRAMES = os.environ.get("FRAMES")   # e.g. "1,60,120" for previews
-OUTDIR = os.environ.get("OUTDIR", "/home/claude/form2/frames")
+OUTDIR = os.environ.get("OUTDIR", os.path.join(HERE, "frames"))
 os.makedirs(OUTDIR, exist_ok=True)
 sc.render.resolution_x, sc.render.resolution_y = int(RES[0]), int(RES[1])
 sc.cycles.samples = SAMPLES

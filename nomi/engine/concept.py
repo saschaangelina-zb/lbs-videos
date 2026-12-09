@@ -1,7 +1,9 @@
 import bpy, math, random, sys
 from mathutils import Vector
 
-OUT = sys.argv[-1] if sys.argv[-1].endswith(".png") else "/home/claude/form2/concept.png"
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = sys.argv[-1] if sys.argv[-1].endswith(".png") else os.path.join(HERE, "concept.png")
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.engine = "CYCLES"

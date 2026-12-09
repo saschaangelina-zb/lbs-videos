@@ -6,21 +6,27 @@ FPS, DUR = 24, 10.0
 W, H = 1080, 1920
 FB = "/usr/share/fonts/opentype/inter/Inter-Medium.otf"
 FL = "/usr/share/fonts/opentype/inter/Inter-Light.otf"
-fTop = ImageFont.truetype(FB, 60); fHi = ImageFont.truetype(FB, 112); fSub = ImageFont.truetype(FL, 62); fTag = ImageFont.truetype(FL, 30)
+HERE = os.path.dirname(os.path.abspath(__file__))
+FR = os.path.join(HERE, "fredoka.ttf")
+fTop = ImageFont.truetype(FR, 74); fHi = ImageFont.truetype(FR, 138); fSub = ImageFont.truetype(FR, 72); fTag = ImageFont.truetype(FR, 34)
 T_LAND, T_POP, T_OPEN, T_HOP, T_HI = 2.2, 3.0, 5.0, 6.6, 7.4
 
 def ss(x): x = min(max(x, 0), 1); return x*x*(3-2*x)
 def win(t, a, b, fi=0.3, fo=0.3): return min(ss((t-a)/fi), 1-ss((t-(b-fo))/fo)) if a <= t < b else 0.0
 
-def text(im, xy, s, font, col, al, glow=(170, 140, 255)):
+def text(im, xy, s, font, col, al, glow=(170, 140, 255), sw=None):
+    # Nomi style: soft rounded font, thick dark-violet outline, gentle glow, small pop-in
     if al <= 0.01: return
+    sw = sw or max(6, font.size//9)
     L = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-    d.text(xy, s, font=font, fill=glow + (int(170*al),), anchor="mm")
-    L = L.filter(ImageFilter.GaussianBlur(14))
-    d = ImageDraw.Draw(L); d.text(xy, s, font=font, fill=col + (int(255*al),), anchor="mm")
+    d.text(xy, s, font=font, fill=glow + (int(150*al),), anchor="mm", stroke_width=sw+8, stroke_fill=glow + (int(150*al),))
+    L = L.filter(ImageFilter.GaussianBlur(18))
+    d = ImageDraw.Draw(L)
+    d.text((xy[0], xy[1]+6), s, font=font, fill=(20, 8, 45, int(160*al)), anchor="mm", stroke_width=sw, stroke_fill=(20, 8, 45, int(160*al)))
+    d.text(xy, s, font=font, fill=col + (int(255*al),), anchor="mm", stroke_width=sw, stroke_fill=(42, 22, 80, int(255*al)))
     im.alpha_composite(L)
 
-frames = sorted(glob.glob("/home/claude/form2/frames/f_*.png"))
+frames = sorted(glob.glob(os.path.join(os.environ.get("FRAMES_DIR", os.path.join(HERE, "frames")), "f_*.png")))
 proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}",
                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "nomi_v.mp4"],
                         stdin=subprocess.PIPE)
@@ -28,11 +34,11 @@ for i, f in enumerate(frames):
     t = i/FPS
     im = Image.open(f).convert("RGBA").resize((W, H), Image.LANCZOS)
     # hook
-    text(im, (W//2, 300), "Something tiny", fTop, (255, 255, 255), win(t, 0.2, 3.0))
-    text(im, (W//2, 375), "just fell from the sky…", fTop, (255, 255, 255), win(t, 0.2, 3.0))
+    text(im, (W//2, 290), "Something tiny", fTop, (255, 255, 255), win(t, 0.2, 3.0))
+    text(im, (W//2, 380), "just fell from the sky…", fTop, (255, 255, 255), win(t, 0.2, 3.0))
     text(im, (W//2, 330), "Shh… it’s asleep.", fTop, (235, 225, 255), win(t, 3.4, 5.0))
     text(im, (W//2, 330), "Hi. I’m Nomi.", fHi, (255, 255, 255), ss((t-T_HI)/0.35))
-    text(im, (W//2, 1560), "Will you be my first friend?", fSub, (230, 215, 255), ss((t-8.3)/0.4))
+    text(im, (W//2, 1560), "Will you be my first friend?", fSub, (235, 220, 255), ss((t-8.3)/0.4))
     text(im, (W//2, 1820), "nomi · day 1", fTag, (200, 190, 240), 0.55)
     proc.stdin.write(im.tobytes())
 proc.stdin.close(); proc.wait()
