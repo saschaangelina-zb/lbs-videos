@@ -107,11 +107,11 @@ class DioGame(TA.Game):
             k = min(1, (fi - self.vs_vf) / (self.win0 - self.vs_vf + 1))
             dx, dy = self.duel_xy
             sx, sy = self.cell_canvas((dx - 2) / UP, (dy - 2) / UP)
-            return (1.7 + 0.5 * k, sx, sy)
+            return (1.55 + 0.3 * k, sx, sy)
         for (vf, i, conq) in self.cap_events:
             if vf - 15 <= fi < vf + 50:
                 sx, sy = self.cap_canvas[i - 1]
-                return (2.3, sx, sy + 60)
+                return (1.8, sx, sy - 40)
         j = (fi - self.main0) // 120
         kind = ["over", "front", "over", "mid"][j % 4]
         if kind == "over":
@@ -122,7 +122,7 @@ class DioGame(TA.Game):
         hx, hy = self._hot[j]
         sx, sy = self.cell_canvas((hx - 2) / UP, (hy - 2) / UP)
         if kind == "front":
-            return (2.15 * drift, sx, sy)
+            return (1.85 * drift, sx, sy)
         return (1.5 * drift, (sx + self.icx) / 2, (sy + self.icy) / 2)
 
     def camera_path(self):

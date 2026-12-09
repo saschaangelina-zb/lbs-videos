@@ -19,9 +19,8 @@ t0 = time.time()
 def log(*x): print(f"[{time.time()-t0:6.1f}s]", *x, flush=True)
 
 # deps
-try:
-    import bpy  # noqa
-except Exception:
+import importlib.util
+if importlib.util.find_spec("bpy") is None:
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "bpy"], check=True)
 from sim import run, NAMES
 from select_game import analyse, good
