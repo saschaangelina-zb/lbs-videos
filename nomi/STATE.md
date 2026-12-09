@@ -4,3 +4,12 @@
 - Render cost: ~30 s/frame at 540x960, 10 samples on 2 cores -> build videos a day ahead.
 - Sascha's rules: key/area lights must NOT show as reflections on Nomi (visible_glossy = False) – no square light reflection next to the diamond.
 - Day 001 (2026-12-09): birth – spark falls, pops into Nomi, sleeps, opens eyes, hops, "Hi. I'm Nomi." / "Will you be my first friend?"
+
+## Content principle (Sascha, 2026-12-09)
+Nomi should become a lovable mascot: every video shows Nomi doing something SWEET or experiencing something FUNNY.
+- 8–12 s, the awww/haha moment within the first 2 s.
+- Ideas: first snow (flake melts on nose), falls asleep + tiny snore, tiny hat, hugs a star, "Good night from Nomi" ritual;
+  too round to jump a puddle -> rolls in, hiccups (hops higher each time), scared of own mirror image, sneezes off its glitter,
+  cookie bigger than Nomi; relatable: "Me on Monday", "When someone says they're proud of you" (blushes, glows).
+- Running gag: Nomi is too round for everything. Fulfil comment wishes now and then ("You asked, so Nomi tried …").
+- Platforms: TikTok + YouTube Shorts, posted automatically at the best time (Sascha 2026-12-09).
