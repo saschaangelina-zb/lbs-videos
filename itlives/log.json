@@ -34,7 +34,10 @@
         "Tyrone: (crude word, censored)",
         "S3850: ."
       ],
-      "note": "Goal progress 3/10, CTA 7 more comments = it evolves"
+      "note": "Goal progress 3/10, CTA 7 more comments = it evolves",
+      "status": "posted",
+      "posted_at": "2026-12-09 ~09:00 (manuell durch Claude im Chat, Browser 3, 720p-Upload)",
+      "caption": "It ate \"evolve!\", a censored word and… a dot 🫧 3/10 – 7 more comments and it evolves ✨ Thank you iDrinkDiesel, Tyrone and S3850 #itlivesinthecomments #digitalcreature #fyp"
     },
     {
       "day": 20,
@@ -48,5 +51,5 @@
     }
   ],
   "insight_2026-12-06": "Day 001 (pure birth video, no lore) has 15.2K views - by far the best. Days 002-019 mostly 60-230.",
-  "next_run_note": "Comments on day 019 have NOT been read yet (last_read_video day019 only means its own source comments were used). Read day 019 and later. If day 020 is visible on the profile, Sascha posted it: set its status to posted and use day 21. If not, reuse number 20."
+  "next_run_note": "Day 019 was posted 2026-12-09 morning (it had never been posted before). Day 020 (waiting video) is NOT posted; next run: read comments on day 019, build day 020 fresh. Scheduled task was bound to the wrong device and got suspended (device_absent) on 07.12 and 08.12."
 }
