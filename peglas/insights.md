@@ -1,5 +1,11 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-10 (run 17:25, no analytics)
+- Chrome tools missing for the 4th day in a row: no numbers, comments or posting. Backlog of unposted videos now 4 (07–10 Dec).
+- Made "Blaze: Not hungry." (winter_street, Kenzo + Blaze boy duo): every time Kenzo checks his phone a pizza slice vanishes
+  (Slices left 4 -> 0), Blaze: "I said I'm not hungry." Hypothesis: a countdown works like the rising counter in sasha_one_pic,
+  and "Who is the Blaze in your group?" invites tagging friends. First boys-only video of this run.
+
 ## 2026-12-09 (run 17:25, no analytics)
 - Chrome tools missing for the 3rd day in a row: no numbers, comments or posting. Status of skye_5min_snow and mateo_reply_playlist unknown.
 - Made "Sasha: Just one pic" (cafe, Sasha + Ivy duo): a pic counter races 1 -> 200 while Ivy's cocoa freezes and she falls asleep.
