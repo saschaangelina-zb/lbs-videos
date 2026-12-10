@@ -20,3 +20,8 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 - Neue Themen: centraleurope, foodnations, travel, footballfans, hearts. Keine entfernt (noch keines mit 3 Läufen).
 - Log speichert neu `bg`, `round_s`, `first_out`.
 - Technik: temporäre Renderdateien (bis 65 MB) wurden mit ins Repo geladen, GitHub blockiert ab 100 MB. Jetzt per .gitignore ausgeschlossen.
+
+## 2026-12-10 – Experiment LBS 2.0 (Spielmodi)
+- Hypothese: Abwechslungsreiche Spiele (Plinko Drop, Maze Race) mit Hook «FIND YOUR COUNTRY», Effekten und CTA «Comment your country – it might join the next game!» bringen mehr Aufrufe, Wiedergabedauer und Kommentare als der klassische Ring.
+- Aufbau: Der Flaggen-Slot jedes Tages ist ein Spiel (abwechselnd Plinko/Maze, Log-Feld `game`), der andere Slot bleibt Ring mit Emoji-Themen. Vergleich: Spiele vs. frühere Flaggen-Ring-Videos (gleiche Slot-Zeit) und vs. Emoji-Ring derselben Woche; zusätzlich Plinko vs. Maze.
+- Auswerten nach ca. 6 Spiel-Videos. Wenn Spiele klar besser: auch den zweiten Slot umstellen und weitere Spiele bauen (Obstacle Run, Tower Fall, King of the Hill, Battle Royale) – vorher Sascha fragen.

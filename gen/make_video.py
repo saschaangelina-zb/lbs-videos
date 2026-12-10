@@ -101,7 +101,10 @@ if want_flags and os.environ.get("LBS_CLASSIC") != "1":
     name = f"lbs_{today:%Y%m%d}_{SLOT}_{game}"
     raw = f"/tmp/{name}_raw.mp4"; final = os.path.join(ROOT, "videos", name + ".mp4")
     r = subprocess.run(["python3", f"games/{game}.py", str(seed), raw], env=env, capture_output=True, text=True)
-    if r.returncode: print(r.stderr[-2000:], file=sys.stderr); sys.exit(1)
+    if r.returncode:
+        # fallback: classic ring so the slot is never empty
+        print("GAME RENDER FAILED, falling back to classic ring:\n" + r.stderr[-1500:], file=sys.stderr)
+        sys.exit(subprocess.run(["python3", os.path.abspath(__file__), SLOT], env=dict(os.environ, LBS_CLASSIC="1")).returncode)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", final], check=True)
     os.remove(raw)
