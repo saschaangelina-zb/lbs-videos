@@ -56,6 +56,66 @@ is_flags = lambda s: all(len(c) == 3 and c.isupper() for c, _ in themes[s]["item
 evening = SLOT.isdigit() and int(SLOT) >= 17
 want_flags = (today.toordinal() % 2 == 0) == evening
 cands = [s for s in cands if is_flags(s) == want_flags] or cands
+
+# ---- LBS 2.0: the flag slot of each day is a game mode (Plinko Drop / Maze Race, alternating),
+# the other slot stays the classic ring with emoji themes.  Comparison happens in the weekly review.
+GAMES = ["plinko", "maze"]
+if want_flags and os.environ.get("LBS_CLASSIC") != "1":
+    names = {}
+    for T_ in themes.values():
+        for c, nm in T_["items"]:
+            if len(c) == 3 and c.isupper(): names.setdefault(c, nm)
+    names["MEX"] = "Mexico"
+    games_done = [e for e in log if e.get("game")]
+    game = GAMES[len(games_done) % len(GAMES)]
+    N = 12 if game == "plinko" else 10
+    used = {}
+    for i, e in enumerate(log):
+        for c in e.get("countries", []): used[c] = i
+    big = ["USA", "BRA", "MEX", "GER", "IND", "PHI", "IDN", "TUR", "ARG", "FRA", "ITA", "ESP", "GBR", "JPN", "KOR", "POR"]
+    rng = random.Random(n_run * 31 + 7)
+    pool = sorted(names, key=lambda c: (used.get(c, -1), rng.random()))
+    picks = [c for c in pool if c in big][:N // 2]
+    picks += [c for c in pool if c not in picks][:N - len(picks)]
+    rng.shuffle(picks)
+    items = [[c, names[c]] for c in picks]
+    itp = "/tmp/game_items.json"; json.dump(items, open(itp, "w"))
+    os.environ["GAME_ITEMS"] = itp; env = dict(os.environ)
+    sys.path.insert(0, "games")
+    import importlib
+    mod = importlib.import_module(game)
+    best = None
+    off = (n_run * 997 + 123) % 90000
+    for seed in range(off, off + 40):
+        if game == "plinko":
+            t, el, w = mod.run_headless(seed)
+            if w is None: continue
+            sc = -abs(t - 21) - (5 if t > 25 else 0)
+        else:
+            t, el, w, L = mod.run_headless(seed)
+            if w is None: continue
+            sc = -abs(L - 42)
+        if best is None or sc > best[0]: best = (sc, seed, round(t, 1), round(el[0], 1))
+    _, seed, round_s, first_out = best
+    os.makedirs(os.path.join(ROOT, "videos"), exist_ok=True)
+    name = f"lbs_{today:%Y%m%d}_{SLOT}_{game}"
+    raw = f"/tmp/{name}_raw.mp4"; final = os.path.join(ROOT, "videos", name + ".mp4")
+    r = subprocess.run(["python3", f"games/{game}.py", str(seed), raw], env=env, capture_output=True, text=True)
+    if r.returncode: print(r.stderr[-2000:], file=sys.stderr); sys.exit(1)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", final], check=True)
+    os.remove(raw)
+    GCAP = {"plinko": ["Find your country before the drop 👀 Comment yours – it might join the next game! 👇",
+                       "Every round the red bins change. Comment your country – it might join the next game! 👇"],
+            "maze": ["The lava monster eats the last one 👀 Comment your country – it might join the next game! 👇",
+                     "Who escapes the maze? Comment your country – it might join the next game! 👇"]}
+    caption = GCAP[game][len(games_done) // 2 % 2] + "\n#countries #flags #" + ("plinko" if game == "plinko" else "mazegame") + \
+              " #lastballstanding #marblerace #satisfying #fyp"
+    yt_title = ("Plinko Drop: Which Country Survives? 🏆 #shorts" if game == "plinko" else "Maze Race: Which Country Escapes? 🏆 #shorts")
+    entry = dict(date=str(today), slot=SLOT, theme=game, game=game, countries=picks, file=f"videos/{name}.mp4", seed=seed,
+                 round_s=round_s, first_out=first_out, caption=caption, yt_title=yt_title, status="rendered", views=None)
+    log.append(entry); json.dump(log, open(LOG, "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(entry, ensure_ascii=False)); sys.exit(0)
 pool = cands[:6]
 if perf and random.random() < 0.5:
     pool.sort(key=lambda s: -(sum(perf.get(s, [0])) / max(1, len(perf.get(s, [0])))))

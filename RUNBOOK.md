@@ -12,3 +12,11 @@ Each scheduled run (2 per day, currently 12:00 and 21:00 Europe/Zurich; never mo
 
 Rules: never reveal the winner in captions; capitalise sentence starts; themes only from emoji/flags drawn by code (no photos of real people, no copyrighted characters).
 Weekly review (Sunday): read Buffer metrics, write metrics into `state/log.json` and learnings into `state/insights.md`, add new themes to `themes/` in the same JSON format if some kind of theme performs well.
+
+
+## LBS 2.0 – Spielmodi (seit 2026-12-10)
+- Der Flaggen-Slot jedes Tages ist ein Spiel aus `gen/games/` (abwechselnd `plinko.py` = Plinko Drop mit 12 Ländern, `maze.py` = Maze Race mit 10 Ländern). Der andere Slot bleibt der klassische Ring mit Emoji-Themen.
+- Länder werden aus allen Flaggen gewählt (halb grosse Nationen, Rest am längsten nicht gezeigt) und im Log unter `countries` gespeichert; Log-Einträge tragen `game`.
+- `LBS_CLASSIC=1` erzwingt den alten Ring (Notfall-Fallback, falls ein Spiel-Render scheitert).
+- Captions: CTA «Comment your country – it might join the next game!», Sieger wird nie verraten.
+- Weitere geplante Spiele: Obstacle Run, Tower Fall, King of the Hill, Battle Royale.

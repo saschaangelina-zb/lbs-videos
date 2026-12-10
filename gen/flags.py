@@ -38,6 +38,11 @@ def flag_img(code, S):
     elif code == "GER": hstripes(["000000", "DD0000", "FFCE00"])
     elif code == "FRA": vstripes(["0055A4", "FFFFFF", "EF4135"])
     elif code == "ITA": vstripes(["009246", "FFFFFF", "CE2B37"])
+    elif code == "MEX":
+        vstripes(["006847", "FFFFFF", "CE1126"])
+        d.ellipse([S * .40, S * .40, S * .60, S * .60], fill=hexc("8C5A2B"))
+        d.ellipse([S * .44, S * .44, S * .56, S * .56], fill=hexc("C9A227"))
+        d.arc([S * .37, S * .42, S * .63, S * .66], 20, 160, fill=hexc("2E7D32"), width=max(2, S // 40))
     elif code == "AUT": hstripes(["ED2939", "FFFFFF", "ED2939"])
     elif code == "NED": hstripes(["AE1C28", "FFFFFF", "21468B"])
     elif code == "BEL": vstripes(["000000", "FDDA24", "EF3340"])
