@@ -8,8 +8,8 @@ Posting happens through the home Chrome, not Buffer.
 
 - Style: TK_STYLE=lowpoly (default, since 10.12.2026), calm or anime. Installs `bpy` (Blender) if missing, picks an island with a close final and a comeback,
   pre-renders the diorama in Blender, composites the simulation, adds sound.
-- Output: `/home/claude/tk_upload.mp4` (≤ 3.75 MB, about 35 s), `/home/claude/tk_upload.json`
+- Output: `/home/claude/tk_upload.mp4` (≤ 2.95 MB because Chrome's file_upload limit is ~3.1 MB, about 35 s), `/home/claude/tk_upload.json`
   (youtube_title, tiktok_caption, winner, league_after), `/home/claude/tk_check.png`.
-- League state (season standings) lives in the claude.ai project doc `claude/tinykingdoms-league.json`;
-  write `league_after` back only after both posts succeeded.
+- League state lives in `tinykingdoms/league.json` (this repo); write `league_after` back and push only after a post went public.
+  Findings go to `tinykingdoms/insights.md`.
 - Never reveal the winner in titles or captions.

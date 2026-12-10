@@ -12,7 +12,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--league", default="")
 ap.add_argument("--seed", type=int, default=None)
 ap.add_argument("--slot", default="evening")
-ap.add_argument("--max_mb", type=float, default=3.3)
+ap.add_argument("--max_mb", type=float, default=2.7)
 a = ap.parse_args()
 
 t0 = time.time()
@@ -73,7 +73,7 @@ for attempt in range(3):
                     "-c:v", "libx264", "-b:v", f"{vb}k", "-pass", "2", "-preset", "slow", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", out], check=True)
     size = os.path.getsize(out)
-    if size <= 3.75 * 1024 * 1024:
+    if size <= 2.95 * 1024 * 1024:   # Chrome file_upload limit is ~3.1 MB
         break
     target *= 0.9
 log("encoded", size)
