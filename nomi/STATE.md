@@ -13,3 +13,7 @@ Nomi should become a lovable mascot: every video shows Nomi doing something SWEE
   cookie bigger than Nomi; relatable: "Me on Monday", "When someone says they're proud of you" (blushes, glows).
 - Running gag: Nomi is too round for everything. Fulfil comment wishes now and then ("You asked, so Nomi tried …").
 - Platforms: TikTok + YouTube Shorts, posted automatically at the best time (Sascha 2026-12-09).
+- Day 002 (2026-12-10): first snow – flake lands on her nose, cross-eyed, giant glitter sneeze "ACHOO!", "Bless you, Nomi." (8 s, engine/day002_*.py). Nomi is "her".
+
+## Posting-Zeit
+18:30 Europe/Zurich (start, re-evaluate after day 5).

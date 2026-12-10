@@ -1,0 +1,45 @@
+[
+  {
+    "day": 1,
+    "date": "2026-12-09",
+    "idea": "Birth: a spark falls from the sky, pops into Nomi, sleeps, opens eyes, hops – 'Hi. I'm Nomi.'",
+    "caption": "Something tiny fell from the sky… Say hi to Nomi. Will you be her first friend? #nomi #cutecreature #kawaii #fyp",
+    "title": "Something Tiny Fell From the Sky… Say Hi to Nomi #shorts",
+    "posted_at": {
+      "tiktok": "2026-12-09 18:51",
+      "youtube": "2026-12-09"
+    },
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-10 15:25",
+        "tiktok": {
+          "views": 74,
+          "likes": 2,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 723,
+          "likes": 4,
+          "comments": 0,
+          "avg_view_pct": 88.3,
+          "subscribers_channel": 2
+        }
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "date": "2026-12-10",
+    "idea": "First snow: a snowflake lands on Nomi's nose -> cross-eyed -> 'Ah… ahh…' -> giant glitter ACHOO -> 'Bless you, Nomi.' -> happy hop",
+    "caption": "Nomi met her first snowflake… and it tickled! Have you seen snow yet? ❄️ #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi's First Snowflake Made Her Sneeze ❄️ #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-10 18:30",
+      "youtube": "2026-12-10 18:30"
+    },
+    "experiment": "Seasonal hook + funny physical gag (sneeze), text hook from frame 1, 8 s length (day 1: slow birth story, 10–11 s)",
+    "status": "scheduled",
+    "stats": []
+  }
+]
