@@ -13,7 +13,7 @@ from render3d import W, H, UP, font
 from sim import NAMES, K, N, FPS
 
 CW, CH = 2160, 3840
-ANIME = os.environ.get("TK_STYLE", "anime") == "anime"
+ANIME = os.environ.get("TK_STYLE", "calm") == "anime"
 
 
 def soft_bloom(im, thr=205, k=0.55):

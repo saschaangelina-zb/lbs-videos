@@ -16,7 +16,7 @@ UPG = 2                       # grid upsampling for the mesh
 G = N * UPG                   # mesh grid size
 CS = 1.0 / UPG                # cell size in world units (sim cell = 1 unit)
 HMAX = 16.0
-ANIME = os.environ.get("TK_STYLE", "anime") == "anime"
+ANIME = os.environ.get("TK_STYLE", "calm") == "anime"
 
 r = run(seed)
 land, elev = r["land"], r["elev"]
