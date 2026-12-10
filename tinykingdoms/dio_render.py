@@ -32,6 +32,40 @@ class Proj:
 
 
 class DioGame(TA.Game):
+    def capital_fx(self, im, fi):
+        if self.vs_vf and self.vs_vf - 2 <= fi < self.vs_vf + 72:
+            return im
+        for (vf, i, conq) in self.cap_events:
+            age = fi - vf
+            if not (0 <= age < 45):
+                continue
+            sx, sy = self.to_out(*self.cap_canvas[i - 1])
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            d = ImageDraw.Draw(ov)
+            rng = np.random.default_rng(vf)
+            sc_ = W / (self.box[2] - self.box[0])
+            for k in range(26):
+                a = rng.uniform(0, 2 * math.pi); sp = rng.uniform(20, 70) * sc_
+                r_ = (8 + age * 1.2) * sc_ * rng.uniform(0.6, 1.2)
+                px = sx + math.cos(a) * sp * min(1, age / 10) * 2
+                py = sy - 20 * sc_ + math.sin(a) * sp * 0.6 * min(1, age / 10) * 2 - age * 1.5 * sc_
+                al = int(150 * max(0, 1 - age / 45))
+                d.ellipse([px - r_, py - r_, px + r_, py + r_], fill=(150, 140, 125, al))
+            if 2 <= age < 42:
+                p = min(1, (age - 2) / 5)
+                alpha = 255 if age < 34 else int(255 * (42 - age) / 8)
+                txt = f"{NAMES[i-1]} FALLS!"
+                f = font(int(118 * (1.25 - 0.25 * p)))
+                tw = d.textlength(txt, font=f)
+                d.text(((W - tw) / 2, 430), txt, font=f, fill=col(i, alpha), stroke_width=8,
+                       stroke_fill=(255, 255, 255, alpha))
+            im = Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")
+            if age < 10:
+                rng2 = np.random.default_rng(fi); s_ = 10 * (1 - age / 10)
+                im = im.transform(im.size, Image.AFFINE, (1, 0, rng2.normal(0, s_), 0, 1, rng2.normal(0, s_)),
+                                  fillcolor=(18, 74, 98))
+        return im
+
     def __init__(self, seed, league):
         pref = f"dio_{seed}"
         beauty = Image.open(pref + "_beauty.png").convert("RGBA")
@@ -74,6 +108,9 @@ class DioGame(TA.Game):
         self.celly = np.where(cntr > 0, sy.reshape(N, N) / np.maximum(cntr, 1), fy)
         ys2, xs2 = np.nonzero(code == 1)
         self.icx, self.icy = (xs2.min() + xs2.max()) / 2, (ys2.min() + ys2.max()) / 2
+        hc = np.array(info.get("house_cells", [[0, 0]]), int).reshape(-1, 2)
+        fc = np.array(info.get("flag_cells", [[0, 0]]), int).reshape(-1, 2)
+        self.house_cells, self.flag_cells = hc, fc
         self.cap_canvas = [(x + self.OX, y_ + self.OY) for x, y_ in info["caps"]]
         self.crop = (1.2, CW / 2, CH / 2)
         super().__init__(seed, league)
@@ -166,9 +203,8 @@ class DioGame(TA.Game):
             nb = np.roll(own, (dy, dx), (0, 1))
             bm |= (nb != own) & (nb > 0) & (own > 0)
         k = NEON[o].astype(np.float32)
-        tint = k * (0.30 + 0.95 * lum)
-        a = np.where(code == 1, 0.62, np.where(code == 3, 0.38, 0.0))[..., None] * (o > 0)[..., None]
-        # tint pulse for golden age / plague
+        tint = k * (0.35 + 0.8 * lum)
+        a = np.where(code == 1, 0.24, 0.0)[..., None] * (o > 0)[..., None]
         for (ta, tb, i, m) in self.tints:
             if ta <= idx < tb:
                 pulse = m if m > 1 else (m + (1 - m) * 0.5 * (1 + np.sin(t * 9)))
@@ -176,10 +212,18 @@ class DioGame(TA.Game):
                 tint = np.where(sel, np.clip(tint * pulse, 0, 255), tint)
         out = c * (1 - a) + tint * a
         fl = np.clip(1 - age[gys, gxs] / 8.0, 0, 1)[..., None] * (a > 0)
-        out = out * (1 - 0.55 * fl) + 255 * 0.55 * fl
+        out = out * (1 - 0.22 * fl) + 255 * 0.22 * fl
+        # thin border line in the kingdom colour
         bpx = (bm[gys, gxs] & (code == 1) & valid)[..., None]
-        out = np.where(bpx, out * 0.25 + (k * 0.45 + 255 * 0.55) * 0.75, out)
-        # flags + fallen castles
+        out = np.where(bpx, out * 0.35 + k * 0.65, out)
+        # roofs (2000+k) and banners (1000+k) take the colour of whoever owns their cell
+        for base_code, cells in ((2000, self.house_cells), (1000, self.flag_cells)):
+            sel = (code >= base_code) & (code < base_code + len(cells))
+            if sel.any():
+                ci = np.clip(code[sel] - base_code, 0, len(cells) - 1)
+                ow = own[cells[ci, 0], cells[ci, 1]]
+                colr = np.where((ow > 0)[:, None], NEON[ow] * (0.40 + 0.75 * lum[sel]), c[sel])
+                out[sel] = colr
         caps = self.r["caps"]
         for i in range(1, K + 1):
             hold = int(own[caps[i - 1][0], caps[i - 1][1]])
@@ -193,9 +237,8 @@ class DioGame(TA.Game):
         im = sub.resize((W, H), Image.BILINEAR, box=(x0 - X0, y0 - Y0, x1 - X0, y1 - Y0))
         d = ImageDraw.Draw(im, "RGBA")
         if effects and fi < self.win0:
-            self.front_sparks(d, own, bm, fi, t)
             self.smoke(d, own, t)
-        return soft_bloom(im), own, idx
+        return im, own, idx
 
     def front_sparks(self, d, own, bm, fi, t):
         pts = np.argwhere(bm)

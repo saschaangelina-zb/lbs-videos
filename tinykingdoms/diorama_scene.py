@@ -188,16 +188,28 @@ def proto_round():
 def proto_house():
     bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 0.5)); a = bpy.context.object
     a.scale = (1.6, 1.2, 1.0); bpy.ops.object.transform_apply(scale=True)
+    a.data.materials.append(m_wallh)
+    sc.collection.objects.unlink(a)
     me = bpy.data.meshes.new("roof")
     me.from_pydata([(-0.95, -0.75, 1), (0.95, -0.75, 1), (0.95, 0.75, 1), (-0.95, 0.75, 1), (-0.95, 0, 1.75), (0.95, 0, 1.75)], [],
                    [(0, 1, 5, 4), (2, 3, 4, 5), (0, 4, 3), (1, 2, 5)])
-    ro = bpy.data.objects.new("roof", me); sc.collection.objects.link(ro)
-    a.data.materials.append(m_wallh); ro.data.materials.append(m_roof)
-    for o in (a, ro): o.select_set(True)
-    bpy.context.view_layer.objects.active = a
-    bpy.ops.object.join()
-    p = bpy.context.object; sc.collection.objects.unlink(p)
-    return p.data
+    me.materials.append(m_roof)
+    return a.data, me
+
+
+def proto_banner():
+    me = bpy.data.meshes.new("banner")
+    v, f = [], []
+    for a_ in range(5):
+        u = a_ / 4
+        for b_ in range(2):
+            v.append((u * 1.6, 0.15 * math.sin(u * 4), 3.4 - b_ * 1.0 - 0.15 * u))
+    for a_ in range(4):
+        f.append((a_ * 2, a_ * 2 + 2, a_ * 2 + 3, a_ * 2 + 1))
+    me.from_pydata(v, [], f); me.materials.append(m_flag)
+    bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.09, depth=3.6, location=(0, 0, 1.8))
+    p = bpy.context.object; p.data.materials.append(m_pole); sc.collection.objects.unlink(p)
+    return me, p.data
 
 
 m_leaf = mat("leaf", (0.07, 0.30, 0.08), 0.8)
@@ -210,7 +222,9 @@ m_stone_d = mat("stoned", (0.45, 0.43, 0.40), 0.9)
 m_flag = mat("flag", (0.95, 0.95, 0.95), 0.6)
 m_pole = mat("pole", (0.2, 0.15, 0.1), 0.6)
 bpy.ops.object.select_all(action="DESELECT")
-pine, roundt, house = proto_pine(), proto_round(), proto_house()
+pine, roundt = proto_pine(), proto_round()
+house, roofm = proto_house()
+banner, polem = proto_banner()
 
 caps = r["caps"]
 capxy = [(c[1] + 0.5, c[0] + 0.5) for c in caps]
@@ -241,20 +255,52 @@ for gy in range(1, N - 1):
         ob["code"] = 3.0
         sc.collection.objects.link(ob)
         n_tree += 1
-# villages near capitals
+# villages: near capitals and scattered hamlets; roofs get code 2000+k (recoloured by owner)
 n_house = 0
-for (cx, cy) in capxy:
-    for k in range(9):
-        a = rng.uniform(0, 6.28); rr = rng.uniform(7, 14)
+house_cells = []
+centers = [(cx, cy, 9, 7, 14) for (cx, cy) in capxy]
+lowl = np.argwhere(land & (elev > 0.04) & (elev < 0.35))
+for _ in range(14):
+    gy_, gx_ = lowl[rng.integers(len(lowl))]
+    centers.append((gx_ + 0.5, gy_ + 0.5, 5, 0, 6))
+for (cx, cy, nh, r0, r1) in centers:
+    for k in range(nh):
+        a = rng.uniform(0, 6.28); rr = rng.uniform(r0, r1)
         x, y = cx + math.cos(a) * rr, cy + math.sin(a) * rr
         hz, ok, ee = height_at(x, y)
         if not ok or ee > 0.5:
             continue
-        ob = bpy.data.objects.new("h", house)
-        s = rng.uniform(1.5, 2.0); ob.scale = (s, s, s)
-        ob.location = (x, -y, hz - 0.05); ob.rotation_euler = (0, 0, rng.choice([0, 1.57]) + rng.normal(0, 0.15))
-        ob["code"] = 3.0
-        sc.collection.objects.link(ob); n_house += 1
+        s_ = rng.uniform(1.5, 2.0); rot = rng.choice([0, 1.57]) + rng.normal(0, 0.15)
+        for me_, code in ((house, 3.0), (roofm, 2000.0 + len(house_cells))):
+            ob = bpy.data.objects.new("h", me_)
+            ob.scale = (s_, s_, s_); ob.location = (x, -y, hz - 0.05); ob.rotation_euler = (0, 0, rot)
+            ob["code"] = code
+            sc.collection.objects.link(ob)
+        house_cells.append((int(min(N - 1, max(0, y))), int(min(N - 1, max(0, x)))))
+        n_house += 1
+
+# banners spread over the land (code 1000+k, recoloured by the owner of their cell)
+flag_cells = []
+cand = np.argwhere(land & (elev < 0.6))
+rng.shuffle(cand)
+for (gy_, gx_) in cand:
+    if len(flag_cells) >= 70:
+        break
+    if any((gy_ - a_) ** 2 + (gx_ - b_) ** 2 < 14 ** 2 for a_, b_ in flag_cells):
+        continue
+    if min((gx_ + .5 - cx) ** 2 + (gy_ + .5 - cy) ** 2 for cx, cy in capxy) < 64:
+        continue
+    x, y = gx_ + 0.5, gy_ + 0.5
+    hz, ok, ee = height_at(x, y)
+    if not ok:
+        continue
+    rot = rng.uniform(0, 6.28)
+    for me_, code in ((polem, 3.0), (banner, 1000.0 + len(flag_cells))):
+        ob = bpy.data.objects.new("b", me_)
+        ob.scale = (1.3, 1.3, 1.3); ob.location = (x, -y, hz - 0.05); ob.rotation_euler = (0, 0, rot)
+        ob["code"] = code
+        sc.collection.objects.link(ob)
+    flag_cells.append((int(gy_), int(gx_)))
 
 # castles (code 100+i) and flags (code 200+i)
 for i, (cx, cy) in enumerate(capxy, 1):
@@ -378,7 +424,7 @@ for (cx, cy) in capxy:
     hz, _, _ = height_at(cx, cy)
     co = bpy_extras.object_utils.world_to_camera_view(sc, cam, __import__("mathutils").Vector((cx, -cy, hz + 6)))
     cappx.append((co.x * RES, (1 - co.y) * RES))
-json.dump(dict(seed=seed, res=RES, caps=cappx), open(pref + "_info.json", "w"))
+json.dump(dict(seed=seed, res=RES, caps=cappx, house_cells=house_cells, flag_cells=flag_cells), open(pref + "_info.json", "w"))
 print("done", round(time.time() - t0, 1), flush=True)
 import subprocess
 subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "dio_idconv.py"), str(seed)], check=True)
