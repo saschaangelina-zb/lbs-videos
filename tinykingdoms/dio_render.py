@@ -13,7 +13,9 @@ from render3d import W, H, UP, font
 from sim import NAMES, K, N, FPS
 
 CW, CH = 2160, 3840
-ANIME = os.environ.get("TK_STYLE", "calm") == "anime"
+STYLE = os.environ.get("TK_STYLE", "lowpoly")
+ANIME = STYLE == "anime"
+LOWPOLY = STYLE == "lowpoly"
 
 
 def soft_bloom(im, thr=205, k=0.55):
@@ -72,11 +74,11 @@ class DioGame(TA.Game):
     def __init__(self, seed, league):
         pref = f"dio_{seed}"
         beauty = Image.open(pref + "_beauty.png").convert("RGBA")
-        RS = beauty.size[0]
+        RS, RSy = beauty.size
         self.RS = RS
         idd = np.load(pref + "_id.npz")
         info = json.load(open(pref + "_info.json"))
-        self.OY = (CH - RS) // 2 - 20
+        self.OY = (CH - RSy) // 2 - (20 if RSy < CH else 0)
         self.OX = (CW - RS) // 2
         # background canvas
         y = np.linspace(0, 1, CH)[:, None, None]
@@ -89,9 +91,10 @@ class DioGame(TA.Game):
         can.alpha_composite(beauty, (self.OX, self.OY))
         self.base = np.asarray(can.convert("RGB"))
         code = np.zeros((CH, CW), np.int16); gx = np.full((CH, CW), -1, np.int32); gy = np.full((CH, CW), -1, np.int32)
-        sl = (slice(self.OY, self.OY + RS), slice(self.OX, self.OX + RS))
-        a = idd["alpha"] > 0.5
-        code[sl] = np.where(a, idd["code"], 0)
+        sl = (slice(self.OY, self.OY + RSy), slice(self.OX, self.OX + RS))
+        a = (idd["alpha"] > 0.5) & (idd["gx"] >= 0) & (idd["gx"] < N) & (idd["gy"] >= 0) & (idd["gy"] < N)
+        code[sl] = np.where(idd["alpha"] > 0.5, idd["code"], 0)
+        code[sl] = np.where(a | (code[sl] != 1), code[sl], 0)
         gx[sl] = np.where(a, np.clip(np.floor(idd["gx"]), 0, N - 1), -1).astype(np.int32)
         gy[sl] = np.where(a, np.clip(np.floor(idd["gy"]), 0, N - 1), -1).astype(np.int32)
         self.code, self.gxi, self.gyi = code, gx, gy
@@ -207,7 +210,7 @@ class DioGame(TA.Game):
             bm |= (nb != own) & (nb > 0) & (own > 0)
         k = NEON[o].astype(np.float32)
         tint = k * (0.35 + 0.8 * lum)
-        a = np.where(code == 1, 0.5 if ANIME else 0.24, np.where(code == 3, 0.18 if ANIME else 0.0, 0.0))[..., None] * (o > 0)[..., None]
+        a = np.where(code == 1, 0.62 if LOWPOLY else (0.5 if ANIME else 0.24), np.where(code == 3, 0.18 if ANIME else 0.0, 0.0))[..., None] * (o > 0)[..., None]
         for (ta, tb, i, m) in self.tints:
             if ta <= idx < tb:
                 pulse = m if m > 1 else (m + (1 - m) * 0.5 * (1 + np.sin(t * 9)))
@@ -219,7 +222,7 @@ class DioGame(TA.Game):
         if ANIME:
             out = out * (1 - 0.3 * fl) + 255 * 0.3 * fl
         # thin border line in the kingdom colour
-        bpx = (bm[gys, gxs] & (code == 1) & valid)[..., None]
+        bpx = (bm[gys, gxs] & (code == 1) & valid & (not LOWPOLY))[..., None]
         out = np.where(bpx, (out * 0.2 + (k * 0.5 + 255 * 0.5) * 0.8) if ANIME else (out * 0.35 + k * 0.65), out)
         # roofs (2000+k) and banners (1000+k) take the colour of whoever owns their cell
         for base_code, cells in ((2000, self.house_cells), (1000, self.flag_cells)):

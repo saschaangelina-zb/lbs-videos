@@ -48,8 +48,10 @@ else:
 log("seed", seed)
 
 # 2. Blender diorama pre-render
-subprocess.run([sys.executable, "diorama_scene.py", str(seed), "2160", "48"], check=True,
-               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+STYLE = os.environ.get("TK_STYLE", "lowpoly")
+scene_cmd = ([sys.executable, "lowpoly_scene.py", str(seed), "2160", "3840"] if STYLE == "lowpoly"
+             else [sys.executable, "diorama_scene.py", str(seed), "2160", "48"])
+subprocess.run(scene_cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 assert os.path.exists(f"dio_{seed}_id.npz"), "blender render failed"
 log("blender done")
 
