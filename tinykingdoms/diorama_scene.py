@@ -16,6 +16,7 @@ UPG = 2                       # grid upsampling for the mesh
 G = N * UPG                   # mesh grid size
 CS = 1.0 / UPG                # cell size in world units (sim cell = 1 unit)
 HMAX = 16.0
+ANIME = os.environ.get("TK_STYLE", "anime") == "anime"
 
 r = run(seed)
 land, elev = r["land"], r["elev"]
@@ -61,7 +62,44 @@ def mat(name, base=None, rough=0.8, vcol=False, stone=False, emit=None):
             nt.links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
         else:
             nt.links.new(a.outputs["Color"], bsdf.inputs["Base Color"])
+    if ANIME:
+        toonify(nt, bsdf, base)
     return m
+
+
+def toonify(nt, bsdf, base):
+    """cel shading: diffuse -> Shader to RGB -> constant ramp -> x base colour -> emission"""
+    links = bsdf.inputs["Base Color"].links
+    src = links[0].from_socket if links else None
+    nrm = bsdf.inputs["Normal"].links
+    diff = nt.nodes.new("ShaderNodeBsdfDiffuse")
+    if src is not None:
+        nt.links.new(src, diff.inputs["Color"])
+    else:
+        diff.inputs["Color"].default_value = (1, 1, 1, 1)
+    if nrm:
+        nt.links.new(nrm[0].from_socket, diff.inputs["Normal"])
+    s2r = nt.nodes.new("ShaderNodeShaderToRGB")
+    nt.links.new(diff.outputs["BSDF"], s2r.inputs["Shader"])
+    bw = nt.nodes.new("ShaderNodeRGBToBW")
+    nt.links.new(s2r.outputs["Color"], bw.inputs["Color"])
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    cr = ramp.color_ramp; cr.interpolation = "CONSTANT"
+    cr.elements[0].position = 0.0; cr.elements[0].color = (0.50, 0.50, 0.62, 1)
+    cr.elements[1].position = 0.10; cr.elements[1].color = (0.80, 0.80, 0.86, 1)
+    e3 = cr.elements.new(0.32); e3.color = (1.0, 1.0, 1.0, 1)
+    nt.links.new(bw.outputs["Val"], ramp.inputs["Fac"])
+    mul = nt.nodes.new("ShaderNodeMix"); mul.data_type = "RGBA"; mul.blend_type = "MULTIPLY"
+    mul.inputs[0].default_value = 1.0
+    if src is not None:
+        nt.links.new(src, mul.inputs[6])
+    else:
+        mul.inputs[6].default_value = (*(base if base is not None else (1, 1, 1)), 1)
+    nt.links.new(ramp.outputs["Color"], mul.inputs[7])
+    em = nt.nodes.new("ShaderNodeEmission")
+    nt.links.new(mul.outputs[2], em.inputs["Color"])
+    out = nt.nodes["Material Output"]
+    nt.links.new(em.outputs["Emission"], out.inputs["Surface"])
 
 
 def mesh_obj(name, verts, faces, cols=None, material=None, code=1, smooth=True):
@@ -103,6 +141,8 @@ faces = np.stack([idx[ci, cj], idx[ci, cj + 1], idx[ci + 1, cj + 1], idx[ci + 1,
 
 # vertex colours
 GRASS_L = np.array([0.30, 0.62, 0.16]); GRASS_D = np.array([0.16, 0.42, 0.10])
+if ANIME:
+    GRASS_L = np.array([0.36, 0.80, 0.24]); GRASS_D = np.array([0.22, 0.62, 0.16])
 SAND = np.array([0.80, 0.70, 0.42]); ROCK = np.array([0.42, 0.38, 0.33]); SNOW = np.array([0.92, 0.94, 0.96])
 cev = ce[vi, vj]
 nz = ndimage.gaussian_filter(rng.standard_normal((G + 1, G + 1)), 3); nz = (nz / nz.std())[vi, vj]
@@ -130,6 +170,9 @@ bverts = sorted(set([v for e_ in bnd for v in e_]))
 bmap = {v: k for k, v in enumerate(bverts)}
 wv, wc, wf = [], [], []
 STONE_T = np.array([0.36, 0.32, 0.28]); STONE_B = np.array([0.20, 0.18, 0.17])
+if ANIME:
+    STONE_T = np.array([0.62, 0.46, 0.32]); STONE_B = np.array([0.38, 0.27, 0.20])
+ICX, ICY = verts[:, 0].mean(), verts[:, 1].mean()
 lowz = {}
 dn = ndimage.gaussian_filter(rng.standard_normal((G + 1, G + 1)), 4); dn /= dn.std()
 dn2 = ndimage.gaussian_filter(rng.standard_normal((G + 1, G + 1)), 1.0); dn2 /= dn2.std()
@@ -138,7 +181,7 @@ for k, v in enumerate(bverts):
     depth = 9 + 3.5 * dn[vi[v], vj[v]] + 0.4 * dn2[vi[v], vj[v]]
     wv.append((x, y, z + 0.05)); wc.append(GRASS_D * 0.9)        # grass lip
     wv.append((x, y, z - 1.0)); wc.append(STONE_T)
-    wv.append((x * 0.985 + 0.015 * G * CS / 2, y * 0.985 - 0.015 * G * CS / 2, z - depth)); wc.append(STONE_B)
+    wv.append((ICX + (x - ICX) * 0.86, ICY + (y - ICY) * 0.86, z - depth * 1.3)); wc.append(STONE_B)
 for (a, b) in bnd:
     A, B = bmap[a] * 3, bmap[b] * 3
     wf.append((A, B, B + 1, A + 1))
@@ -212,8 +255,8 @@ def proto_banner():
     return me, p.data
 
 
-m_leaf = mat("leaf", (0.07, 0.30, 0.08), 0.8)
-m_leaf2 = mat("leaf2", (0.18, 0.45, 0.10), 0.8)
+m_leaf = mat("leaf", (0.07, 0.42, 0.14) if ANIME else (0.07, 0.30, 0.08), 0.8)
+m_leaf2 = mat("leaf2", (0.30, 0.68, 0.14) if ANIME else (0.18, 0.45, 0.10), 0.8)
 m_trunk = mat("trunk", (0.25, 0.15, 0.07), 0.9)
 m_wallh = mat("hwall", (0.78, 0.70, 0.56), 0.9)
 m_roof = mat("roof", (0.55, 0.22, 0.12), 0.7)
@@ -381,11 +424,36 @@ cam.data.clip_end = 2000
 sc.render.resolution_x = RES; sc.render.resolution_y = RES
 sc.render.film_transparent = True
 sc.render.engine = "CYCLES"
+if ANIME:
+    for eng in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE"):
+        try:
+            sc.render.engine = eng; break
+        except Exception:
+            pass
+    try:
+        sc.eevee.taa_render_samples = 16
+    except Exception:
+        pass
+    sc.render.use_freestyle = True
+    sc.render.line_thickness_mode = "ABSOLUTE"
+    sc.render.line_thickness = 1.6 * RES / 2160
+    fs = bpy.context.view_layer.freestyle_settings
+    fs.crease_angle = math.radians(125)
+    if len(fs.linesets) == 0:
+        fs.linesets.new("lines")
+    for ls in fs.linesets:
+        if ls.linestyle is None:
+            ls.linestyle = bpy.data.linestyles.new("ink")
+        ls.linestyle.color = (0.08, 0.06, 0.10)
+        ls.select_by_visibility = True; ls.select_by_edge_types = True
+        ls.select_silhouette = True; ls.select_border = True; ls.select_crease = False
 sc.cycles.device = "CPU"
 sc.cycles.samples = SAMPLES
 sc.cycles.use_denoising = True
 sc.view_settings.view_transform = "AgX"
 sc.view_settings.look = "AgX - Punchy"
+if ANIME:
+    sc.view_settings.view_transform = "Standard"; sc.view_settings.look = "None"
 sc.render.image_settings.file_format = "PNG"; sc.render.image_settings.color_mode = "RGBA"
 pref = f"dio_{seed}"
 sc.render.filepath = os.path.abspath(pref + "_beauty.png")
@@ -409,6 +477,8 @@ nt.links.new(attr.outputs["Fac"], comb.inputs["Z"])
 em = nt.nodes.new("ShaderNodeEmission"); nt.links.new(comb.outputs[0], em.inputs["Color"])
 out = nt.nodes.new("ShaderNodeOutputMaterial"); nt.links.new(em.outputs[0], out.inputs["Surface"])
 bpy.context.view_layer.material_override = idm
+sc.render.engine = "CYCLES"
+sc.render.use_freestyle = False
 sc.cycles.samples = 1
 sc.cycles.use_denoising = False
 sc.cycles.filter_width = 0.01

@@ -13,6 +13,7 @@ from render3d import W, H, UP, font
 from sim import NAMES, K, N, FPS
 
 CW, CH = 2160, 3840
+ANIME = os.environ.get("TK_STYLE", "anime") == "anime"
 
 
 def soft_bloom(im, thr=205, k=0.55):
@@ -33,6 +34,8 @@ class Proj:
 
 class DioGame(TA.Game):
     def capital_fx(self, im, fi):
+        if ANIME:
+            return TA.Game.capital_fx(self, im, fi)
         if self.vs_vf and self.vs_vf - 2 <= fi < self.vs_vf + 72:
             return im
         for (vf, i, conq) in self.cap_events:
@@ -77,7 +80,7 @@ class DioGame(TA.Game):
         self.OX = (CW - RS) // 2
         # background canvas
         y = np.linspace(0, 1, CH)[:, None, None]
-        top, bot = np.array([18, 74, 98.]), np.array([70, 160, 172.])
+        top, bot = (np.array([40, 120, 225.]), np.array([175, 225, 255.])) if ANIME else (np.array([18, 74, 98.]), np.array([70, 160, 172.]))
         bg = top * (1 - y) + bot * y
         bg = np.broadcast_to(bg, (CH, CW, 3)).copy()
         xx = np.linspace(-1, 1, CW)[None, :, None]
@@ -204,7 +207,7 @@ class DioGame(TA.Game):
             bm |= (nb != own) & (nb > 0) & (own > 0)
         k = NEON[o].astype(np.float32)
         tint = k * (0.35 + 0.8 * lum)
-        a = np.where(code == 1, 0.24, 0.0)[..., None] * (o > 0)[..., None]
+        a = np.where(code == 1, 0.5 if ANIME else 0.24, np.where(code == 3, 0.18 if ANIME else 0.0, 0.0))[..., None] * (o > 0)[..., None]
         for (ta, tb, i, m) in self.tints:
             if ta <= idx < tb:
                 pulse = m if m > 1 else (m + (1 - m) * 0.5 * (1 + np.sin(t * 9)))
@@ -213,9 +216,11 @@ class DioGame(TA.Game):
         out = c * (1 - a) + tint * a
         fl = np.clip(1 - age[gys, gxs] / 8.0, 0, 1)[..., None] * (a > 0)
         out = out * (1 - 0.22 * fl) + 255 * 0.22 * fl
+        if ANIME:
+            out = out * (1 - 0.3 * fl) + 255 * 0.3 * fl
         # thin border line in the kingdom colour
         bpx = (bm[gys, gxs] & (code == 1) & valid)[..., None]
-        out = np.where(bpx, out * 0.35 + k * 0.65, out)
+        out = np.where(bpx, (out * 0.2 + (k * 0.5 + 255 * 0.5) * 0.8) if ANIME else (out * 0.35 + k * 0.65), out)
         # roofs (2000+k) and banners (1000+k) take the colour of whoever owns their cell
         for base_code, cells in ((2000, self.house_cells), (1000, self.flag_cells)):
             sel = (code >= base_code) & (code < base_code + len(cells))
@@ -237,8 +242,10 @@ class DioGame(TA.Game):
         im = sub.resize((W, H), Image.BILINEAR, box=(x0 - X0, y0 - Y0, x1 - X0, y1 - Y0))
         d = ImageDraw.Draw(im, "RGBA")
         if effects and fi < self.win0:
+            if ANIME:
+                self.front_sparks(d, own, bm, fi, t)
             self.smoke(d, own, t)
-        return im, own, idx
+        return (soft_bloom(im, thr=225, k=0.45) if ANIME else im), own, idx
 
     def front_sparks(self, d, own, bm, fi, t):
         pts = np.argwhere(bm)
