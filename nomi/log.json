@@ -25,6 +25,19 @@
           "avg_view_pct": 88.3,
           "subscribers_channel": 2
         }
+      },
+      {
+        "checked": "2026-12-11 15:25",
+        "tiktok": {
+          "views": 77,
+          "likes": 3,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 764,
+          "comments": 0,
+          "subscribers_channel": 3
+        }
       }
     ]
   },
@@ -39,6 +52,36 @@
       "youtube": "2026-12-10 18:30"
     },
     "experiment": "Seasonal hook + funny physical gag (sneeze), text hook from frame 1, 8 s length (day 1: slow birth story, 10–11 s)",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-11 15:25",
+        "tiktok": {
+          "views": 73,
+          "likes": 2,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 239,
+          "likes": 2,
+          "comments": 0,
+          "avg_view_pct": 207,
+          "subscribers_channel": 3
+        }
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "date": "2026-12-11",
+    "idea": "Hiccups: three *hic*s, each hop higher -> 'Hold your breath, Nomi!' (puffs up even rounder, trembles) -> '…Did it work?' -> one last giant *HIC!*",
+    "caption": "Nomi got the hiccups… and every hic bounces her higher! How do you stop hiccups? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Got the Hiccups… Every Hic Bounces Higher #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-11 18:30",
+      "youtube": "2026-12-11 18:30"
+    },
+    "experiment": "Rule-of-three escalation + suspense (hold breath) + punchline; viewer question asks for tips to provoke comments; 8.5 s",
     "status": "scheduled",
     "stats": []
   }
