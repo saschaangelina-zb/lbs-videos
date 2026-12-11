@@ -255,6 +255,28 @@
    "experiment": "boy duo + countdown (slices left) as retention hook",
    "status": "sent",
    "note": "No Chrome tools in this run (4th day in a row), NOT posted by Claude."
+  },
+  {
+   "date": "2026-12-11",
+   "time": "17:30",
+   "slug": "enzo_every_day",
+   "script": "archive/peglas_2026-12-11_enzo_every_day.py",
+   "video": "videos/peglas_2026-12-11.mp4",
+   "characters": [
+    "enzo",
+    "sasha",
+    "sienna",
+    "skye",
+    "ivy",
+    "maddie"
+   ],
+   "scene": "cafe",
+   "format": "weekday sequence + punchline",
+   "series": "Enzo falls in love every week",
+   "caption": "Enzo falls in love every single day. Which day are you? #pixelart #peglas #crush #cozy #bestfriends",
+   "experiment": "one boy + all 5 girls as weekday crushes; 'Which day are you?' as easy comment",
+   "status": "sent",
+   "note": "No Chrome tools in this run (5th day in a row), NOT posted by Claude."
   }
  ]
 }

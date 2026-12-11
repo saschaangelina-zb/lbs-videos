@@ -18,7 +18,7 @@ Girls
 - **Maddie** (red, black ponytail) – loves real talk, hot sauce, fresh kicks. Hates small talk, slow walkers, pineapple pizza.
   Running gag: the "mom friend", brutally honest.
 Boys (must read clearly masculine)
-- **Enzo** (brown, leather jacket) – black coffee, vinyl, leather jackets. Hates cheesy lines, being rushed. Gag: falls in love every week, smooth talker.
+- **Enzo** (brown, leather jacket) – black coffee, vinyl, leather jackets. Hates cheesy lines, being rushed. Gag: falls in love every week, smooth talker (series "Enzo falls in love every single day", ep. 1 on 11 Dec).
 - **Jaylen** (red, curls, tank top) – basketball, game day, gym playlist. Hates losing, rainy courts. Gag: makes everything a competition.
 - **Blaze** (blue, spiky blond) – energy drinks, fireworks, video games. Hates sitting still, homework, plans. Gag: chaos, steals your food.
 - **Mateo** (grey, long black hair, goatee) – iced matcha, hoodies, lo-fi. Hates drama, loud people, alarm clocks. Gag: replies "k" 3 days later, calm/unbothered.
@@ -60,3 +60,4 @@ Known ship that worked: Maddie x Mateo.
 - mateo_reply_playlist (videos/peglas_2026-12-08.mp4, made + sent to Sascha 8 Dec) – same: check if posted; if not, post it after skye_5min_snow, one per day
 - sasha_one_pic (videos/peglas_2026-12-09.mp4, made + sent to Sascha 9 Dec, series 'Sasha selfie count' ep. 1) – post after the two above
 - blaze_not_hungry (videos/peglas_2026-12-10.mp4, made + sent to Sascha 10 Dec, series 'Blaze steals your food' ep. 1) – post after the three above
+- enzo_every_day (videos/peglas_2026-12-11.mp4, made + sent to Sascha 11 Dec, series 'Enzo falls in love' ep. 1) – post after the four above

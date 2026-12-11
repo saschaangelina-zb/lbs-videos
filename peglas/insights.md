@@ -1,5 +1,11 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-11 (run 17:25, no analytics)
+- Chrome tools missing for the 5th day in a row: no numbers, comments or posting. Backlog of unposted videos now 5 (07–11 Dec).
+- Made "Enzo falls in love every single day" (cafe, Enzo + all 5 girls): Mon–Fri a new girl walks in ("She is the one." ->
+  "Marry me?"), weekend punchline: he only loves his black coffee. Hypothesis: shows all 5 girls in one short video (viewers
+  pick a favourite) and "Which day are you?" is a one-word comment that fits the 88 % female audience. First Enzo-led video.
+
 ## 2026-12-10 (run 17:25, no analytics)
 - Chrome tools missing for the 4th day in a row: no numbers, comments or posting. Backlog of unposted videos now 4 (07–10 Dec).
 - Made "Blaze: Not hungry." (winter_street, Kenzo + Blaze boy duo): every time Kenzo checks his phone a pizza slice vanishes
