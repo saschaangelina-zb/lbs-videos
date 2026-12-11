@@ -25,3 +25,8 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 - Hypothese: Abwechslungsreiche Spiele (Plinko Drop, Maze Race) mit Hook «FIND YOUR COUNTRY», Effekten und CTA «Comment your country – it might join the next game!» bringen mehr Aufrufe, Wiedergabedauer und Kommentare als der klassische Ring.
 - Aufbau: Der Flaggen-Slot jedes Tages ist ein Spiel (abwechselnd Plinko/Maze, Log-Feld `game`), der andere Slot bleibt Ring mit Emoji-Themen. Vergleich: Spiele vs. frühere Flaggen-Ring-Videos (gleiche Slot-Zeit) und vs. Emoji-Ring derselben Woche; zusätzlich Plinko vs. Maze.
 - Auswerten nach ca. 6 Spiel-Videos. Wenn Spiele klar besser: auch den zweiten Slot umstellen und weitere Spiele bauen (Obstacle Run, Tower Fall, King of the Hill, Battle Royale) – vorher Sascha fragen.
+
+## 2026-12-11 – Fehler: YouTube «daily posting limit» (Kontrolllauf 12:17)
+- Slot 11.12. 12:00 (Maze, «The lava monster eats the last one»): TikTok gesendet 12:02, YouTube status error «The daily posting limit for this channel has been reached». Nicht erneut gesendet.
+- In den 24 h davor nur 2 YouTube-Posts (10.12. 12:00 + 21:00). Am 4.12. gingen 3 Posts an einem Kalendertag durch, am 5./6.12. scheiterte der 3. – Limit wirkt also nicht strikt pro Kalendertag, vermutlich rollendes 24-h-Fenster oder Upload-Kontingent (Buffer-Plan / YouTube-Kanal, z. B. nicht verifizierter Kanal).
+- Zu prüfen in der Wochenauswertung: Wiederholt sich der Fehler? Falls ja: Slots weiter auseinander legen oder YouTube-Post zeitversetzt planen; ggf. YouTube-Kanal verifizieren (Telefon) bzw. Buffer-Limits prüfen. Sascha informiert.
