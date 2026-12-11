@@ -228,7 +228,7 @@ class Game:
     # ---- teaser: flash-forward of the final duel
     def teaser(self, fi):
         if not hasattr(self, "_teaser"):
-            vf = (self.vs_vf or self.win0 - 40) + 14
+            vf = self.main0 + 45   # start of the game, all 6 kingdoms + "pick your element" (no spoiler)
             im = self.frame_core(vf)
             self._teaser = im
         im = self._teaser
