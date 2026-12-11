@@ -37,23 +37,32 @@ In the Chrome where TikTok is logged in as **@peglas5** (see step 4 for how to f
 - `python3 <script> sheet` → LOOK at the contact sheet with Read, fix overlaps / cut-off text / wrong faces. Then render.
 - Check one frame of the final mp4 (ffmpeg -ss 2 -frames:v 1) before posting.
 
-## 4. Post (TikTok, Sascha's Chrome on his laptop)
+## 4. Post (TikTok + Instagram + YouTube, Sascha's Peglas Chrome on his laptop)
 - Load skill anthropic-skills:chrome-browser and the Chrome tools in ONE ToolSearch call
   (list_connected_browsers, select_browser, tabs_context_mcp, tabs_create_mcp, tabs_close_mcp, navigate, computer, find,
-  read_page, get_page_text, file_upload).
-- `list_connected_browsers`; never use the business Chrome (deviceId starting 583a5c05) or browsers of other projects.
-  For each other browser: select it, open a NEW tab https://www.tiktok.com/profile and check it redirects to **@peglas5**.
-  Use the one that does. Elsewhere only close your own tab. Never switch accounts, log out, type passwords, like, comment or change settings.
+  read_page, get_page_text, javascript_tool, file_upload).
+- Peglas has its OWN Chrome profile (Sascha calls it the second "S"): deviceId **bda6f24c-631b-4827-b553-e1210df0c4ec**
+  (checked 11 Dec 2026: TikTok @peglas5, Instagram _peglas_, YouTube channel "Peglas"). select_browser with exactly this deviceId.
+  NEVER use the other profiles: I = It lives in the comments, S = Tiny Kingdoms (592e8e5d…), N = Normville (aa22631a…),
+  business Chrome (583a5c05…). If bda6f24c is not connected: wait 10 min, check again, otherwise send the video to Sascha.
+  Before posting, verify each platform really shows Peglas (tiktok.com/profile -> @peglas5). Never switch accounts,
+  log out, type passwords, like, comment or change settings.
+- Max 1 post per day PER platform: check each platform's posts first; skip a platform that already has today's post.
 - Upload file must be < 3.8 MB: 720x1280 two-pass H.264 (target ~3.2 MB):
       D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 IN.mp4); BR=$(python3 -c "print(int(3.2*8*1024*1024/$D-96000))")
       ffmpeg -y -i IN.mp4 -vf scale=720:1280:flags=neighbor -c:v libx264 -preset slow -b:v $BR -pass 1 -an -f mp4 /dev/null && \
       ffmpeg -y -i IN.mp4 -vf scale=720:1280:flags=neighbor -c:v libx264 -preset slow -b:v $BR -pass 2 -c:a aac -b:a 96k -movflags +faststart /home/claude/peglas_upload.mp4
-- https://www.tiktok.com/tiktokstudio/upload → decline optional cookies → find hidden input[type=file] → file_upload
-  (origin https://www.tiktok.com). Close pop-ups with Cancel (enable nothing). Clear description (ctrl+a, Backspace), type caption.
-  Visibility "Everyone/Alle". Wait for upload to finish → Post/Veröffentlichen → verify under Posts. Close own tabs.
-- Before posting check Posts: if a Peglas video was already posted today → do NOT post (max 1/day).
-- If no browser shows @peglas5 or posting fails after 2–3 tries: send the video with SendUserFile + caption to Sascha
-  so he can post it himself, and say what went wrong.
+- TikTok: https://www.tiktok.com/tiktokstudio/upload → decline optional cookies → hidden input[type=file] → file_upload
+  (origin https://www.tiktok.com). Close pop-ups with Cancel (enable nothing). Clear description (ctrl+a, Backspace), type
+  caption. Visibility "Alle". Wait for upload → "Veröffentlichen" → verify under Beiträge.
+- Instagram (Reel): https://www.instagram.com → "+ Erstellen"/Create → "Beitrag" → hidden input[type=file] → file_upload
+  (origin https://www.instagram.com). If asked, confirm that videos are shared as Reels. Crop: choose "Original"/9:16.
+  "Weiter" twice → caption → "Teilen". Wait for "Dein Reel wurde geteilt" and check the profile _peglas_.
+- YouTube (Short): https://studio.youtube.com → "Erstellen"/"Videos hochladen" → hidden input[type=file] in the dialog →
+  file_upload (origin https://studio.youtube.com). Title (ctrl+a) = short English title + " #shorts". Description = caption.
+  "Nein, es ist nicht speziell für Kinder", 3× "Weiter", "Öffentlich", "Veröffentlichen", check it appears under Inhalte.
+- Close your own tabs. If one platform fails after 2–3 tries, post the others and report which one failed.
+- If nothing can be posted: send the video with SendUserFile + caption to Sascha and say what went wrong.
 
 Caption: English, 1–2 short lines, every sentence starts with a capital letter, a question/CTA that is easy to answer,
 then 3–5 hashtags incl. #pixelart #peglas (+ topical ones, sometimes #pixelartphonecase). No sales talk.

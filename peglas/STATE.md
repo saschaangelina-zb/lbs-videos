@@ -1,6 +1,6 @@
 # Peglas – STATE (who we are, what works)
 
-Peglas (peglas.com) is Sascha's pixel-character brand. TikTok: **@peglas5** (display name "Peglas").
+Peglas (peglas.com) is Sascha's pixel-character brand. Platforms: TikTok **@peglas5**, Instagram **_peglas_**, YouTube channel **Peglas** – every daily video goes to all three.
 Goal right now: make the **characters loved** (followers, comments, people recognising running gags).
 Sales come later – do NOT advertise phone cases. A case may appear only incidentally (e.g. in a selfie).
 Claude runs this account: decides content, analyses, improves. Sascha checks in now and then.
