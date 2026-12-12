@@ -586,5 +586,33 @@
    "6b1d24b8eb81417f37025634"
   ],
   "yt_due": "2026-12-12T19:35:00+01:00"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "21",
+  "theme": "plinko",
+  "game": "plinko",
+  "countries": [
+   "BRA",
+   "SWE",
+   "CHN",
+   "MEX",
+   "ARG",
+   "ESP",
+   "AUT",
+   "URU",
+   "PHI",
+   "TUR",
+   "DEN",
+   "CHL"
+  ],
+  "file": "videos/lbs_20261212_21_plinko.mp4",
+  "seed": 22081,
+  "round_s": 20.8,
+  "first_out": 4.0,
+  "caption": "Every round the red bins change. Comment your country – it might join the next game! 👇\n#countries #flags #plinko #lastballstanding #marblerace #satisfying #fyp",
+  "yt_title": "Plinko Drop: Which Country Survives? 🏆 #shorts",
+  "status": "rendered",
+  "views": null
  }
 ]
