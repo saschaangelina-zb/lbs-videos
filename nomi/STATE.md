@@ -5,6 +5,7 @@
 - Sascha's rules: key/area lights must NOT show as reflections on Nomi (visible_glossy = False) – no square light reflection next to the diamond.
 - Day 001 (2026-12-09): birth – spark falls, pops into Nomi, sleeps, opens eyes, hops, "Hi. I'm Nomi." / "Will you be my first friend?"
 - Day 003 (2026-12-11): hiccups – *hic* hops get higher, holds breath (puffs rounder), '…Did it work?', giant *HIC!* (8.5 s, engine/day003_*.py). Hic bubbles pop out ABOVE her head (never in front of the face). Upload file must be copied to /mnt/user-data/outputs/ for the browser upload.
+- Day 004 (2026-12-12): sleepy Nomi – nods off, jolts awake twice ('I'm up!'), third time melts into a sleepy blob, dream bubbles + z's above her head, 'Good night, Nomi.' (8.5 s, engine/day004_*.py). Possible recurring 'Good night' ritual.
 
 ## Content principle (Sascha, 2026-12-09)
 Nomi should become a lovable mascot: every video shows Nomi doing something SWEET or experiencing something FUNNY.

@@ -1,88 +1,142 @@
 [
-  {
-    "day": 1,
-    "date": "2026-12-09",
-    "idea": "Birth: a spark falls from the sky, pops into Nomi, sleeps, opens eyes, hops – 'Hi. I'm Nomi.'",
-    "caption": "Something tiny fell from the sky… Say hi to Nomi. Will you be her first friend? #nomi #cutecreature #kawaii #fyp",
-    "title": "Something Tiny Fell From the Sky… Say Hi to Nomi #shorts",
-    "posted_at": {
-      "tiktok": "2026-12-09 18:51",
-      "youtube": "2026-12-09"
-    },
-    "status": "posted",
-    "stats": [
-      {
-        "checked": "2026-12-10 15:25",
-        "tiktok": {
-          "views": 74,
-          "likes": 2,
-          "comments": 1
-        },
-        "youtube": {
-          "views": 723,
-          "likes": 4,
-          "comments": 0,
-          "avg_view_pct": 88.3,
-          "subscribers_channel": 2
-        }
-      },
-      {
-        "checked": "2026-12-11 15:25",
-        "tiktok": {
-          "views": 77,
-          "likes": 3,
-          "comments": 1
-        },
-        "youtube": {
-          "views": 764,
-          "comments": 0,
-          "subscribers_channel": 3
-        }
-      }
-    ]
+ {
+  "day": 1,
+  "date": "2026-12-09",
+  "idea": "Birth: a spark falls from the sky, pops into Nomi, sleeps, opens eyes, hops – 'Hi. I'm Nomi.'",
+  "caption": "Something tiny fell from the sky… Say hi to Nomi. Will you be her first friend? #nomi #cutecreature #kawaii #fyp",
+  "title": "Something Tiny Fell From the Sky… Say Hi to Nomi #shorts",
+  "posted_at": {
+   "tiktok": "2026-12-09 18:51",
+   "youtube": "2026-12-09"
   },
-  {
-    "day": 2,
-    "date": "2026-12-10",
-    "idea": "First snow: a snowflake lands on Nomi's nose -> cross-eyed -> 'Ah… ahh…' -> giant glitter ACHOO -> 'Bless you, Nomi.' -> happy hop",
-    "caption": "Nomi met her first snowflake… and it tickled! Have you seen snow yet? ❄️ #nomi #cutecreature #kawaii #fyp",
-    "title": "Nomi's First Snowflake Made Her Sneeze ❄️ #shorts",
-    "scheduled_for": {
-      "tiktok": "2026-12-10 18:30",
-      "youtube": "2026-12-10 18:30"
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-10 15:25",
+    "tiktok": {
+     "views": 74,
+     "likes": 2,
+     "comments": 1
     },
-    "experiment": "Seasonal hook + funny physical gag (sneeze), text hook from frame 1, 8 s length (day 1: slow birth story, 10–11 s)",
-    "status": "posted",
-    "stats": [
-      {
-        "checked": "2026-12-11 15:25",
-        "tiktok": {
-          "views": 73,
-          "likes": 2,
-          "comments": 1
-        },
-        "youtube": {
-          "views": 239,
-          "likes": 2,
-          "comments": 0,
-          "avg_view_pct": 207,
-          "subscribers_channel": 3
-        }
-      }
-    ]
+    "youtube": {
+     "views": 723,
+     "likes": 4,
+     "comments": 0,
+     "avg_view_pct": 88.3,
+     "subscribers_channel": 2
+    }
+   },
+   {
+    "checked": "2026-12-11 15:25",
+    "tiktok": {
+     "views": 77,
+     "likes": 3,
+     "comments": 1
+    },
+    "youtube": {
+     "views": 764,
+     "comments": 0,
+     "subscribers_channel": 3
+    }
+   },
+   {
+    "checked": "2026-12-12 15:25",
+    "tiktok": {
+     "views": 78,
+     "likes": 3,
+     "comments": 1
+    },
+    "youtube": {
+     "views": 772,
+     "comments": 0
+    }
+   }
+  ]
+ },
+ {
+  "day": 2,
+  "date": "2026-12-10",
+  "idea": "First snow: a snowflake lands on Nomi's nose -> cross-eyed -> 'Ah… ahh…' -> giant glitter ACHOO -> 'Bless you, Nomi.' -> happy hop",
+  "caption": "Nomi met her first snowflake… and it tickled! Have you seen snow yet? ❄️ #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi's First Snowflake Made Her Sneeze ❄️ #shorts",
+  "scheduled_for": {
+   "tiktok": "2026-12-10 18:30",
+   "youtube": "2026-12-10 18:30"
   },
-  {
-    "day": 3,
-    "date": "2026-12-11",
-    "idea": "Hiccups: three *hic*s, each hop higher -> 'Hold your breath, Nomi!' (puffs up even rounder, trembles) -> '…Did it work?' -> one last giant *HIC!*",
-    "caption": "Nomi got the hiccups… and every hic bounces her higher! How do you stop hiccups? #nomi #cutecreature #kawaii #fyp",
-    "title": "Nomi Got the Hiccups… Every Hic Bounces Higher #shorts",
-    "scheduled_for": {
-      "tiktok": "2026-12-11 18:30",
-      "youtube": "2026-12-11 18:30"
+  "experiment": "Seasonal hook + funny physical gag (sneeze), text hook from frame 1, 8 s length (day 1: slow birth story, 10–11 s)",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-11 15:25",
+    "tiktok": {
+     "views": 73,
+     "likes": 2,
+     "comments": 1
     },
-    "experiment": "Rule-of-three escalation + suspense (hold breath) + punchline; viewer question asks for tips to provoke comments; 8.5 s",
-    "status": "scheduled",
-    "stats": []
+    "youtube": {
+     "views": 239,
+     "likes": 2,
+     "comments": 0,
+     "avg_view_pct": 207,
+     "subscribers_channel": 3
+    }
+   },
+   {
+    "checked": "2026-12-12 15:25",
+    "tiktok": {
+     "views": 74,
+     "likes": 2,
+     "comments": 1
+    },
+    "youtube": {
+     "views": 263,
+     "comments": 0
+    }
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "date": "2026-12-11",
+  "idea": "Hiccups: three *hic*s, each hop higher -> 'Hold your breath, Nomi!' (puffs up even rounder, trembles) -> '…Did it work?' -> one last giant *HIC!*",
+  "caption": "Nomi got the hiccups… and every hic bounces her higher! How do you stop hiccups? #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi Got the Hiccups… Every Hic Bounces Higher #shorts",
+  "scheduled_for": {
+   "tiktok": "2026-12-11 18:30",
+   "youtube": "2026-12-11 18:30"
+  },
+  "experiment": "Rule-of-three escalation + suspense (hold breath) + punchline; viewer question asks for tips to provoke comments; 8.5 s",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-12 15:25",
+    "tiktok": {
+     "views": 73,
+     "likes": 6,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 913,
+     "likes": 4,
+     "comments": 1,
+     "avg_view_pct": 125.5,
+     "subscribers_channel": 4
+    }
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "date": "2026-12-12",
+  "idea": "Sleepy Nomi: tries to stay awake, nods off and jolts up twice ('I'm up!'), third time melts into a round sleepy blob, dream bubbles + z's, 'Good night, Nomi.'",
+  "caption": "Nomi tried SO hard to stay awake… Good night, little one. Who else is sleepy? #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi Tried So Hard to Stay Awake… #shorts",
+  "experiment": "Sweet/awww (sleepy) instead of haha gag, keeps the proven rule-of-three structure; 'Good night' could become a recurring ritual; 8.5 s",
+  "status": "scheduled",
+  "stats": [],
+  "scheduled_for": {
+   "tiktok": "2026-12-12 18:30",
+   "youtube": "2026-12-12 18:30"
   }
+ }
 ]
