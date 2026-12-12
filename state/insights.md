@@ -35,3 +35,7 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 - Slot 11.12. 21:00 (Bugs, «Which bug survives?»): TikTok gesendet 21:02, YouTube error «daily posting limit». Um 21:18 per shareNow erneut gesendet → online (youtube.com/shorts/D3KJaZhlkcg).
 - Bestätigt: Limit = 2 YouTube-Uploads im rollenden 24-h-Fenster. Weil der 12-Uhr-Post heute erst um 19:31 nachgeholt wurde, lagen um 21:00 zwei Uploads im Fenster (10.12. 21:00:24 + 11.12. 19:31). Die Verspätung verschiebt sich so von Slot zu Slot (Kaskade); jeder Tag mit festen Slots liegt nur Sekunden innerhalb des Fensters.
 - Dauerhafte Lösung für die Wochenauswertung: YouTube-Post jeweils ca. 5–10 Min. NACH dem TikTok-Slot einplanen (z. B. 12:10 / 21:10) und sicherstellen, dass zwischen zwei YouTube-Uploads immer > 24 h zum vorletzten liegen; nach einem verspäteten Nachhol-Post den nächsten YouTube-Slot entsprechend nach hinten schieben. Alternativ Kanal verifizieren / Buffer-Limit prüfen.
+
+## 2026-12-12 – Slot 12: YouTube bewusst verschoben
+- TikTok 12:00 wie geplant. YouTube auf 19:35 geplant (statt 12:00), weil die beiden letzten YouTube-Uploads (11.12. 19:31 + 21:18) sonst im rollenden 24-h-Fenster gelegen hätten.
+- Folge für den 21-Uhr-Slot heute: YouTube frühestens ca. 21:20 (> 24 h nach 11.12. 21:18), sonst «daily posting limit».
