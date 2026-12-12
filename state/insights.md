@@ -39,3 +39,8 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 ## 2026-12-12 – Slot 12: YouTube bewusst verschoben
 - TikTok 12:00 wie geplant. YouTube auf 19:35 geplant (statt 12:00), weil die beiden letzten YouTube-Uploads (11.12. 19:31 + 21:18) sonst im rollenden 24-h-Fenster gelegen hätten.
 - Folge für den 21-Uhr-Slot heute: YouTube frühestens ca. 21:20 (> 24 h nach 11.12. 21:18), sonst «daily posting limit».
+
+## 2026-12-12 – Slot 21: YouTube wieder «daily posting limit» (Kontrolllauf 21:17)
+- TikTok 21:01 gesendet. YouTube (Plinko, «Every round the red bins change») war trotz Hinweis oben auf 21:00 geplant → error. Um 21:18:34 per shareNow erneut gesendet → online.
+- Kaskade läuft weiter: letzte YouTube-Uploads 12.12. 19:35 + 21:18. Morgen 13.12. 12:00 wird YouTube erneut scheitern; frühestens ca. 19:36 möglich, 21-Uhr-Slot frühestens ca. 21:19.
+- Dauerhafte Ursache: Der Posting-Auftrag plant YouTube fix zur Slot-Zeit und berücksichtigt das rollende 24-h-Fenster (max. 2 Uploads) nicht. Fix für die Wochenauswertung: Posting-Auftrag soll vor dem Einplanen die letzten 2 YouTube-Sendezeiten lesen und YouTube auf max(Slot, vorletzter Upload + 24 h + 2 Min.) legen – oder die Slots auf z. B. 12:00/21:00 TikTok und YouTube einmalig um einige Stunden zurücksetzen (z. B. YouTube 1×/Tag auslassen), damit die Kaskade endet.
