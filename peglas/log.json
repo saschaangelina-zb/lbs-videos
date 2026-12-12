@@ -277,6 +277,13 @@
    "experiment": "one boy + all 5 girls as weekday crushes; 'Which day are you?' as easy comment",
    "status": "sent",
    "note": "No Chrome tools in this run (5th day in a row), NOT posted by Claude."
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:40",
+   "slug": "no_new_video",
+   "status": "no_post",
+   "note": "Chrome tools missing (6th day in a row, rechecked after 10 min). No new video built because 5 finished unposted videos exist (07-11 Dec). Oldest (skye_5min_snow, videos/peglas_2026-12-07.mp4) sent to Sascha again with caption. Do not delete the backlog videos until posted."
   }
  ]
 }

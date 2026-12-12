@@ -54,6 +54,7 @@ Known ship that worked: Maddie x Mateo.
 - December: winter_street scene, Secret Santa, "what they want for Christmas", New Year resolutions
 
 ## Already made but NOT yet distributed (0 views) – may be re-posted once, on their own day
+- NOTE 12 Dec: Chrome tools missing 07–12 Dec. Do NOT build new videos while this backlog is unposted; do NOT delete these mp4s under the 5-day rule until posted.
 - tag_the_friend (engine/archive/tag_the_friend.py), pause_your_year (archive/pause_your_year.py)
 - your_type girls/boys (archive/your_type.py) – Sascha posts boys himself on 7 Dec 2026, girls later
 - skye_5min_snow (videos/peglas_2026-12-07.mp4, made + sent to Sascha 7 Dec) – first check if he posted it; if not, it is the next daily post

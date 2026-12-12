@@ -1,5 +1,11 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-12 (run 17:23, no analytics)
+- Chrome tools missing for the 6th day in a row (rechecked after 10 min): no numbers, comments or posting.
+- Built NO new video: the backlog of 5 finished, unposted videos (07–11 Dec) already covers 5 days. Oldest (skye_5min_snow)
+  sent to Sascha again. Keep the backlog files (do not apply the 5-day delete rule to unposted videos).
+- Still no data since 7 Dec, so the hypotheses from 07–11 Dec remain untested.
+
 ## 2026-12-11 (run 17:25, no analytics)
 - Chrome tools missing for the 5th day in a row: no numbers, comments or posting. Backlog of unposted videos now 5 (07–11 Dec).
 - Made "Enzo falls in love every single day" (cafe, Enzo + all 5 girls): Mon–Fri a new girl walks in ("She is the one." ->
