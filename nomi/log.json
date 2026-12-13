@@ -50,6 +50,17 @@
      "views": 772,
      "comments": 0
     }
+   },
+   {
+    "checked": "2026-12-13 15:20",
+    "tiktok": {
+     "views": 79,
+     "likes": 3,
+     "comments": 1
+    },
+    "youtube": {
+     "views": 776
+    }
    }
   ]
  },
@@ -92,6 +103,17 @@
      "views": 263,
      "comments": 0
     }
+   },
+   {
+    "checked": "2026-12-13 15:20",
+    "tiktok": {
+     "views": 75,
+     "likes": 2,
+     "comments": 1
+    },
+    "youtube": {
+     "views": 266
+    }
    }
   ]
  },
@@ -122,6 +144,18 @@
      "avg_view_pct": 125.5,
      "subscribers_channel": 4
     }
+   },
+   {
+    "checked": "2026-12-13 15:20",
+    "tiktok": {
+     "views": 73,
+     "likes": 6,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 1371,
+     "comments": 1
+    }
    }
   ]
  },
@@ -132,11 +166,57 @@
   "caption": "Nomi tried SO hard to stay awake… Good night, little one. Who else is sleepy? #nomi #cutecreature #kawaii #fyp",
   "title": "Nomi Tried So Hard to Stay Awake… #shorts",
   "experiment": "Sweet/awww (sleepy) instead of haha gag, keeps the proven rule-of-three structure; 'Good night' could become a recurring ritual; 8.5 s",
-  "status": "scheduled",
-  "stats": [],
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-13 15:20",
+    "tiktok": {
+     "views": 65,
+     "likes": 4,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 531,
+     "likes": 2,
+     "comments": 0,
+     "avg_view_pct": 108,
+     "subscribers_channel": 4
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": 267,
+      "profile_views": 6,
+      "likes": 16,
+      "comments": 6,
+      "shares": 0,
+      "for_you_pct": 88.1
+     },
+     "youtube_28d": {
+      "views": 2450,
+      "views_48h": 1961,
+      "watch_hours": 2.8,
+      "subscribers": 4
+     }
+    }
+   }
+  ],
   "scheduled_for": {
    "tiktok": "2026-12-12 18:30",
    "youtube": "2026-12-12 18:30"
   }
+ },
+ {
+  "day": 5,
+  "date": "2026-12-13",
+  "idea": "Too round to touch her toes: try 1 'Almost…', try 2 eyes squeezed 'Almost!!', try 3 leans too far -> accidental somersault -> dizzy stars -> '…Nailed it.'",
+  "caption": "Nomi tried to touch her toes… it did not go as planned! Can you touch yours? #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi Tried to Touch Her Toes… #shorts",
+  "scheduled_for": {
+   "tiktok": "2026-12-13 18:30",
+   "youtube": "2026-12-13 18:30"
+  },
+  "experiment": "Back to haha formula (rule of three + escalation + physical punchline) with running gag 'too round'; relatable question; 8.5 s; TikTok AI label on",
+  "status": "scheduled",
+  "stats": []
  }
 ]

@@ -19,3 +19,10 @@
 - TikTok still flat (73–78 views per post), but day 3 got 6 likes (best like rate 8 %). 7-day traffic 87.5 % For You; search terms still "It lives in…/feed ur blackhole" – old-account legacy.
 - Experiment day 4: same rule-of-three structure (nod off, jolt awake ×2, then asleep) but a SWEET/awww payoff instead of a haha punchline; question "Who else is sleepy?" (relatable, easy to answer). Compare YT views/retention with day 3.
 - Production note day 4: the dream bubbles were placed too far right/up (out of frame) – only the composited "z"s show the sleep. Next time keep 3D props within x ±0.8 / z < 2.6 at this camera, and check a preview frame where the prop is visible.
+
+## 2026-12-13 (after day 4) – week 1 review
+- YouTube day 4 (sleepy, sweet payoff): 531 views in ~21 h, 108 % avg view percentage, 2 likes – good, but below day 3 at the same age (913). Haha punchline (hiccups) > awww payoff for reach so far.
+- Day 3 (hiccups) keeps growing on YT: 1,371 views (was 913) – a winning Short keeps being pushed for days. Channel: 2,450 views / 28 days, 1,961 in the last 48 h, 4 subscribers, 2.8 watch hours.
+- TikTok still capped at 65–79 views per post (7 days: 267 views, 16 likes, 0 shares, 88 % For You; search terms still old "It lives in…/feed ur blackhole"). The old account history is the bottleneck, not the content – YT gets 7–18× more views with the same video.
+- Posting time: all posts went out at 18:30 so far, no comparison possible yet. Next step: test a different slot on one platform (e.g. YT 12:00 or 20:00) before deciding.
+- Experiment day 5: back to the haha formula (rule of three + escalation + physical punchline) with the running gag "too round": touching her toes -> accidental somersault -> dizzy stars -> "…Nailed it." Question "Can YOU touch your toes?" (easy, relatable). Compare with day 3.
