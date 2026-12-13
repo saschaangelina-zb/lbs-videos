@@ -1,5 +1,18 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-13 (run 17:23, Chrome works again – first data since 7 Dec)
+- Posted the pending "Enzo falls in love every single day" on TikTok, Instagram (Reel) and YouTube (Short). No new video built.
+- TikTok (7 days): 5.1K views, 69 likes, 1 comment, 4 shares (first shares ever), 98.7 % For You, 9 followers. Every video
+  still lands in the 650–700 test pool (Skye 702, Mateo 680, Blaze 661, your_type 660, Sasha 648). Sasha has best like rate (2.2 %).
+- YouTube is the strongest platform: 22K views / 28 days, 28 subscribers (+12). Your type boys 1017, Skye 990, Mateo 948,
+  Blaze 787 with 101.8 % average view duration (people rewatch the loop). Sasha only 390.
+- Instagram: Skye 1727 (!), Mateo 950, the rest ~190–500. 3 followers.
+- Learning: story escalations with one recurring character (Skye late, Mateo left on read) travel best off TikTok. Continue the
+  Skye and Mateo series with ep. 2; keep loops so YT average view duration stays >100 %.
+- Comments almost zero everywhere: try one very concrete either/or question in the video itself (on screen, not only caption).
+- Tech: Chrome file_upload only accepts files inside the repo (e.g. videos/peglas_*.mp4), not /home/claude/peglas_upload.mp4.
+  On YouTube, typing "#shorts" opens a suggestion list – press Escape before clicking the next field.
+
 ## 2026-12-12 (run 17:23, no analytics)
 - Chrome tools missing for the 6th day in a row (rechecked after 10 min): no numbers, comments or posting.
 - Built NO new video: the backlog of 5 finished, unposted videos (07–11 Dec) already covers 5 days. Oldest (skye_5min_snow)

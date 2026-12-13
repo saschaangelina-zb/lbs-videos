@@ -1,6 +1,6 @@
 {
   "account": "@peglas5",
-  "note": "Stats as of 2026-12-07 (manual posts by Sascha). views/likes/comments.",
+  "note": "Stats per platform as of 2026-12-13 (tt=TikTok, ig=Instagram, yt=YouTube). views/likes/comments.",
   "entries": [
     {
       "date": "2026-11-25",
@@ -182,7 +182,21 @@
     {
       "date": "2026-12-07",
       "slug": "your_type_boys",
-      "status": "posted by Sascha (planned)"
+      "status": "posted by Sascha (planned)",
+      "stats": {
+        "tt": {
+          "views": 660,
+          "likes": 9,
+          "comments": 1
+        },
+        "ig": {
+          "views": 235
+        },
+        "yt": {
+          "views": 1017,
+          "likes": 2
+        }
+      }
     },
     {
       "date": "2026-12-07",
@@ -201,7 +215,21 @@
       "caption": "Skye is always 5 min away. Who is the Skye in your group? Tag her! #pixelart #peglas #bestfriends #alwayslate #winter",
       "experiment": "single-character series + tag-a-friend CTA + 2.5D set",
       "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again."
+      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+      "stats": {
+        "tt": {
+          "views": 702,
+          "likes": 6,
+          "comments": 0
+        },
+        "ig": {
+          "views": 1727
+        },
+        "yt": {
+          "views": 990,
+          "likes": 5
+        }
+      }
     },
     {
       "date": "2026-12-08",
@@ -218,7 +246,21 @@
       "caption": "Mateo replies 3 days later. Would you forgive him? Yes or no? #pixelart #peglas #pov #leftonread #texting",
       "experiment": "POV with one boy + yes/no question",
       "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again."
+      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+      "stats": {
+        "tt": {
+          "views": 680,
+          "likes": 8,
+          "comments": 0
+        },
+        "ig": {
+          "views": 950
+        },
+        "yt": {
+          "views": 948,
+          "likes": 3
+        }
+      }
     },
     {
       "date": "2026-12-09",
@@ -236,7 +278,21 @@
       "caption": "Sasha said just one pic. How many pics do you take before you eat? Drop a number! #pixelart #peglas #bestfriends #selfie #cozy",
       "experiment": "girl duo + counter as retention hook + number comment",
       "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again."
+      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+      "stats": {
+        "tt": {
+          "views": 648,
+          "likes": 14,
+          "comments": 0
+        },
+        "ig": {
+          "views": 212
+        },
+        "yt": {
+          "views": 390,
+          "likes": 2
+        }
+      }
     },
     {
       "date": "2026-12-10",
@@ -254,7 +310,23 @@
       "caption": "Blaze is never hungry. Until you check your phone. Who is the Blaze in your group? #pixelart #peglas #bestfriends #pizza #foodthief",
       "experiment": "boy duo + countdown (slices left) as retention hook",
       "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again."
+      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+      "stats": {
+        "tt": {
+          "views": 661,
+          "likes": 4,
+          "comments": 0
+        },
+        "ig": {
+          "views": 188,
+          "comments": 0
+        },
+        "yt": {
+          "views": 787,
+          "likes": 3,
+          "avg_view_pct": 101.8
+        }
+      }
     },
     {
       "date": "2026-12-11",
@@ -275,8 +347,16 @@
       "series": "Enzo falls in love every week",
       "caption": "Enzo falls in love every single day. Which day are you? #pixelart #peglas #crush #cozy #bestfriends",
       "experiment": "one boy + all 5 girls as weekday crushes; 'Which day are you?' as easy comment",
-      "status": "pending",
-      "note": "NOT posted anywhere yet (checked 13 Dec 2026). Post this one next on TikTok, Instagram, YouTube."
+      "status": "posted",
+      "note": "Posted by Claude on 13 Dec 2026 on all three platforms.",
+      "posted": {
+        "date": "2026-12-13",
+        "time": "17:45",
+        "tiktok": "posted",
+        "instagram": "posted",
+        "youtube": "posted",
+        "youtube_url": "https://youtube.com/shorts/AWB93s2il2w"
+      }
     },
     {
       "date": "2026-12-12",
@@ -284,6 +364,31 @@
       "slug": "no_new_video",
       "status": "no_post",
       "note": "Chrome tools missing (6th day in a row, rechecked after 10 min). No new video built because 5 finished unposted videos exist (07-11 Dec). Oldest (skye_5min_snow, videos/peglas_2026-12-07.mp4) sent to Sascha again with caption. Do not delete the backlog videos until posted."
+    },
+    {
+      "date": "2026-12-13",
+      "time": "17:50",
+      "slug": "account_snapshot",
+      "status": "analysis",
+      "followers": {
+        "tiktok": 9,
+        "instagram": 3,
+        "youtube": 28
+      },
+      "tiktok_7d": {
+        "views": 5100,
+        "profile_views": 14,
+        "likes": 69,
+        "comments": 1,
+        "shares": 4,
+        "for_you_pct": 98.7
+      },
+      "youtube_28d": {
+        "views": 22065,
+        "watch_hours": 37.4,
+        "subs_gained": 12
+      },
+      "note": "Enzo (pending since 11 Dec) posted today; no new video built."
     }
   ]
 }

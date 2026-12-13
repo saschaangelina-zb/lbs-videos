@@ -53,12 +53,9 @@ Known ship that worked: Maddie x Mateo.
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
 - December: winter_street scene, Secret Santa, "what they want for Christmas", New Year resolutions
 
-## Already made but NOT yet distributed (0 views) – may be re-posted once, on their own day
-- NOTE 12 Dec: Chrome tools missing 07–12 Dec. Do NOT build new videos while this backlog is unposted; do NOT delete these mp4s under the 5-day rule until posted.
-- tag_the_friend (engine/archive/tag_the_friend.py), pause_your_year (archive/pause_your_year.py)
-- your_type girls/boys (archive/your_type.py) – Sascha posts boys himself on 7 Dec 2026, girls later
-- skye_5min_snow (videos/peglas_2026-12-07.mp4, made + sent to Sascha 7 Dec) – first check if he posted it; if not, it is the next daily post
-- mateo_reply_playlist (videos/peglas_2026-12-08.mp4, made + sent to Sascha 8 Dec) – same: check if posted; if not, post it after skye_5min_snow, one per day
-- sasha_one_pic (videos/peglas_2026-12-09.mp4, made + sent to Sascha 9 Dec, series 'Sasha selfie count' ep. 1) – post after the two above
-- blaze_not_hungry (videos/peglas_2026-12-10.mp4, made + sent to Sascha 10 Dec, series 'Blaze steals your food' ep. 1) – post after the three above
-- enzo_every_day (videos/peglas_2026-12-11.mp4, made + sent to Sascha 11 Dec, series 'Enzo falls in love' ep. 1) – post after the four above
+## Distribution status (13 Dec 2026)
+- All finished videos are posted. 07–11 Dec: TikTok/IG/YT by Sascha; enzo_every_day (11 Dec) posted by Claude 13 Dec on all three.
+- Backlog clear -> from 14 Dec build a new video every day again. Next ideas: Skye 5 min away ep. 2 (best on IG/YT),
+  Mateo replies ep. 2, Enzo ep. 2 (girls pick him back?), Maddie mom friend ep. 1, girls-only Secret Santa.
+- Older unused ideas: tag_the_friend, pause_your_year (archive scripts) – only if re-rendered in the 2.5D style.
+- Numbers 13 Dec: YouTube 28 subs / 22K views in 28 days (strongest), TikTok 9 followers (stuck at 650–700 per video), IG 3 followers (Skye reel 1.7K).
