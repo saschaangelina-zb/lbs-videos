@@ -1,0 +1,36 @@
+{
+"slug": "zodiac_b",
+"title": "ZODIAC EDITION II",
+"hint": "FIND YOUR SIGN. ONLY 1 SURVIVES.",
+"next": "Aries to Virgo next?",
+"tags": "#zodiac #astrology #zodiacsigns",
+"floaters": [
+"✨"
+],
+"items": [
+[
+"♎",
+"Libra"
+],
+[
+"♏",
+"Scorpio"
+],
+[
+"♐",
+"Sagittarius"
+],
+[
+"♑",
+"Capricorn"
+],
+[
+"♒",
+"Aquarius"
+],
+[
+"♓",
+"Pisces"
+]
+]
+}

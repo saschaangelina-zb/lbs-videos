@@ -1,0 +1,36 @@
+{
+"slug": "zodiac_a",
+"title": "ZODIAC EDITION I",
+"hint": "FIND YOUR SIGN. ONLY 1 SURVIVES.",
+"next": "Libra to Pisces next?",
+"tags": "#zodiac #astrology #zodiacsigns",
+"floaters": [
+"✨"
+],
+"items": [
+[
+"♈",
+"Aries"
+],
+[
+"♉",
+"Taurus"
+],
+[
+"♊",
+"Gemini"
+],
+[
+"♋",
+"Cancer"
+],
+[
+"♌",
+"Leo"
+],
+[
+"♍",
+"Virgo"
+]
+]
+}

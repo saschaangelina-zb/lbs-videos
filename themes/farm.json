@@ -1,0 +1,44 @@
+{
+"slug": "farm",
+"title": "FARM EDITION",
+"hint": "WHO RULES THE FARM?",
+"next": "Which animals next?",
+"tags": "#farm #animals #cute",
+"floaters": [
+"🌾"
+],
+"items": [
+[
+"🐄",
+"Cow"
+],
+[
+"🐖",
+"Pig"
+],
+[
+"🐑",
+"Sheep"
+],
+[
+"🐔",
+"Chicken"
+],
+[
+"🐴",
+"Horse"
+],
+[
+"🐐",
+"Goat"
+],
+[
+"🦆",
+"Duck"
+],
+[
+"🐇",
+"Bunny"
+]
+]
+}

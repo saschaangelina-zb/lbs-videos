@@ -1,5 +1,42 @@
 # Last Ball Standing – Erkenntnisse (Wochenauswertung, neueste zuerst)
 
+## 2026-12-13 – Wochenauswertung (Slots 6.12. 12 Uhr bis 13.12. 12 Uhr)
+Zahlen (Buffer, Stand 12./13.12.; 12.12. erst ~1 Tag alt, 13.12. noch ohne Werte):
+- TikTok: 3'388 Views / 15 Posts (Ø 226), 19 Likes, 3 Kommentare, 1 Share, Ø Wiedergabe ~6.2 s. Vorwoche 5'149 / 16 (Ø 322, 7.35 s) → −34 %.
+- YouTube: 14'161 Views / 14 Posts (Ø 1'012; ohne «music» 1'088), 77 Likes, 9 Kommentare. Vorwoche 19'326 / 15 (Ø 1'288) → −27 %.
+  (Vorwoche enthielt noch ältere, von Hand gepostete Videos mit längerer Laufzeit; Trend trotzdem klar negativ.)
+- Top: islands 1'668 (YT 1'453), footballfans 1'639 (TT 274, 8.2 s, 1 Share), worldcup 1'445 (YT 5 Kommentare). Alle drei = Flaggen-Ring.
+- Flop: music 237 (YouTube nur 8 Views – Video wurde nicht ausgespielt, Ursache unbekannt, kein Themen-Urteil), asianfood 1'237 (TT 4.7 s, 0 Likes), bugs 1'271 (TT 4.7 s).
+
+Themen-Arten:
+- Flaggen-Ring (4 Videos): Ø 1'522 gesamt; TT Ø 243, YT Ø 1'279. Emoji-Ring (5 reife Videos): Ø 1'295; TT Ø 248, YT Ø 1'053.
+  → Auf TikTok kein Unterschied, auf YouTube Flaggen ca. +20 %. Bestätigt Vorwoche (Westeuropa).
+- Spiele (LBS 2.0, 2 reife Videos: plinko 10.12. 1'344, maze 11.12. 1'406): TT 260/319 (maze = bester TikTok-Wert der Woche, 6.8 s), YT 1'084/1'087.
+  Zwischenstand Experiment: TikTok leicht besser als Flaggen-Ring, YouTube ca. 15 % schlechter; 0 Kommentare trotz CTA «Comment your country». Noch zu wenig Daten (Ziel ~6), weiterlaufen lassen.
+Rundenlänge/erster Rauswurf (TikTok Ø Wiedergabe, Emoji/Flaggen-Ring): erster Rauswurf ≤ 0.9 s → 7.1 s (footballfans, desserts, treasure); ≥ 1.5 s → 5.6 s (asianfood, snacks, music, bugs). Rundenlänge 16–20 s überall gleich.
+Tempo-Experiment (ab 6.12.: Runde 16–22 s, Video 22–28 s): TikTok-Wiedergabe absolut 6.2 s statt 7.35 s, relativ ca. 25 % statt 22 % der Länge, Views nicht besser → neutral, Tempo bleibt.
+Hintergründe (TikTok Ø Wiedergabe, je 2–3 Videos): dots 6.7 s, both 7.0, stars 6.4, bokeh 5.2 → bokeh schwächster, noch dünne Basis, beobachten.
+Melodien: jede nur 1–2× → keine Aussage.
+Posting-Zeiten: TikTok 12 Uhr Ø 252 / 21 Uhr Ø 255; YouTube 12 Uhr Ø 1'208 / 21 Uhr Ø 1'126 (pünktliche Posts). Kein Unterschied → Zeiten bleiben 12/21.
+Kommentare: Texte über Buffer nicht abrufbar. 12 Kommentare (TT 3, YT 9) vs. 16 Vorwoche. Meiste Kommentare bei worldcup (YT 5) und pets (3) – Identitäts-Themen («deins»).
+
+Zuverlässigkeit: 25 von 30 Posts pünktlich (≤ 10 Min.). TikTok 15/15 (1–3 Min. nach Slot). YouTube 10/15: 11.12. 12 Uhr (19:31), 11.12. 21 Uhr (+18 Min.), 12.12. 12 Uhr (19:35), 12.12. 21 Uhr (+18 Min.), 13.12. 12 Uhr (19:37 geplant). Kein Post fehlt, kein Kanal getrennt. Alt: Nordic-YouTube-Entwurf vom 5.12. liegt weiter als Entwurf (nicht nachposten).
+- Ursache: Buffer erlaubt max. 2 YouTube-Uploads im rollenden 24-h-Fenster. Bei 2 festen Slots pro Tag liegt der vorletzte Upload genau 24 h ± Sekunden zurück → Münzwurf. Ab 11.12. Kaskade.
+- Behebung: neues gen/yt_due.py + RUNBOOK-Regel: YouTube = max(Slot, vorletzter Upload + 24 h + 3 Min.); würde das > 2 h nach dem Slot liegen, YouTube einmal auslassen (Reset). Morgen 14.12. 12 Uhr wird deshalb nur auf TikTok gepostet, danach wieder 12/21 Uhr (Drift ca. 4 Min./Tag, Reset ca. alle 4–5 Wochen).
+- Den Auftrags-Prompt konnte dieser Lauf nicht ändern (Änderungen an Aufgaben brauchen Saschas Bestätigung). Der Posting-Lauf liest RUNBOOK.md; Sascha soll die Regel zusätzlich in den Auftrag übernehmen lassen.
+
+### Änderungen ab 2026-12-13
+1. Erster Rauswurf ≤ ~1 s bevorzugt (make_video.py: 1.1-s-Grenze, frühere Rauswürfe werden höher bewertet). Hypothese: TikTok-Wiedergabe steigt von ~6 s auf ≥ 7 s. Messen an TT avg_watch der Ring-Videos.
+2. Neue Themen: zodiac_a, zodiac_b («Find your sign» – Identitäts-Thema für Kommentare), farm, pizzatoppings (Streitfrage Ananas). Keines entfernt (kein Thema hat 3 Läufe).
+
+## Kanal-Vergleich (2026-12-13)
+- Tiny Kingdoms (Simulation, 2/Tag): YouTube 1.1–1.4k, TikTok 210–250 pro Video – fast identisch mit LBS. Beide Simulations-Kanäle mit 2 Posts/Tag hängen auf TikTok bei ~230 fest.
+- Peglas (1/Tag): TikTok-Test-Pool 650–700, also ca. 3× LBS; dort brach Verteilung bei > 1 Post/Tag ein. YouTube auch dort stärkste Plattform; Loops → > 100 % Wiedergabe.
+- Nomi: YouTube weit vorne, TikTok ~75 (altes Konto). Kurze Loops (8 s) → 125–207 % Wiedergabe; Fragen, die eine Meinung/einen Tipp verlangen, bekommen Antworten.
+- It lives: Aufruf mit konkreter, sichtbarer Folge («Comment a water drop to save it») → 14.6 Kommentare / 100 Views; LBS mit allgemeinem Aufruf ~0.1 / 100.
+- Normville: Projekt-Dokument in diesem Lauf nicht lesbar (kein Projects-Tool).
+- Übertragbar: (1) TikTok 1 Post/Tag testen (YouTube bleibt 2), (2) kürzere Loop-Version (12–15 s) testen, (3) CTA mit konkreter Folge, die wir auch einlösen («Meistgenannte Land/Zeichen spielt morgen mit») – braucht Kommentarzugriff.
+
 Hinweise zu den Daten: `views/likes/comments` in log.json = TikTok + YouTube zusammen, Aufteilung in `by_channel`.
 `partial: true` = ein Kanal fehlt oder ist noch nicht gemessen (nächste Woche nachtragen); zählt nicht für die Themenwahl.
 Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.

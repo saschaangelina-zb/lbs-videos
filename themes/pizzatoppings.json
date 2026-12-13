@@ -1,0 +1,44 @@
+{
+"slug": "pizzatoppings",
+"title": "PIZZA TOPPING EDITION",
+"hint": "BEST PIZZA TOPPING? PICK ONE.",
+"next": "Which food fight next?",
+"tags": "#pizza #food #pineapplepizza",
+"floaters": [
+"🍕"
+],
+"items": [
+[
+"🍄",
+"Mushroom"
+],
+[
+"🧅",
+"Onion"
+],
+[
+"🫑",
+"Pepper"
+],
+[
+"🍍",
+"Pineapple"
+],
+[
+"🧀",
+"Cheese"
+],
+[
+"🍅",
+"Tomato"
+],
+[
+"🫒",
+"Olive"
+],
+[
+"🌶️",
+"Chili"
+]
+]
+}

@@ -137,14 +137,15 @@ sim.BR = br; items = [(str(k), str(k)) for k in range(n)]
 off = (n_run * 997 + 123) % 90000
 best = None
 # (latest first elimination, shortest round, longest round, longest pause, shortest final); second row = fallback
-for first, tmin, tmax, pause, fin in ((2, 16, 22, 6, 2), (3, 14, 26, 8, 1)):
+# 2026-12-13: first elimination within ~1 s (TikTok avg watch 7.1 s vs 5.6 s when first out >= 1.5 s)
+for first, tmin, tmax, pause, fin in ((1.1, 16, 22, 6, 2), (2, 16, 22, 6, 2), (3, 14, 26, 8, 1)):
     for gg in (0.9, 1.2, 1.6):
         for seed in range(off, off + 250):
             t, el, w = sim.run_headless(seed, gap0=22, gap_growth=gg, items=items)
             if w is None: continue
             gaps = [b - a for a, b in zip([0] + el, el)]
             if el[0] < first and tmin < t < tmax and max(gaps) < pause and gaps[-1] > fin:
-                sc = -abs(t - 19) - max(gaps) + gaps[-1]
+                sc = -abs(t - 19) - max(gaps) + gaps[-1] - el[0]
                 if best is None or sc > best[0]: best = (sc, seed, gg, round(t, 1), round(el[0], 1))
         if best: break
     if best: break
