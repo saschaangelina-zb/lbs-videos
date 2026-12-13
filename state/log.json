@@ -1003,7 +1003,12 @@
   "first_out": 1.0,
   "caption": "Watch till the end 👀 Find your sign. Only 1 survives.\n#zodiac #astrology #zodiacsigns #lastballstanding #marblerace #satisfying #fyp",
   "yt_title": "Who Wins? Zodiac Edition II 🏆 #shorts",
-  "status": "rendered",
-  "views": null
+  "status": "scheduled",
+  "views": null,
+  "buffer_ids": [
+   "6b1ef514bee0e9daaefdd98c",
+   "6b1ef518bee0e9daaefddaef"
+  ],
+  "yt_due": "2026-12-13T21:22:00+01:00"
  }
 ]
