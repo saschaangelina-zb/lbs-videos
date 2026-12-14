@@ -1,5 +1,15 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-14 (run 17:23)
+- Enzo ep. 1 after ~24 h: Instagram 1505 (!), YouTube 930, TikTok 656 (test pool again). Off TikTok, recurring-character
+  story gags (Skye, Mateo, Enzo) keep winning; TikTok still stuck at 650-700 for every video. 0 comments everywhere.
+- TikTok 7 days: 5.1K views, 69 likes, 1 comment, 4 shares, 9 followers; 98.9 % For You. IG 3 followers.
+- Made "Skye: 5 min away – Secret Santa edition" (party set, girls only: Maddie, Sasha, Sienna dancing alone, Ivy + Skye).
+  Experiment: concrete either/or question ON SCREEN at the end ("Are you early or late? Be honest!") -> do comments rise above 0?
+- Tech: the pixel font draws "2" so it reads like "8" and "B" like "G" – avoid digits 2 in small text (wrote "edition"
+  instead of "Episode 2"). Party set: 4-5 characters fit at scale 4 with cam 12->20 (keeps the blurred foreground balloons off faces).
+  TikTok profile page showed a captcha (not touched) – TikTok Studio works fine for checks.
+
 ## 2026-12-13 (run 17:23, Chrome works again – first data since 7 Dec)
 - Posted the pending "Enzo falls in love every single day" on TikTok, Instagram (Reel) and YouTube (Short). No new video built.
 - TikTok (7 days): 5.1K views, 69 likes, 1 comment, 4 shares (first shares ever), 98.7 % For You, 9 followers. Every video

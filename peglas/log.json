@@ -1,6 +1,6 @@
 {
   "account": "@peglas5",
-  "note": "Stats per platform as of 2026-12-13 (tt=TikTok, ig=Instagram, yt=YouTube). views/likes/comments.",
+  "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-14.",
   "entries": [
     {
       "date": "2026-11-25",
@@ -257,7 +257,7 @@
           "views": 950
         },
         "yt": {
-          "views": 948,
+          "views": 947,
           "likes": 3
         }
       }
@@ -281,7 +281,7 @@
       "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
       "stats": {
         "tt": {
-          "views": 648,
+          "views": 649,
           "likes": 14,
           "comments": 0
         },
@@ -289,7 +289,7 @@
           "views": 212
         },
         "yt": {
-          "views": 390,
+          "views": 389,
           "likes": 2
         }
       }
@@ -322,7 +322,7 @@
           "comments": 0
         },
         "yt": {
-          "views": 787,
+          "views": 785,
           "likes": 3,
           "avg_view_pct": 101.8
         }
@@ -356,6 +356,21 @@
         "instagram": "posted",
         "youtube": "posted",
         "youtube_url": "https://youtube.com/shorts/AWB93s2il2w"
+      },
+      "stats": {
+        "tt": {
+          "views": 656,
+          "likes": 6,
+          "comments": 0
+        },
+        "ig": {
+          "views": 1505
+        },
+        "yt": {
+          "views": 930,
+          "comments": 0
+        },
+        "as_of": "2026-12-14 (~24h online)"
       }
     },
     {
@@ -389,6 +404,39 @@
         "subs_gained": 12
       },
       "note": "Enzo (pending since 11 Dec) posted today; no new video built."
+    },
+    {
+      "date": "2026-12-14",
+      "time": "17:45",
+      "slug": "skye_secret_santa",
+      "script": "archive/peglas_2026-12-14_skye_secret_santa.py",
+      "video": "videos/peglas_2026-12-14.mp4",
+      "characters": [
+        "maddie",
+        "sasha",
+        "sienna",
+        "ivy",
+        "skye"
+      ],
+      "scene": "party",
+      "format": "story gag, time jumps + on-screen either/or question",
+      "series": "Skye: 5 min away (ep. 2)",
+      "caption": "Skye is always 5 min away. Even at Secret Santa. Are you early or late? #pixelart #peglas #secretsanta #bestfriends #alwayslate",
+      "youtube_title": "Skye is late to Secret Santa #shorts",
+      "experiment": "girls only (4 waiting + Skye) + concrete either/or question ON SCREEN at the end (Are you early or late?)",
+      "status": "posted",
+      "posted": {
+        "date": "2026-12-14",
+        "time": "17:45",
+        "tiktok": "posted",
+        "instagram": "posted",
+        "youtube": "posted",
+        "youtube_url": "https://youtube.com/shorts/LNueRYdjqvc"
+      },
+      "followers": {
+        "tiktok": 9,
+        "instagram": 3
+      }
     }
   ]
 }

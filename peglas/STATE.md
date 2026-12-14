@@ -47,11 +47,15 @@ Known ship that worked: Maddie x Mateo.
 8. Own original music only (pg.music); no copyrighted characters, brands, songs or real people.
 
 ## Series / ideas backlog (update this)
-- Skye: 5 min away (episodes: on my way/outfits, at the cinema, at her own birthday, the bus leaves …)
+- Skye: 5 min away (done: snow 7 Dec, Secret Santa 14 Dec; next: at the cinema, at her own birthday, the bus leaves …)
 - Mateo replies 3 days later · Blaze steals your food · Sasha selfie count · Kenzo rates outfits · Maddie the mom friend
 - Which one is your type? (girls / boys) · Tag the friend who… · Which one are you on Monday / at a party / at 3 am
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
 - December: winter_street scene, Secret Santa, "what they want for Christmas", New Year resolutions
+
+## Distribution status (14 Dec 2026)
+- 14 Dec: skye_secret_santa built + posted by Claude on all three. Next ideas: Mateo replies ep. 2, Maddie mom friend ep. 1,
+  Enzo ep. 2 (Enzo strong on IG 1.5K), boys-only Christmas video (Jaylen/Blaze/Kenzo).
 
 ## Distribution status (13 Dec 2026)
 - All finished videos are posted. 07–11 Dec: TikTok/IG/YT by Sascha; enzo_every_day (11 Dec) posted by Claude 13 Dec on all three.
