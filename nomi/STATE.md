@@ -8,6 +8,8 @@
 - Day 004 (2026-12-12): sleepy Nomi – nods off, jolts awake twice ('I'm up!'), third time melts into a sleepy blob, dream bubbles + z's above her head, 'Good night, Nomi.' (8.5 s, engine/day004_*.py). Possible recurring 'Good night' ritual.
 - Day 005 (2026-12-13): touch her toes – too round, 2× 'Almost…', 3rd try tips into an accidental somersault, dizzy stars, '…Nailed it.' (8.5 s, engine/day005_*.py). Rolls/flips: rotate root around her centre (0,0,1), see day005_anim.py.
 
+- Day 006 (2026-12-14): hug for you – opens her stubby arms, two hops toward the camera, wind-up, big leap and SQUISH against the screen (glass sheen + hearts), peels off: 'Hug delivered!' (8.5 s, engine/day006_*.py). Arms: separate empties armL/armR, raise by translating up/out along the body (rotation alone hides them in the body). Close-ups: keep Nomi at y ≥ -3.0 or the eyes get cut off.
+
 ## Content principle (Sascha, 2026-12-09)
 Nomi should become a lovable mascot: every video shows Nomi doing something SWEET or experiencing something FUNNY.
 - 8–12 s, the awww/haha moment within the first 2 s.

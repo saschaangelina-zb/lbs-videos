@@ -61,6 +61,18 @@
     "youtube": {
      "views": 776
     }
+   },
+   {
+    "checked": "2026-12-14 15:30",
+    "tiktok": {
+     "views": 80,
+     "likes": 3,
+     "comments": 1
+    },
+    "youtube": {
+     "views": 782,
+     "comments": 1
+    }
    }
   ]
  },
@@ -114,6 +126,18 @@
     "youtube": {
      "views": 266
     }
+   },
+   {
+    "checked": "2026-12-14 15:30",
+    "tiktok": {
+     "views": 76,
+     "likes": 2,
+     "comments": 1
+    },
+    "youtube": {
+     "views": 257,
+     "comments": 0
+    }
    }
   ]
  },
@@ -154,6 +178,18 @@
     },
     "youtube": {
      "views": 1371,
+     "comments": 1
+    }
+   },
+   {
+    "checked": "2026-12-14 15:30",
+    "tiktok": {
+     "views": 73,
+     "likes": 6,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 1373,
      "comments": 1
     }
    }
@@ -198,6 +234,18 @@
       "subscribers": 4
      }
     }
+   },
+   {
+    "checked": "2026-12-14 15:30",
+    "tiktok": {
+     "views": 66,
+     "likes": 4,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 621,
+     "comments": 0
+    }
    }
   ],
   "scheduled_for": {
@@ -216,6 +264,52 @@
    "youtube": "2026-12-13 18:30"
   },
   "experiment": "Back to haha formula (rule of three + escalation + physical punchline) with running gag 'too round'; relatable question; 8.5 s; TikTok AI label on",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-14 15:30",
+    "tiktok": {
+     "views": 80,
+     "likes": 4,
+     "comments": 2
+    },
+    "youtube": {
+     "views": 392,
+     "comments": 3,
+     "views_studio_overview": 410,
+     "likes": 3,
+     "avg_view_pct": 117
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": 337,
+      "profile_views": 6,
+      "likes": 20,
+      "comments": 2,
+      "shares": 0,
+      "for_you_pct": 90.6
+     },
+     "youtube_28d": {
+      "views": 3412,
+      "views_48h": 1560,
+      "watch_hours": 3.8,
+      "subscribers": 5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "date": "2026-12-14",
+  "idea": "Hug for you: Nomi opens her stubby arms, hops twice toward the camera, winds up, leaps and SQUISHES against the screen (glass sheen, hearts, happy closed eyes), peels off and plops back: 'Hug delivered!'",
+  "caption": "Nomi has a hug for you… her arms are too short, so she used her whole body! Who needed a hug today? #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi Has a Hug for You… *Squish* #shorts",
+  "scheduled_for": {
+   "tiktok": "2026-12-14 18:30",
+   "youtube": "2026-12-14 18:30"
+  },
+  "experiment": "Direct-to-viewer sweet moment (4th-wall squish against the screen) + rule-of-three hop build-up; share-able 'hug' theme; question 'Who needed a hug today?'; 8.5 s; TikTok AI label on",
   "status": "scheduled",
   "stats": []
  }

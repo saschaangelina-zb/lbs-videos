@@ -26,3 +26,11 @@
 - TikTok still capped at 65–79 views per post (7 days: 267 views, 16 likes, 0 shares, 88 % For You; search terms still old "It lives in…/feed ur blackhole"). The old account history is the bottleneck, not the content – YT gets 7–18× more views with the same video.
 - Posting time: all posts went out at 18:30 so far, no comparison possible yet. Next step: test a different slot on one platform (e.g. YT 12:00 or 20:00) before deciding.
 - Experiment day 5: back to the haha formula (rule of three + escalation + physical punchline) with the running gag "too round": touching her toes -> accidental somersault -> dizzy stars -> "…Nailed it." Question "Can YOU touch your toes?" (easy, relatable). Compare with day 3.
+
+## 2026-12-14 (after day 5) – Monday
+- YouTube day 5 (toe touch, haha): 410 views in ~21 h, 117 % avg view percentage, 3 likes, 3 comments (most comments of any Nomi Short so far – the easy "Can YOU touch your toes?" question works). Reach below day 3 (913) and day 4 (531) at the same age.
+- Day 4 (sleepy) kept growing to ~620–650 views; day 3 (hiccups) 1,373. Shorts keep collecting views for 2–3 days, so day-1 numbers underrate a video.
+- YouTube channel: 3,412 views / 28 days, 1,560 in the last 48 h, 5 subscribers (+1), 3.8 watch hours. New YT comment on day 1: "Yes! (◠‿◠)" (answering "Will you be her first friend?").
+- TikTok unchanged: 66–80 views per post; day 5 got 2 comments (one is a friend-tag). 7 days: 337 views, 20 likes, 0 shares, ~91 % For You; search terms still old "It lives in…/feed ur blackhole". TikTok Studio now shows a "Monetarisierung" menu item (nothing changed – Sascha decides).
+- Monday comparison (public TikTok profiles): lastballstanding 3 followers / 254 likes ("Comment who's next"), tinykingdoms 3 / 47, peglas 9 / 256 ("Pick your player"), normville 3 / 21. All sister channels are still tiny; the ones with a clear participation call (pick/comment who's next) have the most likes – supports ending every Nomi video with an easy question.
+- Experiment day 6: direct-to-viewer SWEET moment – Nomi hugs the viewer by squishing against the screen (camera as the friend, 4th-wall break) + rule-of-three hops build-up; question "Who needed a hug today?". Hypothesis: share-ability ("send this to someone who needs a hug") – watch shares on both platforms.
