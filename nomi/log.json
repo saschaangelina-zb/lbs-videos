@@ -73,6 +73,13 @@
      "views": 782,
      "comments": 1
     }
+   },
+   {
+    "checked": "2026-12-15 15:25",
+    "youtube": {
+     "views": 786,
+     "comments": 1
+    }
    }
   ]
  },
@@ -138,6 +145,18 @@
      "views": 257,
      "comments": 0
     }
+   },
+   {
+    "checked": "2026-12-15 15:25",
+    "youtube": {
+     "views": 271,
+     "comments": 0
+    },
+    "tiktok": {
+     "views": 80,
+     "likes": 2,
+     "comments": 3
+    }
    }
   ]
  },
@@ -191,6 +210,18 @@
     "youtube": {
      "views": 1373,
      "comments": 1
+    }
+   },
+   {
+    "checked": "2026-12-15 15:25",
+    "youtube": {
+     "views": 1376,
+     "comments": 1
+    },
+    "tiktok": {
+     "views": 74,
+     "likes": 6,
+     "comments": 0
     }
    }
   ]
@@ -246,6 +277,18 @@
      "views": 621,
      "comments": 0
     }
+   },
+   {
+    "checked": "2026-12-15 15:25",
+    "youtube": {
+     "views": 637,
+     "comments": 0
+    },
+    "tiktok": {
+     "views": 69,
+     "likes": 4,
+     "comments": 0
+    }
    }
   ],
   "scheduled_for": {
@@ -296,6 +339,18 @@
       "subscribers": 5
      }
     }
+   },
+   {
+    "checked": "2026-12-15 15:25",
+    "youtube": {
+     "views": 617,
+     "comments": 4
+    },
+    "tiktok": {
+     "views": 82,
+     "likes": 4,
+     "comments": 2
+    }
    }
   ]
  },
@@ -310,6 +365,52 @@
    "youtube": "2026-12-14 18:30"
   },
   "experiment": "Direct-to-viewer sweet moment (4th-wall squish against the screen) + rule-of-three hop build-up; share-able 'hug' theme; question 'Who needed a hug today?'; 8.5 s; TikTok AI label on",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-15 15:25",
+    "youtube": {
+     "views": 1053,
+     "comments": 2,
+     "likes": 18,
+     "avg_view_pct": 196
+    },
+    "tiktok": {
+     "views": 83,
+     "likes": 3,
+     "comments": 0
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": 430,
+      "profile_views": 6,
+      "likes": 24,
+      "comments": 4,
+      "shares": 0,
+      "for_you_pct": 92
+     },
+     "youtube_28d": {
+      "views": 4679,
+      "views_48h": 1867,
+      "watch_hours": 6.5,
+      "subscribers": 5
+     }
+    }
+   }
+  ]
+ },
+ {
+  "day": 7,
+  "date": "2026-12-15",
+  "idea": "Tiny winter hat: hat 1 lands and slides off her round head ('Oops.'), hat 2 – she holds very still – slides off the other side ('Nooo!'), try 3 ears down, hat stays ('It stays!!'), ears spring up *BOING*, hat flips and lands tilted: 'Perfect fit!'",
+  "caption": "Nomi got a tiny winter hat… but her head is just too round! What should Nomi wear next? #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi's Head Is Too Round for a Tiny Hat… #shorts",
+  "scheduled_for": {
+   "tiktok": "2026-12-15 18:30",
+   "youtube": "2026-12-15 18:30"
+  },
+  "youtube_url": "https://youtube.com/shorts/Cm8cPXGmwh0",
+  "experiment": "Running gag 'too round' + rule of three + seasonal prop; question asks for wishes ('What should Nomi wear next?') to collect comment ideas; 8.5 s; TikTok AI label on",
   "status": "scheduled",
   "stats": []
  }

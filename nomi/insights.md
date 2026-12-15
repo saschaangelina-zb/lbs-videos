@@ -34,3 +34,10 @@
 - TikTok unchanged: 66–80 views per post; day 5 got 2 comments (one is a friend-tag). 7 days: 337 views, 20 likes, 0 shares, ~91 % For You; search terms still old "It lives in…/feed ur blackhole". TikTok Studio now shows a "Monetarisierung" menu item (nothing changed – Sascha decides).
 - Monday comparison (public TikTok profiles): lastballstanding 3 followers / 254 likes ("Comment who's next"), tinykingdoms 3 / 47, peglas 9 / 256 ("Pick your player"), normville 3 / 21. All sister channels are still tiny; the ones with a clear participation call (pick/comment who's next) have the most likes – supports ending every Nomi video with an easy question.
 - Experiment day 6: direct-to-viewer SWEET moment – Nomi hugs the viewer by squishing against the screen (camera as the friend, 4th-wall break) + rule-of-three hops build-up; question "Who needed a hug today?". Hypothesis: share-ability ("send this to someone who needs a hug") – watch shares on both platforms.
+
+## 2026-12-15 (after day 6)
+- YouTube day 6 (hug for you, 4th-wall squish): 1,058 views in ~21 h – the best start of any Nomi Short (day 3: 913), 196 % avg view percentage (heavy re-watching) and 18 likes (previous best 4). Direct-to-viewer SWEET moments work at least as well as haha punchlines on YT.
+- YouTube channel: 4,679 views / 28 days (+1,267 in a day), 1,867 in the last 48 h, 6.5 watch hours, still 5 subscribers – views grow, subscribers don't yet (consider a short "follow for daily Nomi" end beat).
+- TikTok unchanged: 69–83 views per post, day 6 83 views / 3 likes / 0 shares; 7 days 430 views, 24 likes, 0 shares, 92 % For You, search terms still old ("It lives in", "feed a black hole"). Shares stay at 0 on both platforms despite the hug theme.
+- YT comment inbox (unanswered filter) shows nothing new to read.
+- Experiment day 7: combine both winners – running gag "too round" with rule-of-three (tiny winter hat slides off her round head twice, ears-down trick, BOING, lands tilted: "Perfect fit!") + seasonal prop + a question that asks for wishes ("What should Nomi wear next?") to harvest comment ideas for future videos.
