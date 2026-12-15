@@ -1,6 +1,6 @@
 {
   "account": "@peglas5",
-  "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-14.",
+  "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-15.",
   "entries": [
     {
       "date": "2026-11-25",
@@ -322,7 +322,7 @@
           "comments": 0
         },
         "yt": {
-          "views": 785,
+          "views": 784,
           "likes": 3,
           "avg_view_pct": 101.8
         }
@@ -359,18 +359,18 @@
       },
       "stats": {
         "tt": {
-          "views": 656,
+          "views": 657,
           "likes": 6,
           "comments": 0
         },
         "ig": {
-          "views": 1505
+          "views": 1512
         },
         "yt": {
-          "views": 930,
+          "views": 949,
           "comments": 0
         },
-        "as_of": "2026-12-14 (~24h online)"
+        "as_of": "2026-12-15 (~48h online)"
       }
     },
     {
@@ -436,6 +436,56 @@
       "followers": {
         "tiktok": 9,
         "instagram": 3
+      },
+      "stats": {
+        "tt": {
+          "views": 716,
+          "likes": 3,
+          "comments": 0
+        },
+        "ig": {
+          "views": 187
+        },
+        "yt": {
+          "views": 87,
+          "comments": 0
+        },
+        "as_of": "2026-12-15 (~24h online)"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "time": "17:50",
+      "slug": "mateo_snowman",
+      "script": "archive/peglas_2026-12-15_mateo_snowman.py",
+      "video": "videos/peglas_2026-12-15.mp4",
+      "characters": [
+        "mateo"
+      ],
+      "scene": "winter_street",
+      "format": "POV, escalation + sweet twist (messages pile up -> hearts, snowman)",
+      "series": "Mateo replies 3 days later (ep. 2)",
+      "caption": "Mateo replies 3 days later. Again. Would you forgive him? Yes or no? #pixelart #peglas #pov #christmas #leftonread",
+      "youtube_title": "Mateo replies 3 days later. Again #shorts",
+      "experiment": "back to ONE big character (scale 6, face fills the frame) after the small-group Secret Santa flopped off TikTok; proven Mateo format + Christmas twist; yes/no question on screen",
+      "status": "posted",
+      "posted": {
+        "date": "2026-12-15",
+        "time": "17:45",
+        "tiktok": "posted",
+        "instagram": "posted",
+        "youtube": "posted"
+      },
+      "followers": {
+        "tiktok": null,
+        "instagram": 3
+      },
+      "tiktok_7d": {
+        "views": 5000,
+        "profile_views": 16,
+        "likes": 66,
+        "comments": 1,
+        "shares": 4
       }
     }
   ]

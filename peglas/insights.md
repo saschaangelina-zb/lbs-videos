@@ -1,5 +1,17 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-15 (run 17:23)
+- Skye Secret Santa (ep. 2) after ~24 h: TikTok 716 (best of the week, but 3 likes), Instagram 187, YouTube 87 (!) - clear flop
+  off TikTok, while Enzo ep. 1 kept growing (IG 1512, YT 949). The either/or question on screen brought 0 comments.
+- Hypothesis why: Secret Santa showed 5 SMALL characters (scale 4) in a busy party set; the winners (Enzo, Mateo, Skye ep. 1)
+  open with one or two BIG faces. First frame = one big recognisable face seems to matter most for the Shorts/Reels feed.
+- TikTok 7 days: 5K views (-9.6 %), 66 likes, 1 comment, 4 shares, 16 profile views. IG still 3 followers.
+- Made "Mateo replies 3 days later - ep. 2" (winter_street, Mateo alone, scale 6): Christmas-party invite, messages pile up,
+  "k", then all messages turn into hearts and he built you a snowman with a pink bow. Experiment: single big face + proven
+  Mateo format. Compare IG/YT with Mateo ep. 1 (950 / 947) and Secret Santa (187 / 87).
+- Note: a manual Albanian-song edit (archive/peglas_2026-12-15_albanian_song.py, trend sound added in TikTok) exists from this
+  morning but was not posted by 17:30 - today's TikTok slot is now used.
+
 ## 2026-12-14 (run 17:23)
 - Enzo ep. 1 after ~24 h: Instagram 1505 (!), YouTube 930, TikTok 656 (test pool again). Off TikTok, recurring-character
   story gags (Skye, Mateo, Enzo) keep winning; TikTok still stuck at 650-700 for every video. 0 comments everywhere.
