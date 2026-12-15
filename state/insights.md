@@ -84,3 +84,8 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 
 ## 2026-12-13 – Slot 12: YouTube auf 19:37 verschoben
 - TikTok 12:00. YouTube (Maze) auf 19:37 geplant, da letzte Uploads 12.12. 19:35 + 21:18 (rollendes 24-h-Limit). 21-Uhr-Slot heute: YouTube frühestens ca. 21:20.
+
+## 2026-12-15 – Slot 12: YouTube «daily posting limit» trotz nur 1 Upload in 24 h (Kontrolllauf 12:17)
+- TikTok (Maze, «The lava monster eats the last one») gesendet 12:02. YouTube error «daily posting limit». Um 12:18 per shareNow erneut gesendet → wieder «daily posting limit». Post liegt mit status error in Buffer (ID 6b2118fb87992a32f8356081).
+- Letzte YouTube-Uploads laut Buffer: 13.12. 19:37, 13.12. 21:22, 14.12. 21:00 (am 14.12. gab es keinen 12-Uhr-YouTube-Post). Im 24-h-Fenster lag also nur 1 Upload – die Annahme «max. 2 Uploads im rollenden 24-h-Fenster» stimmt NICHT (mehr).
+- Mögliche Ursachen: Limit ist enger (z. B. 1/24 h oder Kontingent über 48 h), Buffer zählt auch fehlgeschlagene Versuche, oder YouTube-Kanal unverifiziert. Fix für die Wochenauswertung: YouTube vorerst nur 1×/Tag posten (z. B. nur 21-Uhr-Slot) oder Kanal verifizieren (youtube.com/verify) und Buffer-Limits prüfen.
