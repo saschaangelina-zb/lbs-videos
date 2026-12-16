@@ -48,10 +48,15 @@ Known ship that worked: Maddie x Mateo.
 
 ## Series / ideas backlog (update this)
 - Skye: 5 min away (done: snow 7 Dec, Secret Santa 14 Dec; next: at the cinema, at her own birthday, the bus leaves …)
-- Mateo replies 3 days later (ep. 1 playlist 8 Dec, ep. 2 snowman 15 Dec) · Blaze steals your food · Sasha selfie count · Kenzo rates outfits · Maddie the mom friend
+- Mateo replies 3 days later (ep. 1 playlist 8 Dec, ep. 2 snowman 15 Dec) · Blaze steals your food · Sasha selfie count · Kenzo rates outfits · Maddie the mom friend (ep. 1 bag/night out 16 Dec)
 - Which one is your type? (girls / boys) · Tag the friend who… · Which one are you on Monday / at a party / at 3 am
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
 - December: winter_street scene, Secret Santa, "what they want for Christmas", New Year resolutions
+
+## Distribution status (16 Dec 2026)
+- 16 Dec: maddie_mom_friend (Maddie mom friend ep. 1, solo, scale 7) built + posted by Claude on all three.
+  Big single face confirmed (Mateo ep. 2: YT 983, 111 % view duration). Next ideas: Enzo ep. 2, Sasha selfie count at Christmas,
+  boys duo Jaylen x Blaze (big faces, max 2 characters), Skye ep. 3 only as solo/duo big shot.
 
 ## Distribution status (15 Dec 2026)
 - 15 Dec: mateo_snowman (Mateo replies ep. 2) built + posted by Claude on all three. Learning: small group shots flop off TikTok,

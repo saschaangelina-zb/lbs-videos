@@ -1,492 +1,555 @@
 {
-  "account": "@peglas5",
-  "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-15.",
-  "entries": [
-    {
-      "date": "2026-11-25",
-      "slug": "which_one_are_you",
-      "views": 1700,
-      "likes": 24,
-      "comments": 0,
-      "format": "which one are you (birth year)"
+ "account": "@peglas5",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-16.",
+ "entries": [
+  {
+   "date": "2026-11-25",
+   "slug": "which_one_are_you",
+   "views": 1700,
+   "likes": 24,
+   "comments": 0,
+   "format": "which one are you (birth year)"
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "birth_year_what_did_you_get",
+   "views": 676,
+   "likes": 13,
+   "comments": 0
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "crew_file_sasha",
+   "views": 677,
+   "likes": 9,
+   "comments": 1
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "crew_file_sienna",
+   "views": 625,
+   "likes": 14,
+   "comments": 1
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "crew_file_skye",
+   "views": 659,
+   "likes": 8,
+   "comments": 1
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "crew_file_ivy",
+   "views": 671,
+   "likes": 6,
+   "comments": 1
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "crew_file_maddie",
+   "views": 5,
+   "likes": 1,
+   "comments": 1,
+   "note": "5th post that day -> not distributed"
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "crew_file_enzo",
+   "views": 677,
+   "likes": 7,
+   "comments": 0
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "crew_file_jaylen",
+   "views": 0,
+   "note": "multiple posts same day"
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "crew_file_blaze",
+   "views": 2,
+   "note": "multiple posts same day"
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "crew_file_mateo",
+   "views": 613,
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "crew_file_kenzo",
+   "views": 657,
+   "likes": 19,
+   "comments": 0
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "dating_app_ships",
+   "views": 662,
+   "likes": 13,
+   "comments": 0
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "group_chat_trip",
+   "views": 644,
+   "likes": 9,
+   "comments": 0
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "group_chat_secret_santa",
+   "views": 644,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "would_never_say",
+   "views": 0,
+   "note": "3rd post that day"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "phonk_edit_pick_your_player",
+   "views": 610,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "flags_boys",
+   "views": 0,
+   "note": "2nd post that day"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "flags_girls",
+   "views": 691,
+   "likes": 18,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "game_only_1_percent",
+   "views": 640,
+   "likes": 6,
+   "comments": 3
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "million_dollars_voices",
+   "views": 607,
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "crew_reacts_cases",
+   "views": 1,
+   "note": "2nd post that day"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "pause_2027",
+   "views": 1,
+   "note": "account throttled after many posts"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "pov_cutest_website",
+   "views": 649,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "tag_the_friend",
+   "views": 0,
+   "note": "2nd post that day -> can be reposted"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "huss_jaylen_trend",
+   "views": 646,
+   "likes": 8,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "your_type_boys",
+   "status": "posted by Sascha (planned)",
+   "stats": {
+    "tt": {
+     "views": 660,
+     "likes": 9,
+     "comments": 1
     },
-    {
-      "date": "2026-11-26",
-      "slug": "birth_year_what_did_you_get",
-      "views": 676,
-      "likes": 13,
-      "comments": 0
+    "ig": {
+     "views": 235
     },
-    {
-      "date": "2026-11-26",
-      "slug": "crew_file_sasha",
-      "views": 677,
-      "likes": 9,
-      "comments": 1
-    },
-    {
-      "date": "2026-11-26",
-      "slug": "crew_file_sienna",
-      "views": 625,
-      "likes": 14,
-      "comments": 1
-    },
-    {
-      "date": "2026-11-26",
-      "slug": "crew_file_skye",
-      "views": 659,
-      "likes": 8,
-      "comments": 1
-    },
-    {
-      "date": "2026-11-26",
-      "slug": "crew_file_ivy",
-      "views": 671,
-      "likes": 6,
-      "comments": 1
-    },
-    {
-      "date": "2026-11-26",
-      "slug": "crew_file_maddie",
-      "views": 5,
-      "likes": 1,
-      "comments": 1,
-      "note": "5th post that day -> not distributed"
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "crew_file_enzo",
-      "views": 677,
-      "likes": 7,
-      "comments": 0
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "crew_file_jaylen",
-      "views": 0,
-      "note": "multiple posts same day"
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "crew_file_blaze",
-      "views": 2,
-      "note": "multiple posts same day"
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "crew_file_mateo",
-      "views": 613,
-      "likes": 10,
-      "comments": 0
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "crew_file_kenzo",
-      "views": 657,
-      "likes": 19,
-      "comments": 0
-    },
-    {
-      "date": "2026-11-29",
-      "slug": "dating_app_ships",
-      "views": 662,
-      "likes": 13,
-      "comments": 0
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "group_chat_trip",
-      "views": 644,
-      "likes": 9,
-      "comments": 0
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "group_chat_secret_santa",
-      "views": 644,
-      "likes": 14,
-      "comments": 0
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "would_never_say",
-      "views": 0,
-      "note": "3rd post that day"
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "phonk_edit_pick_your_player",
-      "views": 610,
-      "likes": 6,
-      "comments": 0
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "flags_boys",
-      "views": 0,
-      "note": "2nd post that day"
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "flags_girls",
-      "views": 691,
-      "likes": 18,
-      "comments": 0
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "game_only_1_percent",
-      "views": 640,
-      "likes": 6,
-      "comments": 3
-    },
-    {
-      "date": "2026-12-02",
-      "slug": "million_dollars_voices",
-      "views": 607,
-      "likes": 10,
-      "comments": 0
-    },
-    {
-      "date": "2026-12-02",
-      "slug": "crew_reacts_cases",
-      "views": 1,
-      "note": "2nd post that day"
-    },
-    {
-      "date": "2026-12-03",
-      "slug": "pause_2027",
-      "views": 1,
-      "note": "account throttled after many posts"
-    },
-    {
-      "date": "2026-12-04",
-      "slug": "pov_cutest_website",
-      "views": 649,
-      "likes": 4,
-      "comments": 0
-    },
-    {
-      "date": "2026-12-04",
-      "slug": "tag_the_friend",
-      "views": 0,
-      "note": "2nd post that day -> can be reposted"
-    },
-    {
-      "date": "2026-12-06",
-      "slug": "huss_jaylen_trend",
-      "views": 646,
-      "likes": 8,
-      "comments": 0
-    },
-    {
-      "date": "2026-12-07",
-      "slug": "your_type_boys",
-      "status": "posted by Sascha (planned)",
-      "stats": {
-        "tt": {
-          "views": 660,
-          "likes": 9,
-          "comments": 1
-        },
-        "ig": {
-          "views": 235
-        },
-        "yt": {
-          "views": 1017,
-          "likes": 2
-        }
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "time": "17:30",
-      "slug": "skye_5min_snow",
-      "script": "archive/peglas_2026-12-07_skye_snow.py",
-      "video": "videos/peglas_2026-12-07.mp4",
-      "characters": [
-        "maddie",
-        "sasha",
-        "skye"
-      ],
-      "scene": "winter_street",
-      "format": "story gag, time jumps",
-      "series": "Skye: 5 min away",
-      "caption": "Skye is always 5 min away. Who is the Skye in your group? Tag her! #pixelart #peglas #bestfriends #alwayslate #winter",
-      "experiment": "single-character series + tag-a-friend CTA + 2.5D set",
-      "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
-      "stats": {
-        "tt": {
-          "views": 702,
-          "likes": 6,
-          "comments": 0
-        },
-        "ig": {
-          "views": 1727
-        },
-        "yt": {
-          "views": 990,
-          "likes": 5
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "time": "17:30",
-      "slug": "mateo_reply_playlist",
-      "script": "archive/peglas_2026-12-08_mateo_reply.py",
-      "video": "videos/peglas_2026-12-08.mp4",
-      "characters": [
-        "mateo"
-      ],
-      "scene": "bedroom",
-      "format": "POV, escalation + sweet twist",
-      "series": "Mateo replies 3 days later",
-      "caption": "Mateo replies 3 days later. Would you forgive him? Yes or no? #pixelart #peglas #pov #leftonread #texting",
-      "experiment": "POV with one boy + yes/no question",
-      "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
-      "stats": {
-        "tt": {
-          "views": 680,
-          "likes": 8,
-          "comments": 0
-        },
-        "ig": {
-          "views": 950
-        },
-        "yt": {
-          "views": 947,
-          "likes": 3
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "time": "17:30",
-      "slug": "sasha_one_pic",
-      "script": "archive/peglas_2026-12-09_sasha_one_pic.py",
-      "video": "videos/peglas_2026-12-09.mp4",
-      "characters": [
-        "sasha",
-        "ivy"
-      ],
-      "scene": "cafe",
-      "format": "counter escalation + loop ending",
-      "series": "Sasha selfie count",
-      "caption": "Sasha said just one pic. How many pics do you take before you eat? Drop a number! #pixelart #peglas #bestfriends #selfie #cozy",
-      "experiment": "girl duo + counter as retention hook + number comment",
-      "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
-      "stats": {
-        "tt": {
-          "views": 649,
-          "likes": 14,
-          "comments": 0
-        },
-        "ig": {
-          "views": 212
-        },
-        "yt": {
-          "views": 389,
-          "likes": 2
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "17:30",
-      "slug": "blaze_not_hungry",
-      "script": "archive/peglas_2026-12-10_blaze_not_hungry.py",
-      "video": "videos/peglas_2026-12-10.mp4",
-      "characters": [
-        "kenzo",
-        "blaze"
-      ],
-      "scene": "winter_street",
-      "format": "countdown escalation + punchline",
-      "series": "Blaze steals your food",
-      "caption": "Blaze is never hungry. Until you check your phone. Who is the Blaze in your group? #pixelart #peglas #bestfriends #pizza #foodthief",
-      "experiment": "boy duo + countdown (slices left) as retention hook",
-      "status": "posted_by_sascha",
-      "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
-      "stats": {
-        "tt": {
-          "views": 661,
-          "likes": 4,
-          "comments": 0
-        },
-        "ig": {
-          "views": 188,
-          "comments": 0
-        },
-        "yt": {
-          "views": 784,
-          "likes": 3,
-          "avg_view_pct": 101.8
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "time": "17:30",
-      "slug": "enzo_every_day",
-      "script": "archive/peglas_2026-12-11_enzo_every_day.py",
-      "video": "videos/peglas_2026-12-11.mp4",
-      "characters": [
-        "enzo",
-        "sasha",
-        "sienna",
-        "skye",
-        "ivy",
-        "maddie"
-      ],
-      "scene": "cafe",
-      "format": "weekday sequence + punchline",
-      "series": "Enzo falls in love every week",
-      "caption": "Enzo falls in love every single day. Which day are you? #pixelart #peglas #crush #cozy #bestfriends",
-      "experiment": "one boy + all 5 girls as weekday crushes; 'Which day are you?' as easy comment",
-      "status": "posted",
-      "note": "Posted by Claude on 13 Dec 2026 on all three platforms.",
-      "posted": {
-        "date": "2026-12-13",
-        "time": "17:45",
-        "tiktok": "posted",
-        "instagram": "posted",
-        "youtube": "posted",
-        "youtube_url": "https://youtube.com/shorts/AWB93s2il2w"
-      },
-      "stats": {
-        "tt": {
-          "views": 657,
-          "likes": 6,
-          "comments": 0
-        },
-        "ig": {
-          "views": 1512
-        },
-        "yt": {
-          "views": 949,
-          "comments": 0
-        },
-        "as_of": "2026-12-15 (~48h online)"
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "time": "17:40",
-      "slug": "no_new_video",
-      "status": "no_post",
-      "note": "Chrome tools missing (6th day in a row, rechecked after 10 min). No new video built because 5 finished unposted videos exist (07-11 Dec). Oldest (skye_5min_snow, videos/peglas_2026-12-07.mp4) sent to Sascha again with caption. Do not delete the backlog videos until posted."
-    },
-    {
-      "date": "2026-12-13",
-      "time": "17:50",
-      "slug": "account_snapshot",
-      "status": "analysis",
-      "followers": {
-        "tiktok": 9,
-        "instagram": 3,
-        "youtube": 28
-      },
-      "tiktok_7d": {
-        "views": 5100,
-        "profile_views": 14,
-        "likes": 69,
-        "comments": 1,
-        "shares": 4,
-        "for_you_pct": 98.7
-      },
-      "youtube_28d": {
-        "views": 22065,
-        "watch_hours": 37.4,
-        "subs_gained": 12
-      },
-      "note": "Enzo (pending since 11 Dec) posted today; no new video built."
-    },
-    {
-      "date": "2026-12-14",
-      "time": "17:45",
-      "slug": "skye_secret_santa",
-      "script": "archive/peglas_2026-12-14_skye_secret_santa.py",
-      "video": "videos/peglas_2026-12-14.mp4",
-      "characters": [
-        "maddie",
-        "sasha",
-        "sienna",
-        "ivy",
-        "skye"
-      ],
-      "scene": "party",
-      "format": "story gag, time jumps + on-screen either/or question",
-      "series": "Skye: 5 min away (ep. 2)",
-      "caption": "Skye is always 5 min away. Even at Secret Santa. Are you early or late? #pixelart #peglas #secretsanta #bestfriends #alwayslate",
-      "youtube_title": "Skye is late to Secret Santa #shorts",
-      "experiment": "girls only (4 waiting + Skye) + concrete either/or question ON SCREEN at the end (Are you early or late?)",
-      "status": "posted",
-      "posted": {
-        "date": "2026-12-14",
-        "time": "17:45",
-        "tiktok": "posted",
-        "instagram": "posted",
-        "youtube": "posted",
-        "youtube_url": "https://youtube.com/shorts/LNueRYdjqvc"
-      },
-      "followers": {
-        "tiktok": 9,
-        "instagram": 3
-      },
-      "stats": {
-        "tt": {
-          "views": 716,
-          "likes": 3,
-          "comments": 0
-        },
-        "ig": {
-          "views": 187
-        },
-        "yt": {
-          "views": 87,
-          "comments": 0
-        },
-        "as_of": "2026-12-15 (~24h online)"
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "time": "17:50",
-      "slug": "mateo_snowman",
-      "script": "archive/peglas_2026-12-15_mateo_snowman.py",
-      "video": "videos/peglas_2026-12-15.mp4",
-      "characters": [
-        "mateo"
-      ],
-      "scene": "winter_street",
-      "format": "POV, escalation + sweet twist (messages pile up -> hearts, snowman)",
-      "series": "Mateo replies 3 days later (ep. 2)",
-      "caption": "Mateo replies 3 days later. Again. Would you forgive him? Yes or no? #pixelart #peglas #pov #christmas #leftonread",
-      "youtube_title": "Mateo replies 3 days later. Again #shorts",
-      "experiment": "back to ONE big character (scale 6, face fills the frame) after the small-group Secret Santa flopped off TikTok; proven Mateo format + Christmas twist; yes/no question on screen",
-      "status": "posted",
-      "posted": {
-        "date": "2026-12-15",
-        "time": "17:45",
-        "tiktok": "posted",
-        "instagram": "posted",
-        "youtube": "posted"
-      },
-      "followers": {
-        "tiktok": null,
-        "instagram": 3
-      },
-      "tiktok_7d": {
-        "views": 5000,
-        "profile_views": 16,
-        "likes": 66,
-        "comments": 1,
-        "shares": 4
-      }
+    "yt": {
+     "views": 1017,
+     "likes": 2
     }
-  ]
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "time": "17:30",
+   "slug": "skye_5min_snow",
+   "script": "archive/peglas_2026-12-07_skye_snow.py",
+   "video": "videos/peglas_2026-12-07.mp4",
+   "characters": [
+    "maddie",
+    "sasha",
+    "skye"
+   ],
+   "scene": "winter_street",
+   "format": "story gag, time jumps",
+   "series": "Skye: 5 min away",
+   "caption": "Skye is always 5 min away. Who is the Skye in your group? Tag her! #pixelart #peglas #bestfriends #alwayslate #winter",
+   "experiment": "single-character series + tag-a-friend CTA + 2.5D set",
+   "status": "posted_by_sascha",
+   "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+   "stats": {
+    "tt": {
+     "views": 702,
+     "likes": 6,
+     "comments": 0
+    },
+    "ig": {
+     "views": 1727
+    },
+    "yt": {
+     "views": 990,
+     "likes": 5
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "time": "17:30",
+   "slug": "mateo_reply_playlist",
+   "script": "archive/peglas_2026-12-08_mateo_reply.py",
+   "video": "videos/peglas_2026-12-08.mp4",
+   "characters": [
+    "mateo"
+   ],
+   "scene": "bedroom",
+   "format": "POV, escalation + sweet twist",
+   "series": "Mateo replies 3 days later",
+   "caption": "Mateo replies 3 days later. Would you forgive him? Yes or no? #pixelart #peglas #pov #leftonread #texting",
+   "experiment": "POV with one boy + yes/no question",
+   "status": "posted_by_sascha",
+   "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+   "stats": {
+    "tt": {
+     "views": 680,
+     "likes": 8,
+     "comments": 0
+    },
+    "ig": {
+     "views": 950
+    },
+    "yt": {
+     "views": 947,
+     "likes": 3
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "time": "17:30",
+   "slug": "sasha_one_pic",
+   "script": "archive/peglas_2026-12-09_sasha_one_pic.py",
+   "video": "videos/peglas_2026-12-09.mp4",
+   "characters": [
+    "sasha",
+    "ivy"
+   ],
+   "scene": "cafe",
+   "format": "counter escalation + loop ending",
+   "series": "Sasha selfie count",
+   "caption": "Sasha said just one pic. How many pics do you take before you eat? Drop a number! #pixelart #peglas #bestfriends #selfie #cozy",
+   "experiment": "girl duo + counter as retention hook + number comment",
+   "status": "posted_by_sascha",
+   "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+   "stats": {
+    "tt": {
+     "views": 649,
+     "likes": 14,
+     "comments": 0
+    },
+    "ig": {
+     "views": 212
+    },
+    "yt": {
+     "views": 389,
+     "likes": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:30",
+   "slug": "blaze_not_hungry",
+   "script": "archive/peglas_2026-12-10_blaze_not_hungry.py",
+   "video": "videos/peglas_2026-12-10.mp4",
+   "characters": [
+    "kenzo",
+    "blaze"
+   ],
+   "scene": "winter_street",
+   "format": "countdown escalation + punchline",
+   "series": "Blaze steals your food",
+   "caption": "Blaze is never hungry. Until you check your phone. Who is the Blaze in your group? #pixelart #peglas #bestfriends #pizza #foodthief",
+   "experiment": "boy duo + countdown (slices left) as retention hook",
+   "status": "posted_by_sascha",
+   "note": "Posted manually by Sascha on TikTok (8-11 Dec). Do not post again.",
+   "stats": {
+    "tt": {
+     "views": 661,
+     "likes": 4,
+     "comments": 0
+    },
+    "ig": {
+     "views": 188,
+     "comments": 0
+    },
+    "yt": {
+     "views": 784,
+     "likes": 3,
+     "avg_view_pct": 101.8
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "time": "17:30",
+   "slug": "enzo_every_day",
+   "script": "archive/peglas_2026-12-11_enzo_every_day.py",
+   "video": "videos/peglas_2026-12-11.mp4",
+   "characters": [
+    "enzo",
+    "sasha",
+    "sienna",
+    "skye",
+    "ivy",
+    "maddie"
+   ],
+   "scene": "cafe",
+   "format": "weekday sequence + punchline",
+   "series": "Enzo falls in love every week",
+   "caption": "Enzo falls in love every single day. Which day are you? #pixelart #peglas #crush #cozy #bestfriends",
+   "experiment": "one boy + all 5 girls as weekday crushes; 'Which day are you?' as easy comment",
+   "status": "posted",
+   "note": "Posted by Claude on 13 Dec 2026 on all three platforms.",
+   "posted": {
+    "date": "2026-12-13",
+    "time": "17:45",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "youtube_url": "https://youtube.com/shorts/AWB93s2il2w"
+   },
+   "stats": {
+    "tt": {
+     "views": 657,
+     "likes": 6,
+     "comments": 0
+    },
+    "ig": {
+     "views": 1512
+    },
+    "yt": {
+     "views": 949,
+     "comments": 0
+    },
+    "as_of": "2026-12-15 (~48h online)",
+    "latest": {
+     "tt": 657,
+     "ig": 1513,
+     "yt": 956,
+     "as_of": "2026-12-16"
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:40",
+   "slug": "no_new_video",
+   "status": "no_post",
+   "note": "Chrome tools missing (6th day in a row, rechecked after 10 min). No new video built because 5 finished unposted videos exist (07-11 Dec). Oldest (skye_5min_snow, videos/peglas_2026-12-07.mp4) sent to Sascha again with caption. Do not delete the backlog videos until posted."
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:50",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": 9,
+    "instagram": 3,
+    "youtube": 28
+   },
+   "tiktok_7d": {
+    "views": 5100,
+    "profile_views": 14,
+    "likes": 69,
+    "comments": 1,
+    "shares": 4,
+    "for_you_pct": 98.7
+   },
+   "youtube_28d": {
+    "views": 22065,
+    "watch_hours": 37.4,
+    "subs_gained": 12
+   },
+   "note": "Enzo (pending since 11 Dec) posted today; no new video built."
+  },
+  {
+   "date": "2026-12-14",
+   "time": "17:45",
+   "slug": "skye_secret_santa",
+   "script": "archive/peglas_2026-12-14_skye_secret_santa.py",
+   "video": "videos/peglas_2026-12-14.mp4",
+   "characters": [
+    "maddie",
+    "sasha",
+    "sienna",
+    "ivy",
+    "skye"
+   ],
+   "scene": "party",
+   "format": "story gag, time jumps + on-screen either/or question",
+   "series": "Skye: 5 min away (ep. 2)",
+   "caption": "Skye is always 5 min away. Even at Secret Santa. Are you early or late? #pixelart #peglas #secretsanta #bestfriends #alwayslate",
+   "youtube_title": "Skye is late to Secret Santa #shorts",
+   "experiment": "girls only (4 waiting + Skye) + concrete either/or question ON SCREEN at the end (Are you early or late?)",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-14",
+    "time": "17:45",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "youtube_url": "https://youtube.com/shorts/LNueRYdjqvc"
+   },
+   "followers": {
+    "tiktok": 9,
+    "instagram": 3
+   },
+   "stats": {
+    "tt": {
+     "views": 716,
+     "likes": 3,
+     "comments": 0
+    },
+    "ig": {
+     "views": 187
+    },
+    "yt": {
+     "views": 109,
+     "comments": 0
+    },
+    "as_of": "2026-12-16 (~48h online)"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:50",
+   "slug": "mateo_snowman",
+   "script": "archive/peglas_2026-12-15_mateo_snowman.py",
+   "video": "videos/peglas_2026-12-15.mp4",
+   "characters": [
+    "mateo"
+   ],
+   "scene": "winter_street",
+   "format": "POV, escalation + sweet twist (messages pile up -> hearts, snowman)",
+   "series": "Mateo replies 3 days later (ep. 2)",
+   "caption": "Mateo replies 3 days later. Again. Would you forgive him? Yes or no? #pixelart #peglas #pov #christmas #leftonread",
+   "youtube_title": "Mateo replies 3 days later. Again #shorts",
+   "experiment": "back to ONE big character (scale 6, face fills the frame) after the small-group Secret Santa flopped off TikTok; proven Mateo format + Christmas twist; yes/no question on screen",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-15",
+    "time": "17:45",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "posted"
+   },
+   "followers": {
+    "tiktok": null,
+    "instagram": 3
+   },
+   "tiktok_7d": {
+    "views": 5000,
+    "profile_views": 16,
+    "likes": 66,
+    "comments": 1,
+    "shares": 4
+   },
+   "stats": {
+    "tt": {
+     "views": 250,
+     "likes": 10,
+     "comments": 0
+    },
+    "ig": {
+     "views": 303
+    },
+    "yt": {
+     "views": 983,
+     "comments": 0,
+     "likes": 2,
+     "avg_view_pct": 111.0
+    },
+    "as_of": "2026-12-16 (~24h online)"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "17:45",
+   "slug": "maddie_mom_friend",
+   "script": "archive/peglas_2026-12-16_maddie_mom_friend.py",
+   "video": "videos/peglas_2026-12-16.mp4",
+   "characters": [
+    "maddie"
+   ],
+   "scene": "street_night",
+   "format": "POV problem/fix escalation (4 problems, items fly out of her bag) + sweet punchline",
+   "series": "Maddie the mom friend (ep. 1)",
+   "caption": "Maddie always has everything in her bag. Who is the Maddie in your group? #pixelart #peglas #momfriend #bestfriends #nightout",
+   "youtube_title": "Maddie: The mom friend #shorts",
+   "experiment": "new single-character series, Maddie solo at scale 7 (biggest face so far); tag-a-friend question on screen",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-16",
+    "time": "17:45",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "posted"
+   },
+   "followers": {
+    "tiktok": null,
+    "instagram": 3,
+    "youtube": 30
+   },
+   "tiktok_7d": {
+    "views": 4400,
+    "profile_views": 15,
+    "likes": 47,
+    "comments": 1,
+    "shares": 0
+   },
+   "youtube_28d": {
+    "views": 20985,
+    "watch_hours": 33.8
+   }
+  }
+ ]
 }

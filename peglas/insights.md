@@ -1,5 +1,16 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-16 (run 17:23)
+- Mateo ep. 2 (one big face) after ~24 h: YouTube 983 (111 % avg view duration, #4 of last 10), Instagram 303, TikTok 250
+  but 10 likes (4 % like rate, best on TikTok this week). Secret Santa (small group) stayed flat: YT 109, IG 187.
+  -> Big-single-face hypothesis confirmed on YT/IG; TikTok distribution still weak (test pool not even filled).
+- TikTok 7 days: 4.4K views (-22 %), 47 likes, 1 comment, 0 shares, 15 profile views. YouTube 30 subs (+10 / 28 days),
+  21K views / 28 days. IG 3 followers. Still 0 comments on the latest videos everywhere.
+- Made "Maddie: The mom friend" ep. 1 (street_night, Maddie solo at scale 7): 4 problems (cold, phone dead, starving, rain),
+  each fix flies out of her bag; punchline "Text me when you get home." Experiment: new recurring series + biggest face so far
+  + tag question "Who is the Maddie in your group?". Compare with Mateo ep. 2 (YT 983 / IG 303).
+- Tech: pip soundfile was missing (needed for pg.music). Scale 7 fits street_night with cam 8->16 and an icon column at x=130.
+
 ## 2026-12-15 (run 17:23)
 - Skye Secret Santa (ep. 2) after ~24 h: TikTok 716 (best of the week, but 3 likes), Instagram 187, YouTube 87 (!) - clear flop
   off TikTok, while Enzo ep. 1 kept growing (IG 1512, YT 949). The either/or question on screen brought 0 comments.
