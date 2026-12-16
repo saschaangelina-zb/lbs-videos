@@ -95,3 +95,6 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 - Liegengebliebener 12-Uhr-YouTube-Post (Maze, 6b2118fb87992a32f8356081) um 21:18 per shareNow nochmals gesendet → wieder «daily posting limit», obwohl im 24-h-Fenster nur 1 Upload lag (15.12. 21:07). Post bleibt status error.
 - Datenlage passt jetzt zu: Limit = 1 YouTube-Upload im rollenden 24-h-Fenster (21:07 ging durch, weil der vorherige Upload 14.12. 21:00:40 gerade >24 h zurücklag; alle Versuche mit 1 Upload im Fenster scheiterten).
 - Dauerhafte Lösung (Wochenauswertung / Posting-Auftrag): YouTube nur noch 1×/Tag (21-Uhr-Slot) einplanen, TikTok weiter 2×; 12-Uhr-Video nicht mehr an YouTube schicken. Alternativ Kanal verifizieren (youtube.com/verify) und prüfen, ob dann wieder 2/Tag gehen. Nachhol-Posts vermeiden, sie verschieben das Fenster für den nächsten Slot.
+
+## 2026-12-16 – Slot 12: YouTube bewusst ausgelassen
+- TikTok (Breakfast) auf 12:00 geplant. YouTube ausgelassen, da letzter Upload 15.12. 21:07 und Limit laut Befund vom 15.12. = 1 Upload / 24 h; so bleibt der 21-Uhr-Slot heute für YouTube frei.
