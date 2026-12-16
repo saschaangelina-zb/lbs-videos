@@ -41,3 +41,11 @@
 - TikTok unchanged: 69–83 views per post, day 6 83 views / 3 likes / 0 shares; 7 days 430 views, 24 likes, 0 shares, 92 % For You, search terms still old ("It lives in", "feed a black hole"). Shares stay at 0 on both platforms despite the hug theme.
 - YT comment inbox (unanswered filter) shows nothing new to read.
 - Experiment day 7: combine both winners – running gag "too round" with rule-of-three (tiny winter hat slides off her round head twice, ears-down trick, BOING, lands tilted: "Perfect fit!") + seasonal prop + a question that asks for wishes ("What should Nomi wear next?") to harvest comment ideas for future videos.
+
+## 2026-12-16 (after day 7)
+- YouTube day 7 (tiny hat, "too round" + rule of three): 1,061 views in ~21 h (Studio overview), 125 % avg view percentage, 5 likes, 0 comments – second-best start after day 6 (hug, 1,058 at the same age but 18 likes). Reach is now stable around 1,000 per Short on day 1; the wish question ("What should Nomi wear next?") got no answers yet.
+- YouTube channel: 5,873 views / 28 days, 2,595 in the last 48 h, 10.8 watch hours (was 6.5), 6 subscribers (+1). Day 6 (hug) 1,182, day 3 (hiccups) 1,379 – both still the leaders.
+- TikTok unchanged and weakest so far for day 7: 70 views, 0 likes. 7 days: 527 views, 27 likes, 7 comments, 0 shares, 91.7 % For You. No new TikTok or YouTube comments to read.
+- Like rate on YT: sweet direct-to-viewer (day 6: 1.5 %) clearly beats haha gags (0.5–0.7 %). Likes/shares are what grows a mascot fan base, so lean towards SWEET + viewer-directed.
+- Posting time: all 7 posts at 18:30 – still no comparison. Suggestion for Sascha: test one other slot (e.g. YouTube at 12:00) for a few days.
+- Experiment day 8: direct-to-viewer SWEET (like day 6) + rule of three + running gag "too short arms": the viewer compliments Nomi three times ("You're cute, Nomi." / "Like, REALLY cute." / "The CUTEST."), she blushes redder each time, overheats (steam), can't hide her face (arms too short), melts into a happy blob: "…Thank you." Question "Can YOU make Nomi blush?" invites compliment comments.

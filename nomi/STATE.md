@@ -10,6 +10,7 @@
 
 - Day 006 (2026-12-14): hug for you – opens her stubby arms, two hops toward the camera, wind-up, big leap and SQUISH against the screen (glass sheen + hearts), peels off: 'Hug delivered!' (8.5 s, engine/day006_*.py). Arms: separate empties armL/armR, raise by translating up/out along the body (rotation alone hides them in the body). Close-ups: keep Nomi at y ≥ -3.0 or the eyes get cut off.
 - Day 007 (2026-12-15): tiny winter hat – slides off her round head twice ('Oops.', 'Nooo!'), ears down -> 'It stays!!', ears spring up *BOING*, hat flips and lands tilted: 'Perfect fit!' (8.5 s, engine/day007_*.py). Hats = own primitives (half sphere + torus brim + pompom), parked at z 9 when unused; floor props at y ≈ -1.25, x ±0.74 stay in frame.
+- Day 008 (2026-12-16): can't handle compliments – 'You're cute, Nomi.' / 'Like, REALLY cute.' / 'The CUTEST.' -> blushes redder each time (animate blush material emission/colour + cheek scale, body pink emission), steam, arms too short to hide her face, melts into a blob: '…Thank you.' (8.5 s, engine/day008_*.py). The inner point light must move down with her when she squashes, or it shows as a white spot on top.
 
 ## Content principle (Sascha, 2026-12-09)
 Nomi should become a lovable mascot: every video shows Nomi doing something SWEET or experiencing something FUNNY.
