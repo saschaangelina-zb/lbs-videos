@@ -10,7 +10,7 @@ from pg import W, H, INK, WHITE, COL, text_raw, back_out
 DUR = 22.0; B0, BP = 0.337, 0.65
 RED = (214, 30, 46); BLK = (16, 10, 18)
 GIRLS = ["sasha", "sienna", "skye", "ivy", "maddie"]
-ST = stage.get("street_night")
+ST = stage.get("studio")
 DROP = B0 + 22 * BP            # ~14.64 s
 
 

@@ -42,6 +42,7 @@ Known ship that worked: Maddie x Mateo.
 3. Relatable, funny, sympathetic situations; running gags; easy comments (numbers, "which one are you", tag a friend).
 4. Not always all 10: one character alone, only girls, only boys, a duo. Female audience → girl friendships, boys "as seen by girls" (your type, red/green flags) do well.
 5. Look: 2.5D pixel style (Sascha's choice): `engine/stage.py` sets with depth, light and a slow camera move. Never flat backgrounds, never 3D or smooth 2D.
+   DEFAULT SET = `studio` (girls) / `studio_blue` (boys): the pastel Peglas studio with checker wall and spotlights (Sascha, 16 Dec 2026: «Dieser Stadthintergrund gefällt mir nicht – der Peglas-Studiohintergrund war besser»). Do NOT use street_night / street_day / winter_street any more. Other indoor sets only when the story clearly needs them, and not two days in a row.
 6. Text on screen and captions in English; every sentence starts with a capital letter. Avoid apostrophes in big pixel text if it looks odd.
 7. Closed eyes = simple lines (the rig's "blink" frame). Don't show the website game as a reason to visit.
 8. Own original music only (pg.music); no copyrighted characters, brands, songs or real people.
@@ -51,7 +52,7 @@ Known ship that worked: Maddie x Mateo.
 - Mateo replies 3 days later (ep. 1 playlist 8 Dec, ep. 2 snowman 15 Dec) · Blaze steals your food · Sasha selfie count · Kenzo rates outfits · Maddie the mom friend (ep. 1 bag/night out 16 Dec)
 - Which one is your type? (girls / boys) · Tag the friend who… · Which one are you on Monday / at a party / at 3 am
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
-- December: winter_street scene, Secret Santa, "what they want for Christmas", New Year resolutions
+- December: studio with snow particles, Secret Santa, "what they want for Christmas", New Year resolutions
 
 ## Distribution status (16 Dec 2026)
 - 16 Dec: maddie_mom_friend (Maddie mom friend ep. 1, solo, scale 7) built + posted by Claude on all three.
