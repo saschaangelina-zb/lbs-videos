@@ -1166,5 +1166,31 @@
    "6b22e91273b7df8d0895c06c"
   ],
   "yt_due": "2026-12-16T21:10:00+01:00"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12",
+  "theme": "maze",
+  "game": "maze",
+  "countries": [
+   "EST",
+   "GBR",
+   "IRL",
+   "USA",
+   "IND",
+   "ARG",
+   "AUT",
+   "FRA",
+   "DEN",
+   "UKR"
+  ],
+  "file": "videos/lbs_20261217_12_maze.mp4",
+  "seed": 31064,
+  "round_s": 19.8,
+  "first_out": 1.7,
+  "caption": "Who escapes the maze? Comment your country – it might join the next game! 👇\n#countries #flags #mazegame #lastballstanding #marblerace #satisfying #fyp",
+  "yt_title": "Maze Race: Which Country Escapes? 🏆 #shorts",
+  "status": "rendered",
+  "views": null
  }
 ]
