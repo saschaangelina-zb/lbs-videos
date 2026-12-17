@@ -101,3 +101,6 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 
 ## 2026-12-16 – Slot 21: YouTube auf 21:10 gelegt
 - TikTok (Plinko) 21:00. YouTube 21:10, da letzter Upload 15.12. 21:07 und Limit 1 Upload / 24 h (yt_due.py rechnet noch mit 2 und hätte 21:00 geliefert → würde scheitern; Skript in der Wochenauswertung anpassen).
+
+## 2026-12-17 – Slot 12: YouTube bewusst ausgelassen
+- TikTok (Maze) auf 12:00 geplant. YouTube ausgelassen, da letzter Upload 16.12. 21:10 und Limit 1 Upload / 24 h; 21-Uhr-Slot heute: YouTube frühestens ca. 21:12.
