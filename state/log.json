@@ -1237,5 +1237,33 @@
    "6b250d9b56e670e556ce646b"
   ],
   "yt_skipped": "YouTube-Limit 1/24h (siehe insights 15.12.)"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21",
+  "theme": "plinko",
+  "game": "plinko",
+  "countries": [
+   "PHI",
+   "THA",
+   "ROU",
+   "KOR",
+   "ESP",
+   "MEX",
+   "BEL",
+   "TUR",
+   "NOR",
+   "VNM",
+   "BRA",
+   "GRE"
+  ],
+  "file": "videos/lbs_20261218_21_plinko.mp4",
+  "seed": 34034,
+  "round_s": 20.8,
+  "first_out": 4.1,
+  "caption": "Find your country before the drop 👀 Comment yours – it might join the next game! 👇\n#countries #flags #plinko #lastballstanding #marblerace #satisfying #fyp",
+  "yt_title": "Plinko Drop: Which Country Survives? 🏆 #shorts",
+  "status": "rendered",
+  "views": null
  }
 ]
