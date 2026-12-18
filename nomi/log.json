@@ -529,6 +529,66 @@
   },
   "youtube_id": "iaOwIUZJoTM",
   "experiment": "Direct-to-viewer SWEET (like day 6 hug) + rule of three + running gag 'arms too short'; blush escalation via material animation; question 'Can YOU make Nomi blush?' invites compliment comments; 8.5 s; TikTok AI label on",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-18 15:30",
+    "youtube": {
+     "views": 34,
+     "likes": 1,
+     "comments": 1,
+     "avg_view_pct": 182
+    },
+    "tiktok": {
+     "views": 87,
+     "likes": 4,
+     "comments": 0
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": 631,
+      "profile_views": 12,
+      "likes": 30,
+      "comments": 7,
+      "shares": 0,
+      "for_you_pct": 92.2
+     },
+     "youtube_28d": {
+      "views": 6332,
+      "views_48h": 296,
+      "watch_hours": 11.3,
+      "subscribers": 9
+     }
+    },
+    "others_youtube": {
+     "day7": 1232,
+     "day6": 1231,
+     "day5": 728,
+     "day4": 647,
+     "day3": 1380,
+     "day2": 275,
+     "day1": 794
+    },
+    "others_tiktok": {
+     "day7": 74,
+     "day6": 85,
+     "day5": 85,
+     "day4": 71
+    }
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "date": "2026-12-18",
+  "idea": "Nomi's first snowman: base ball drops next to her, head ball rolls off twice ('Oops.', 'Nooo!' – she holds very still), ears down 'One more try…', 3rd head stays 'It stays!!', snow ears + teal pebble diamond + pebble eyes pop on – it looks like her: 'Wait… Twins!!' + hearts",
+  "caption": "Nomi built her very first snowman… and it looks just like her! Can you name her snowman? #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi Built Her First Snowman… Twins?! #shorts",
+  "scheduled_for": {
+   "tiktok": "2026-12-18 18:30",
+   "youtube": "2026-12-18 18:30"
+  },
+  "experiment": "Back to the proven formula after the day-8 YT flop: prop + rule of three + 'round things roll off round things' + visual punchline (snowman looks like Nomi); falling object in the first second as visual hook; easy one-word comment question ('Can you name her snowman?'); seasonal; 8.5 s; TikTok AI label on",
   "status": "scheduled",
   "stats": []
  }

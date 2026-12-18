@@ -49,3 +49,10 @@
 - Like rate on YT: sweet direct-to-viewer (day 6: 1.5 %) clearly beats haha gags (0.5–0.7 %). Likes/shares are what grows a mascot fan base, so lean towards SWEET + viewer-directed.
 - Posting time: all 7 posts at 18:30 – still no comparison. Suggestion for Sascha: test one other slot (e.g. YouTube at 12:00) for a few days.
 - Experiment day 8: direct-to-viewer SWEET (like day 6) + rule of three + running gag "too short arms": the viewer compliments Nomi three times ("You're cute, Nomi." / "Like, REALLY cute." / "The CUTEST."), she blushes redder each time, overheats (steam), can't hide her face (arms too short), melts into a happy blob: "…Thank you." Question "Can YOU make Nomi blush?" invites compliment comments.
+
+## 2026-12-18 (after day 8; no video on 2026-12-17 – that run did not post)
+- YouTube day 8 (compliments, blush + melt) flopped: only 34 views after ~2 days (days 6/7 had ~1,050 after one day), but 182 % avg view percentage and 1 like – the few viewers loved it, YouTube simply did not push it into the Shorts feed.
+- YouTube channel reach dropped sharply: 296 views in the last 48 h (was 2,595 two days ago); 28 days 6,332 views, 11.3 watch hours, 9 subscribers (+3). Most likely causes: the missed day (17 Dec, no new Short) and a weak test-audience response to day 8 (text-heavy opening, no physical gag in the first 2 s). Consistency matters – a missing day seems to cost momentum.
+- Days 6 (hug, 1,231) and 7 (hat, 1,232) are still the YT leaders next to day 3 (hiccups, 1,380): physical gag/prop + rule of three wins on YT.
+- TikTok steady but small: day 8 87 views / 4 likes (best of the last four). 7 days: 631 views (+42 %), 30 likes, 7 comments, 0 shares, 92 % For You.
+- Experiment day 9: back to the proven formula (prop + rule of three + "round things roll off round things" + visual punchline) with a seasonal sweet twist: Nomi builds her first snowman, the head rolls off twice, the 3rd stays and gets snow ears + teal pebble diamond -> it looks like her: "Wait… Twins!!". Falling object in the first second as visual hook. Question "Can you name her snowman?" invites easy one-word comments.
