@@ -509,6 +509,16 @@ def _studio(bg=(255, 226, 238), acc=None, name="studio"):
     return Stage(name, [(wall, 0.6, 0, False)], None, 272, [], 1.0, (1.0, 1.0, 1.0), particles="dust")
 
 
+def _grid(col, name="grid"):
+    """White background with thin checker/grid lines in the character's colour (graph-paper look)."""
+    ln = _mix(col, (255, 255, 255), 0.55)
+    wall, d = new()
+    d.rectangle([0, 0, LW, LH], fill=(255, 255, 255))
+    for x in range(0, LW, 14): d.line([(x, 0), (x, LH)], fill=ln)
+    for y in range(0, LH, 14): d.line([(0, y), (LW, y)], fill=ln)
+    return Stage(name, [(wall, 0.6, 0, False)], None, 272, [], 1.0, (1.0, 1.0, 1.0), particles="dust")
+
+
 def _pastel(col, q=0.80): return _mix(col, (255, 255, 255), q)
 
 
@@ -523,6 +533,8 @@ BUILDERS = {"bedroom": _bedroom, "cafe": _cafe, "street_night": lambda: _street(
             "park": _park, "classroom": _classroom, "party": _party, "shop": _shop, "court_night": _court, "beach": _beach,
             "studio": _studio, "studio_girls": lambda: _studio(name="studio_girls"),
             "studio_boys": lambda: _studio((222, 232, 250), name="studio_boys")}
+BUILDERS.update({"grid_" + k: (lambda k=k, c=c: _grid(c, "grid_" + k)) for k, c in _CHAR.items()})
+BUILDERS.update({"grid_girls": lambda: _grid((237, 74, 164), "grid_girls"), "grid_boys": lambda: _grid((70, 110, 220), "grid_boys")})
 BUILDERS.update({"studio_" + k: (lambda k=k, c=c: _studio(_pastel(c), name="studio_" + k)) for k, c in _CHAR.items()})
 _CACHE = {}
 
