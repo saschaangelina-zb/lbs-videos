@@ -48,11 +48,18 @@ Known ship that worked: Maddie x Mateo.
 8. Own original music only (pg.music); no copyrighted characters, brands, songs or real people.
 
 ## Series / ideas backlog (update this)
+- Enzo falls in love every single day (ep. 1 cafe 11 Dec, ep. 2 POV love meter/tea 18 Dec)
 - Skye: 5 min away (done: snow 7 Dec, Secret Santa 14 Dec; next: at the cinema, at her own birthday, the bus leaves …)
 - Mateo replies 3 days later (ep. 1 playlist 8 Dec, ep. 2 snowman 15 Dec) · Blaze steals your food · Sasha selfie count · Kenzo rates outfits · Maddie the mom friend (ep. 1 bag/night out 16 Dec)
 - Which one is your type? (girls / boys) · Tag the friend who… · Which one are you on Monday / at a party / at 3 am
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
 - December: neutral background with snow particles, Secret Santa, "what they want for Christmas", New Year resolutions
+
+## Distribution status (18 Dec 2026)
+- 17 Dec: no Peglas post. 18 Dec: enzo_tea (Enzo ep. 2, POV love meter, studio_enzo checker + snow) posted on TikTok + Instagram.
+  YouTube NOT posted: Studio asks for a Google re-sign-in (Sascha must sign in again in the Peglas Chrome).
+  Maddie ep. 1 flopped (TT 236, IG 147) -> prefer love/relationship gags (Enzo, Mateo). Next background: grid_<key> (alternate).
+  Next ideas: Sasha selfie count at Christmas (grid_sasha), boys duo Jaylen x Blaze, Skye ep. 3 solo, Mateo ep. 3.
 
 ## Distribution status (16 Dec 2026)
 - 16 Dec: maddie_mom_friend (Maddie mom friend ep. 1, solo, scale 7) built + posted by Claude on all three.

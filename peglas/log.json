@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-16.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-18.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -364,7 +364,7 @@
      "comments": 0
     },
     "ig": {
-     "views": 1512
+     "views": 1513
     },
     "yt": {
      "views": 949,
@@ -376,7 +376,8 @@
      "ig": 1513,
      "yt": 956,
      "as_of": "2026-12-16"
-    }
+    },
+    "as_of_tt_ig": "2026-12-18"
    }
   },
   {
@@ -445,7 +446,7 @@
    },
    "stats": {
     "tt": {
-     "views": 716,
+     "views": 718,
      "likes": 3,
      "comments": 0
     },
@@ -495,12 +496,12 @@
    },
    "stats": {
     "tt": {
-     "views": 250,
-     "likes": 10,
+     "views": 252,
+     "likes": 11,
      "comments": 0
     },
     "ig": {
-     "views": 303
+     "views": 304
     },
     "yt": {
      "views": 983,
@@ -508,7 +509,7 @@
      "likes": 2,
      "avg_view_pct": 111.0
     },
-    "as_of": "2026-12-16 (~24h online)"
+    "as_of": "2026-12-18 (tt/ig), yt 2026-12-16"
    }
   },
   {
@@ -549,6 +550,63 @@
    "youtube_28d": {
     "views": 20985,
     "watch_hours": 33.8
+   },
+   "stats": {
+    "tt": {
+     "views": 236,
+     "likes": 4,
+     "comments": 0
+    },
+    "ig": {
+     "views": 147
+    },
+    "yt": {
+     "views": null
+    },
+    "as_of": "2026-12-18 (~48h online)"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "time": "17:50",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": 9,
+    "instagram": 3,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 3400,
+    "profile_views": 8,
+    "likes": 46,
+    "comments": 0,
+    "shares": 0
+   },
+   "note": "No Peglas run/post on 17 Dec. YouTube Studio asks for Google re-sign-in (identity check for hello@peglas.com) -> no YT stats, no YT post."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "17:45",
+   "slug": "enzo_tea",
+   "script": "archive/peglas_2026-12-18_enzo_tea.py",
+   "video": "videos/peglas_2026-12-18.mp4",
+   "characters": [
+    "enzo"
+   ],
+   "scene": "studio_enzo (pastel checker) + snow particles",
+   "format": "POV (viewer is the crush), love meter fills, twist + sweet answer",
+   "series": "Enzo falls in love every single day (ep. 2)",
+   "caption": "Enzo falls in love every single day. Today it is you. Would you say yes? #pixelart #peglas #pov #crush #christmas",
+   "youtube_title": "Enzo sees you for the first time #shorts",
+   "experiment": "first video on the new neutral checker background (no set); POV where Enzo talks to the viewer; love meter as progress hook; Enzo solo scale 7",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-18",
+    "time": "17:45",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "failed (Google re-sign-in required)"
    }
   }
  ]

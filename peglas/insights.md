@@ -1,5 +1,17 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-18 (run 17:23)
+- No Peglas post on 17 Dec (no run). Maddie mom friend ep. 1 (street_night, scale 7) after ~48 h: TikTok 236 / 4 likes, IG 147 -
+  weakest of the week. Mateo ep. 2: TT 252 / 11 likes (4.4 %), IG 304. Enzo ep. 1 still best on IG (1513).
+  -> Big face alone is not enough; the recurring LOVE/relationship gags (Enzo, Mateo) beat the "useful friend" gag (Maddie).
+- TikTok 7 days: 3.4K views (-23 %), 46 likes, 0 comments, 8 profile views, 9 followers. IG 3 followers. YouTube: no data
+  (Studio asks for a Google re-sign-in).
+- Made "Enzo falls in love every single day" ep. 2: POV, Enzo sees YOU, love meter fills, you say you do not drink coffee,
+  hearts break, "Then I will learn to make tea." -> 999 %. Experiment: first video on the neutral checker background
+  (studio_enzo + snow), viewer-as-crush POV for the female audience, yes/no question on screen. Compare with Enzo ep. 1 (IG 1513).
+- Tech: digits in the 46 px font are hard to read (3/6/8 look alike) - the love meter shows no running percent, only 0 % and 999 %.
+  soundfile had to be installed again (pip).
+
 ## 2026-12-16 (run 17:23)
 - Mateo ep. 2 (one big face) after ~24 h: YouTube 983 (111 % avg view duration, #4 of last 10), Instagram 303, TikTok 250
   but 10 likes (4 % like rate, best on TikTok this week). Secret Santa (small group) stayed flat: YT 109, IG 187.
