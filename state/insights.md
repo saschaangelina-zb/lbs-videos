@@ -107,3 +107,6 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 
 ## 2026-12-17 – Slot 21: YouTube auf 21:15 gelegt
 - TikTok (Ocean) 21:00. YouTube 21:15, da letzter Upload 16.12. 21:10 und Limit 1 Upload / 24 h. 12-Uhr-Slot morgen: YouTube auslassen.
+
+## 2026-12-18 – Slot 12: YouTube bewusst ausgelassen
+- TikTok (Drinks) auf 12:00 geplant. YouTube ausgelassen, da letzter Upload 17.12. 21:15 und Limit 1 Upload / 24 h; 21-Uhr-Slot heute: YouTube frühestens ca. 21:18.
