@@ -510,14 +510,16 @@ def _studio(bg=(255, 226, 238), acc=None, name="studio"):
 
 
 def _grid(col, name="grid"):
-    """White background with thin checker/grid lines in the character's colour (graph-paper look)."""
-    ln = _mix(col, (255, 255, 255), 0.55)
+    """Peglas 'crew file' look (like 'Tag the friend'): almost white, tinted with the character colour,
+    two horizontal checker bands (2 rows each) in the character's colour behind the body."""
+    bg = _mix(col, (255, 255, 255), 0.88); sq = _mix(col, (255, 255, 255), 0.3); q = 13
     wall, d = new()
-    d.rectangle([0, 0, LW, LH], fill=(255, 255, 255))
-    for x in range(0, LW, 14): d.line([(x, 0), (x, LH)], fill=ln)
-    for y in range(0, LH, 14): d.line([(0, y), (LW, y)], fill=ln)
+    d.rectangle([0, 0, LW, LH], fill=bg)
+    for y0 in (166, 228):
+        for r in range(2):
+            for c in range(LW // q + 1):
+                if (c + r) % 2 == 0: d.rectangle([c * q, y0 + r * q, c * q + q - 1, y0 + r * q + q - 1], fill=sq)
     return Stage(name, [(wall, 0.6, 0, False)], None, 272, [], 1.0, (1.0, 1.0, 1.0), particles="dust")
-
 
 def _pastel(col, q=0.80): return _mix(col, (255, 255, 255), q)
 
