@@ -20,7 +20,7 @@ In the Chrome where TikTok is logged in as **@peglas5** (see step 4 for how to f
 - Rotate characters/groups (solo, duo, girls, boys, whole crew) – see last entries in log.json, avoid repeating the same
   character three days in a row unless a series is clearly working.
 - Continue series that work; build running gags; use comment wishes.
-- Seasonal hooks (snow particles in the studio in December, New Year, Valentine's …).
+- Seasonal hooks (snow particles on the neutral background in December, New Year, Valentine's …).
 
 ## 3. Build the video
 - Copy `engine/template_latest.py` (or an archive script) to `engine/archive/peglas_YYYY-MM-DD_<slug>.py` and write the new video.
@@ -28,8 +28,9 @@ In the Chrome where TikTok is logged in as **@peglas5** (see step 4 for how to f
   parallax camera, depth blur, pixel lighting, particles. Pattern:
       st = stage.get("cafe"); cam = stage.cam(t, DUR, 30, 5)      # gentle camera move every video
       im = st.back(t, cam); st.put(im, "sasha", 6, 100, cam, state=...); st.front(im, t, cam)
-  DEFAULT: studio / studio_blue (pastel Peglas studio). Street sets are banned (Sascha, 16 Dec).
-  Sets: studio studio_blue bedroom cafe street_night street_day winter_street park classroom party shop court_night beach.
+  DEFAULT: neutral Peglas checker background in the character's colour: stage.get('studio_<key>'), groups studio_girls / studio_boys.
+  No spotlights or studio props, no street sets (Sascha, 16+18 Dec). See STATE.md rule 5.
+  Sets: studio_<key> studio_girls studio_boys bedroom cafe street_night street_day winter_street park classroom party shop court_night beach.
   Characters: integer scale (6 standard, 5 for groups). Set-x range 0..220 (screen shows 180). A new set may be added
   to stage.py in the same style (low-res layers, lit, parallax) when a story needs it. engine/scenes.py = old flat sets, don't use.
   Mouth/blink: `pg.blink_state(t, seed, talking)`. Icons: `pg.icon(name, px)`. Text: `pg.text_raw`, `pg.bubble`.

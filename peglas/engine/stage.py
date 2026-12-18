@@ -8,7 +8,7 @@ Usage in a video script:
     im = st.back(t, cam)                           # RGBA 1080x1920: everything behind the characters
     pg.put(im, "sasha", 6, st.x(90, cam), st.feet) # stand a character at set-x 90 (0..220)
     st.front(im, t, cam)                           # foreground layer (blurred) + particles, in place
-Sets: studio (=studio_pink), studio_blue, bedroom, cafe, street_night, winter_street, park, classroom, party, shop, court_night, beach
+Sets: studio_<character> (neutral pastel checker in that character's colour, e.g. studio_sasha), studio_girls, studio_boys, bedroom, cafe, street_night, winter_street, park, classroom, party, shop, court_night, beach
 Characters stand on st.feet (full-res y). Set width 220 px, screen shows 180 -> camera range 0..40.
 """
 import math, random
@@ -498,39 +498,32 @@ def _beach():
 
 
 
-def _studio(bg=(255, 226, 238), acc=(237, 74, 164), name="studio"):
-    """The Peglas studio look (like 'your type'): pastel checker wall, soft floor, spotlights."""
-    dk = tuple(max(0, c - 16) for c in bg); fl = tuple(max(0, c - 18) for c in bg); fl2 = tuple(max(0, c - 26) for c in bg)
+def _studio(bg=(255, 226, 238), acc=None, name="studio"):
+    """Neutral Peglas background (like 'your type'): plain pastel checker, no props, no studio gear."""
+    dk = tuple(max(0, c - 12) for c in bg)
     wall, d = new()
     d.rectangle([0, 0, LW, LH], fill=bg)
-    for y in range(0, 238, 14):
+    for y in range(0, LH, 14):
         for x in range(0, LW, 14):
             if (x // 14 + y // 14) % 2 == 0: d.rectangle([x, y, x + 13, y + 13], fill=dk)
-    for y in range(236, LH):                     # floor: soft cyclorama curve, darker towards front
-        q = (y - 236) / (LH - 236); d.line([(0, y), (LW, y)], fill=_mix(fl, fl2, q))
-    for x in range(-200, LW + 200, 22):           # faint perspective lines on the floor
-        d.line([(110 + (x - 110) * 0.35, 236), (x, LH)], fill=_mix(fl, fl2, 0.5))
-    d.rectangle([0, 232, LW, 236], fill=_mix(bg, fl2, 0.6))
-    mid, d = new()
-    for sx in (40, 180):                          # two pixel spotlights on stands
-        d.rectangle([sx - 1, 176, sx + 1, 262], fill=INK); d.line([(sx - 12, 264), (sx, 256), (sx + 12, 264)], fill=INK)
-        box(d, sx - 7, 166, sx + 7, 180, (60, 50, 74)); box(d, sx - 5, 180, sx + 5, 183, (255, 250, 220))
-    fg, d = new()
-    def beams(im, t, cam):
-        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
-        for i, sx in enumerate((70, 150)):
-            cx = (sx - cam * 0.9) * S; k = 0.8 + 0.2 * math.sin(t * 1.3 + i * 2)
-            od.polygon([(cx - 70, 0), (cx + 70, 0), (cx + 380, H - 120), (cx - 380, H - 120)], fill=(255, 255, 225, int(22 * k)))
-            od.ellipse([cx - 360, 272 * S - 70, cx + 360, 272 * S + 90], fill=(255, 255, 235, int(60 * k)))
-        im.alpha_composite(ov.filter(ImageFilter.GaussianBlur(26)))
-    return Stage(name, [(wall, 0.7, 0.8, False), (mid, 1.0, 0, False)], None, 272,
-                 [(110, 230, 150, 0.1, (255, 255, 235))], 0.95, (1.0, 1.0, 1.0), particles="dust", extra=beams)
+    return Stage(name, [(wall, 0.6, 0, False)], None, 272, [], 1.0, (1.0, 1.0, 1.0), particles="dust")
+
+
+def _pastel(col, q=0.80): return _mix(col, (255, 255, 255), q)
+
+
+# character colours (same as pg.COL) -> each character gets her/his own pastel background: studio_sasha, studio_enzo ...
+_CHAR = {"sasha": (237, 74, 164), "sienna": (215, 110, 245), "skye": (77, 141, 69), "ivy": (246, 118, 66),
+         "maddie": (214, 40, 52), "enzo": (112, 78, 70), "jaylen": (200, 66, 56), "blaze": (70, 84, 139),
+         "mateo": (91, 86, 90), "kenzo": (78, 96, 61)}
 
 
 BUILDERS = {"bedroom": _bedroom, "cafe": _cafe, "street_night": lambda: _street(True, False, "street_night"),
             "street_day": lambda: _street(False, False, "street_day"), "winter_street": lambda: _street(True, True, "winter_street"),
             "park": _park, "classroom": _classroom, "party": _party, "shop": _shop, "court_night": _court, "beach": _beach,
-            "studio": _studio, "studio_pink": _studio, "studio_blue": lambda: _studio((222, 232, 250), (70, 110, 220), "studio_blue")}
+            "studio": _studio, "studio_girls": lambda: _studio(name="studio_girls"),
+            "studio_boys": lambda: _studio((222, 232, 250), name="studio_boys")}
+BUILDERS.update({"studio_" + k: (lambda k=k, c=c: _studio(_pastel(c), name="studio_" + k)) for k, c in _CHAR.items()})
 _CACHE = {}
 
 
