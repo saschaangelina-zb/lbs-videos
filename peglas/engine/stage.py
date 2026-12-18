@@ -512,7 +512,7 @@ def _studio(bg=(255, 226, 238), acc=None, name="studio"):
 def _grid(col, name="grid"):
     """Peglas 'crew file' look (like 'Tag the friend'): almost white, tinted with the character colour,
     two horizontal checker bands (2 rows each) in the character's colour behind the body."""
-    bg = _mix(col, (255, 255, 255), 0.88); sq = _mix(col, (255, 255, 255), 0.3); q = 13
+    bg = (255, 255, 255); sq = col; q = 13
     wall, d = new()
     d.rectangle([0, 0, LW, LH], fill=bg)
     for y0 in (166, 228):

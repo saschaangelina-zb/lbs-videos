@@ -29,7 +29,7 @@ In the Chrome where TikTok is logged in as **@peglas5** (see step 4 for how to f
       st = stage.get("cafe"); cam = stage.cam(t, DUR, 30, 5)      # gentle camera move every video
       im = st.back(t, cam); st.put(im, "sasha", 6, 100, cam, state=...); st.front(im, t, cam)
   DEFAULT: neutral Peglas background in the character's colour, alternate stage.get('studio_<key>') (pastel checker)
-  and stage.get('grid_<key>') (near-white + two checker bands, 'Tag the friend' look); groups studio_/grid_girls, studio_/grid_boys.
+  and stage.get('grid_<key>') (pure white + two checker bands in the character colour, like the cases); groups studio_/grid_girls, studio_/grid_boys.
   No spotlights or studio props, no street sets (Sascha, 16+18 Dec). See STATE.md rule 5.
   Sets: studio_<key> grid_<key> studio_girls studio_boys grid_girls grid_boys bedroom cafe street_night street_day winter_street park classroom party shop court_night beach.
   Characters: integer scale (6 standard, 5 for groups). Set-x range 0..220 (screen shows 180). A new set may be added
