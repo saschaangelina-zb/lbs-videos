@@ -1,595 +1,657 @@
 [
- {
-  "day": 1,
-  "date": "2026-12-09",
-  "idea": "Birth: a spark falls from the sky, pops into Nomi, sleeps, opens eyes, hops – 'Hi. I'm Nomi.'",
-  "caption": "Something tiny fell from the sky… Say hi to Nomi. Will you be her first friend? #nomi #cutecreature #kawaii #fyp",
-  "title": "Something Tiny Fell From the Sky… Say Hi to Nomi #shorts",
-  "posted_at": {
-   "tiktok": "2026-12-09 18:51",
-   "youtube": "2026-12-09"
+  {
+    "day": 1,
+    "date": "2026-12-09",
+    "idea": "Birth: a spark falls from the sky, pops into Nomi, sleeps, opens eyes, hops – 'Hi. I'm Nomi.'",
+    "caption": "Something tiny fell from the sky… Say hi to Nomi. Will you be her first friend? #nomi #cutecreature #kawaii #fyp",
+    "title": "Something Tiny Fell From the Sky… Say Hi to Nomi #shorts",
+    "posted_at": {
+      "tiktok": "2026-12-09 18:51",
+      "youtube": "2026-12-09"
+    },
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-10 15:25",
+        "tiktok": {
+          "views": 74,
+          "likes": 2,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 723,
+          "likes": 4,
+          "comments": 0,
+          "avg_view_pct": 88.3,
+          "subscribers_channel": 2
+        }
+      },
+      {
+        "checked": "2026-12-11 15:25",
+        "tiktok": {
+          "views": 77,
+          "likes": 3,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 764,
+          "comments": 0,
+          "subscribers_channel": 3
+        }
+      },
+      {
+        "checked": "2026-12-12 15:25",
+        "tiktok": {
+          "views": 78,
+          "likes": 3,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 772,
+          "comments": 0
+        }
+      },
+      {
+        "checked": "2026-12-13 15:20",
+        "tiktok": {
+          "views": 79,
+          "likes": 3,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 776
+        }
+      },
+      {
+        "checked": "2026-12-14 15:30",
+        "tiktok": {
+          "views": 80,
+          "likes": 3,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 782,
+          "comments": 1
+        }
+      },
+      {
+        "checked": "2026-12-15 15:25",
+        "youtube": {
+          "views": 786,
+          "comments": 1
+        }
+      },
+      {
+        "checked": "2026-12-16 15:30",
+        "youtube": {
+          "views": 793,
+          "comments": 1
+        },
+        "tiktok": {
+          "views": 83,
+          "likes": 3,
+          "comments": 1
+        }
+      }
+    ]
   },
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-10 15:25",
-    "tiktok": {
-     "views": 74,
-     "likes": 2,
-     "comments": 1
+  {
+    "day": 2,
+    "date": "2026-12-10",
+    "idea": "First snow: a snowflake lands on Nomi's nose -> cross-eyed -> 'Ah… ahh…' -> giant glitter ACHOO -> 'Bless you, Nomi.' -> happy hop",
+    "caption": "Nomi met her first snowflake… and it tickled! Have you seen snow yet? ❄️ #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi's First Snowflake Made Her Sneeze ❄️ #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-10 18:30",
+      "youtube": "2026-12-10 18:30"
     },
-    "youtube": {
-     "views": 723,
-     "likes": 4,
-     "comments": 0,
-     "avg_view_pct": 88.3,
-     "subscribers_channel": 2
-    }
-   },
-   {
-    "checked": "2026-12-11 15:25",
-    "tiktok": {
-     "views": 77,
-     "likes": 3,
-     "comments": 1
-    },
-    "youtube": {
-     "views": 764,
-     "comments": 0,
-     "subscribers_channel": 3
-    }
-   },
-   {
-    "checked": "2026-12-12 15:25",
-    "tiktok": {
-     "views": 78,
-     "likes": 3,
-     "comments": 1
-    },
-    "youtube": {
-     "views": 772,
-     "comments": 0
-    }
-   },
-   {
-    "checked": "2026-12-13 15:20",
-    "tiktok": {
-     "views": 79,
-     "likes": 3,
-     "comments": 1
-    },
-    "youtube": {
-     "views": 776
-    }
-   },
-   {
-    "checked": "2026-12-14 15:30",
-    "tiktok": {
-     "views": 80,
-     "likes": 3,
-     "comments": 1
-    },
-    "youtube": {
-     "views": 782,
-     "comments": 1
-    }
-   },
-   {
-    "checked": "2026-12-15 15:25",
-    "youtube": {
-     "views": 786,
-     "comments": 1
-    }
-   },
-   {
-    "checked": "2026-12-16 15:30",
-    "youtube": {
-     "views": 793,
-     "comments": 1
-    },
-    "tiktok": {
-     "views": 83,
-     "likes": 3,
-     "comments": 1
-    }
-   }
-  ]
- },
- {
-  "day": 2,
-  "date": "2026-12-10",
-  "idea": "First snow: a snowflake lands on Nomi's nose -> cross-eyed -> 'Ah… ahh…' -> giant glitter ACHOO -> 'Bless you, Nomi.' -> happy hop",
-  "caption": "Nomi met her first snowflake… and it tickled! Have you seen snow yet? ❄️ #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi's First Snowflake Made Her Sneeze ❄️ #shorts",
-  "scheduled_for": {
-   "tiktok": "2026-12-10 18:30",
-   "youtube": "2026-12-10 18:30"
+    "experiment": "Seasonal hook + funny physical gag (sneeze), text hook from frame 1, 8 s length (day 1: slow birth story, 10–11 s)",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-11 15:25",
+        "tiktok": {
+          "views": 73,
+          "likes": 2,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 239,
+          "likes": 2,
+          "comments": 0,
+          "avg_view_pct": 207,
+          "subscribers_channel": 3
+        }
+      },
+      {
+        "checked": "2026-12-12 15:25",
+        "tiktok": {
+          "views": 74,
+          "likes": 2,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 263,
+          "comments": 0
+        }
+      },
+      {
+        "checked": "2026-12-13 15:20",
+        "tiktok": {
+          "views": 75,
+          "likes": 2,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 266
+        }
+      },
+      {
+        "checked": "2026-12-14 15:30",
+        "tiktok": {
+          "views": 76,
+          "likes": 2,
+          "comments": 1
+        },
+        "youtube": {
+          "views": 257,
+          "comments": 0
+        }
+      },
+      {
+        "checked": "2026-12-15 15:25",
+        "youtube": {
+          "views": 271,
+          "comments": 0
+        },
+        "tiktok": {
+          "views": 80,
+          "likes": 2,
+          "comments": 3
+        }
+      },
+      {
+        "checked": "2026-12-16 15:30",
+        "youtube": {
+          "views": 275,
+          "comments": 0
+        },
+        "tiktok": {
+          "views": 80,
+          "likes": 2,
+          "comments": 3
+        }
+      }
+    ]
   },
-  "experiment": "Seasonal hook + funny physical gag (sneeze), text hook from frame 1, 8 s length (day 1: slow birth story, 10–11 s)",
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-11 15:25",
-    "tiktok": {
-     "views": 73,
-     "likes": 2,
-     "comments": 1
+  {
+    "day": 3,
+    "date": "2026-12-11",
+    "idea": "Hiccups: three *hic*s, each hop higher -> 'Hold your breath, Nomi!' (puffs up even rounder, trembles) -> '…Did it work?' -> one last giant *HIC!*",
+    "caption": "Nomi got the hiccups… and every hic bounces her higher! How do you stop hiccups? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Got the Hiccups… Every Hic Bounces Higher #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-11 18:30",
+      "youtube": "2026-12-11 18:30"
     },
-    "youtube": {
-     "views": 239,
-     "likes": 2,
-     "comments": 0,
-     "avg_view_pct": 207,
-     "subscribers_channel": 3
-    }
-   },
-   {
-    "checked": "2026-12-12 15:25",
-    "tiktok": {
-     "views": 74,
-     "likes": 2,
-     "comments": 1
-    },
-    "youtube": {
-     "views": 263,
-     "comments": 0
-    }
-   },
-   {
-    "checked": "2026-12-13 15:20",
-    "tiktok": {
-     "views": 75,
-     "likes": 2,
-     "comments": 1
-    },
-    "youtube": {
-     "views": 266
-    }
-   },
-   {
-    "checked": "2026-12-14 15:30",
-    "tiktok": {
-     "views": 76,
-     "likes": 2,
-     "comments": 1
-    },
-    "youtube": {
-     "views": 257,
-     "comments": 0
-    }
-   },
-   {
-    "checked": "2026-12-15 15:25",
-    "youtube": {
-     "views": 271,
-     "comments": 0
-    },
-    "tiktok": {
-     "views": 80,
-     "likes": 2,
-     "comments": 3
-    }
-   },
-   {
-    "checked": "2026-12-16 15:30",
-    "youtube": {
-     "views": 275,
-     "comments": 0
-    },
-    "tiktok": {
-     "views": 80,
-     "likes": 2,
-     "comments": 3
-    }
-   }
-  ]
- },
- {
-  "day": 3,
-  "date": "2026-12-11",
-  "idea": "Hiccups: three *hic*s, each hop higher -> 'Hold your breath, Nomi!' (puffs up even rounder, trembles) -> '…Did it work?' -> one last giant *HIC!*",
-  "caption": "Nomi got the hiccups… and every hic bounces her higher! How do you stop hiccups? #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi Got the Hiccups… Every Hic Bounces Higher #shorts",
-  "scheduled_for": {
-   "tiktok": "2026-12-11 18:30",
-   "youtube": "2026-12-11 18:30"
+    "experiment": "Rule-of-three escalation + suspense (hold breath) + punchline; viewer question asks for tips to provoke comments; 8.5 s",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-12 15:25",
+        "tiktok": {
+          "views": 73,
+          "likes": 6,
+          "comments": 0
+        },
+        "youtube": {
+          "views": 913,
+          "likes": 4,
+          "comments": 1,
+          "avg_view_pct": 125.5,
+          "subscribers_channel": 4
+        }
+      },
+      {
+        "checked": "2026-12-13 15:20",
+        "tiktok": {
+          "views": 73,
+          "likes": 6,
+          "comments": 0
+        },
+        "youtube": {
+          "views": 1371,
+          "comments": 1
+        }
+      },
+      {
+        "checked": "2026-12-14 15:30",
+        "tiktok": {
+          "views": 73,
+          "likes": 6,
+          "comments": 0
+        },
+        "youtube": {
+          "views": 1373,
+          "comments": 1
+        }
+      },
+      {
+        "checked": "2026-12-15 15:25",
+        "youtube": {
+          "views": 1376,
+          "comments": 1
+        },
+        "tiktok": {
+          "views": 74,
+          "likes": 6,
+          "comments": 0
+        }
+      },
+      {
+        "checked": "2026-12-16 15:30",
+        "youtube": {
+          "views": 1379,
+          "comments": 1
+        },
+        "tiktok": {
+          "views": 74,
+          "likes": 6,
+          "comments": 0
+        }
+      }
+    ]
   },
-  "experiment": "Rule-of-three escalation + suspense (hold breath) + punchline; viewer question asks for tips to provoke comments; 8.5 s",
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-12 15:25",
-    "tiktok": {
-     "views": 73,
-     "likes": 6,
-     "comments": 0
-    },
-    "youtube": {
-     "views": 913,
-     "likes": 4,
-     "comments": 1,
-     "avg_view_pct": 125.5,
-     "subscribers_channel": 4
+  {
+    "day": 4,
+    "date": "2026-12-12",
+    "idea": "Sleepy Nomi: tries to stay awake, nods off and jolts up twice ('I'm up!'), third time melts into a round sleepy blob, dream bubbles + z's, 'Good night, Nomi.'",
+    "caption": "Nomi tried SO hard to stay awake… Good night, little one. Who else is sleepy? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Tried So Hard to Stay Awake… #shorts",
+    "experiment": "Sweet/awww (sleepy) instead of haha gag, keeps the proven rule-of-three structure; 'Good night' could become a recurring ritual; 8.5 s",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-13 15:20",
+        "tiktok": {
+          "views": 65,
+          "likes": 4,
+          "comments": 0
+        },
+        "youtube": {
+          "views": 531,
+          "likes": 2,
+          "comments": 0,
+          "avg_view_pct": 108,
+          "subscribers_channel": 4
+        },
+        "channel": {
+          "tiktok_7d": {
+            "views": 267,
+            "profile_views": 6,
+            "likes": 16,
+            "comments": 6,
+            "shares": 0,
+            "for_you_pct": 88.1
+          },
+          "youtube_28d": {
+            "views": 2450,
+            "views_48h": 1961,
+            "watch_hours": 2.8,
+            "subscribers": 4
+          }
+        }
+      },
+      {
+        "checked": "2026-12-14 15:30",
+        "tiktok": {
+          "views": 66,
+          "likes": 4,
+          "comments": 0
+        },
+        "youtube": {
+          "views": 621,
+          "comments": 0
+        }
+      },
+      {
+        "checked": "2026-12-15 15:25",
+        "youtube": {
+          "views": 637,
+          "comments": 0
+        },
+        "tiktok": {
+          "views": 69,
+          "likes": 4,
+          "comments": 0
+        }
+      },
+      {
+        "checked": "2026-12-16 15:30",
+        "youtube": {
+          "views": 644,
+          "comments": 0
+        },
+        "tiktok": {
+          "views": 69,
+          "likes": 4,
+          "comments": 0
+        }
+      }
+    ],
+    "scheduled_for": {
+      "tiktok": "2026-12-12 18:30",
+      "youtube": "2026-12-12 18:30"
     }
-   },
-   {
-    "checked": "2026-12-13 15:20",
-    "tiktok": {
-     "views": 73,
-     "likes": 6,
-     "comments": 0
+  },
+  {
+    "day": 5,
+    "date": "2026-12-13",
+    "idea": "Too round to touch her toes: try 1 'Almost…', try 2 eyes squeezed 'Almost!!', try 3 leans too far -> accidental somersault -> dizzy stars -> '…Nailed it.'",
+    "caption": "Nomi tried to touch her toes… it did not go as planned! Can you touch yours? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Tried to Touch Her Toes… #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-13 18:30",
+      "youtube": "2026-12-13 18:30"
     },
-    "youtube": {
-     "views": 1371,
-     "comments": 1
-    }
-   },
-   {
-    "checked": "2026-12-14 15:30",
-    "tiktok": {
-     "views": 73,
-     "likes": 6,
-     "comments": 0
+    "experiment": "Back to haha formula (rule of three + escalation + physical punchline) with running gag 'too round'; relatable question; 8.5 s; TikTok AI label on",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-14 15:30",
+        "tiktok": {
+          "views": 80,
+          "likes": 4,
+          "comments": 2
+        },
+        "youtube": {
+          "views": 392,
+          "comments": 3,
+          "views_studio_overview": 410,
+          "likes": 3,
+          "avg_view_pct": 117
+        },
+        "channel": {
+          "tiktok_7d": {
+            "views": 337,
+            "profile_views": 6,
+            "likes": 20,
+            "comments": 2,
+            "shares": 0,
+            "for_you_pct": 90.6
+          },
+          "youtube_28d": {
+            "views": 3412,
+            "views_48h": 1560,
+            "watch_hours": 3.8,
+            "subscribers": 5
+          }
+        }
+      },
+      {
+        "checked": "2026-12-15 15:25",
+        "youtube": {
+          "views": 617,
+          "comments": 4
+        },
+        "tiktok": {
+          "views": 82,
+          "likes": 4,
+          "comments": 2
+        }
+      },
+      {
+        "checked": "2026-12-16 15:30",
+        "youtube": {
+          "views": 725,
+          "comments": 4
+        },
+        "tiktok": {
+          "views": 82,
+          "likes": 4,
+          "comments": 2
+        }
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "date": "2026-12-14",
+    "idea": "Hug for you: Nomi opens her stubby arms, hops twice toward the camera, winds up, leaps and SQUISHES against the screen (glass sheen, hearts, happy closed eyes), peels off and plops back: 'Hug delivered!'",
+    "caption": "Nomi has a hug for you… her arms are too short, so she used her whole body! Who needed a hug today? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Has a Hug for You… *Squish* #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-14 18:30",
+      "youtube": "2026-12-14 18:30"
     },
-    "youtube": {
-     "views": 1373,
-     "comments": 1
-    }
-   },
-   {
-    "checked": "2026-12-15 15:25",
-    "youtube": {
-     "views": 1376,
-     "comments": 1
+    "experiment": "Direct-to-viewer sweet moment (4th-wall squish against the screen) + rule-of-three hop build-up; share-able 'hug' theme; question 'Who needed a hug today?'; 8.5 s; TikTok AI label on",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-15 15:25",
+        "youtube": {
+          "views": 1053,
+          "comments": 2,
+          "likes": 18,
+          "avg_view_pct": 196
+        },
+        "tiktok": {
+          "views": 83,
+          "likes": 3,
+          "comments": 0
+        },
+        "channel": {
+          "tiktok_7d": {
+            "views": 430,
+            "profile_views": 6,
+            "likes": 24,
+            "comments": 4,
+            "shares": 0,
+            "for_you_pct": 92
+          },
+          "youtube_28d": {
+            "views": 4679,
+            "views_48h": 1867,
+            "watch_hours": 6.5,
+            "subscribers": 5
+          }
+        }
+      },
+      {
+        "checked": "2026-12-16 15:30",
+        "youtube": {
+          "views": 1182,
+          "comments": 2
+        },
+        "tiktok": {
+          "views": 83,
+          "likes": 3,
+          "comments": 0
+        }
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "date": "2026-12-15",
+    "idea": "Tiny winter hat: hat 1 lands and slides off her round head ('Oops.'), hat 2 – she holds very still – slides off the other side ('Nooo!'), try 3 ears down, hat stays ('It stays!!'), ears spring up *BOING*, hat flips and lands tilted: 'Perfect fit!'",
+    "caption": "Nomi got a tiny winter hat… but her head is just too round! What should Nomi wear next? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi's Head Is Too Round for a Tiny Hat… #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-15 18:30",
+      "youtube": "2026-12-15 18:30"
     },
-    "tiktok": {
-     "views": 74,
-     "likes": 6,
-     "comments": 0
-    }
-   },
-   {
-    "checked": "2026-12-16 15:30",
-    "youtube": {
-     "views": 1379,
-     "comments": 1
+    "experiment": "Running gag 'too round' + rule of three + seasonal prop; question asks for wishes ('What should Nomi wear next?') to collect comment ideas; 8.5 s; TikTok AI label on",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-16 15:30",
+        "youtube": {
+          "views": 988,
+          "comments": 0,
+          "views_studio_overview": 1061,
+          "likes": 5,
+          "avg_view_pct": 125
+        },
+        "tiktok": {
+          "views": 70,
+          "likes": 0,
+          "comments": 0
+        },
+        "channel": {
+          "tiktok_7d": {
+            "views": 527,
+            "profile_views": 10,
+            "likes": 27,
+            "comments": 7,
+            "shares": 0,
+            "for_you_pct": 91.7
+          },
+          "youtube_28d": {
+            "views": 5873,
+            "views_48h": 2595,
+            "watch_hours": 10.8,
+            "subscribers": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "date": "2026-12-16",
+    "idea": "Nomi can't handle compliments: 'You're cute, Nomi.' -> shy blush; 'Like, REALLY cute.' -> redder, ears perk, happy hop + hearts; 'The CUTEST.' -> overheats (pink glow, steam), tries to hide her face but her arms are too short, melts into a happy blob: '…Thank you.'",
+    "caption": "Nomi can't handle compliments… she blushes, overheats and melts! Can you make her blush? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Can't Handle Compliments… *Melts* #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-16 18:30",
+      "youtube": "2026-12-16 18:30"
     },
-    "tiktok": {
-     "views": 74,
-     "likes": 6,
-     "comments": 0
-    }
-   }
-  ]
- },
- {
-  "day": 4,
-  "date": "2026-12-12",
-  "idea": "Sleepy Nomi: tries to stay awake, nods off and jolts up twice ('I'm up!'), third time melts into a round sleepy blob, dream bubbles + z's, 'Good night, Nomi.'",
-  "caption": "Nomi tried SO hard to stay awake… Good night, little one. Who else is sleepy? #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi Tried So Hard to Stay Awake… #shorts",
-  "experiment": "Sweet/awww (sleepy) instead of haha gag, keeps the proven rule-of-three structure; 'Good night' could become a recurring ritual; 8.5 s",
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-13 15:20",
-    "tiktok": {
-     "views": 65,
-     "likes": 4,
-     "comments": 0
+    "youtube_id": "iaOwIUZJoTM",
+    "experiment": "Direct-to-viewer SWEET (like day 6 hug) + rule of three + running gag 'arms too short'; blush escalation via material animation; question 'Can YOU make Nomi blush?' invites compliment comments; 8.5 s; TikTok AI label on",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-18 15:30",
+        "youtube": {
+          "views": 34,
+          "likes": 1,
+          "comments": 1,
+          "avg_view_pct": 182
+        },
+        "tiktok": {
+          "views": 87,
+          "likes": 4,
+          "comments": 0
+        },
+        "channel": {
+          "tiktok_7d": {
+            "views": 631,
+            "profile_views": 12,
+            "likes": 30,
+            "comments": 7,
+            "shares": 0,
+            "for_you_pct": 92.2
+          },
+          "youtube_28d": {
+            "views": 6332,
+            "views_48h": 296,
+            "watch_hours": 11.3,
+            "subscribers": 9
+          }
+        },
+        "others_youtube": {
+          "day7": 1232,
+          "day6": 1231,
+          "day5": 728,
+          "day4": 647,
+          "day3": 1380,
+          "day2": 275,
+          "day1": 794
+        },
+        "others_tiktok": {
+          "day7": 74,
+          "day6": 85,
+          "day5": 85,
+          "day4": 71
+        }
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "date": "2026-12-18",
+    "idea": "Nomi's first snowman: base ball drops next to her, head ball rolls off twice ('Oops.', 'Nooo!' – she holds very still), ears down 'One more try…', 3rd head stays 'It stays!!', snow ears + teal pebble diamond + pebble eyes pop on – it looks like her: 'Wait… Twins!!' + hearts",
+    "caption": "Nomi built her very first snowman… and it looks just like her! Can you name her snowman? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Built Her First Snowman… Twins?! #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-18 18:30",
+      "youtube": "2026-12-18 18:30"
     },
-    "youtube": {
-     "views": 531,
-     "likes": 2,
-     "comments": 0,
-     "avg_view_pct": 108,
-     "subscribers_channel": 4
+    "experiment": "Back to the proven formula after the day-8 YT flop: prop + rule of three + 'round things roll off round things' + visual punchline (snowman looks like Nomi); falling object in the first second as visual hook; easy one-word comment question ('Can you name her snowman?'); seasonal; 8.5 s; TikTok AI label on",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-19 15:25",
+        "tiktok": {
+          "views": 243,
+          "likes": 3,
+          "comments": 0
+        },
+        "youtube": {
+          "views": 4,
+          "likes": 1,
+          "comments": 1,
+          "avg_view_pct": 156
+        },
+        "channel": {
+          "tiktok_7d": {
+            "views": 556,
+            "profile_views": 9,
+            "likes": 23,
+            "comments": 7,
+            "shares": 0,
+            "for_you_pct": 90
+          },
+          "youtube_28d": {
+            "views": 6370,
+            "views_48h": 75,
+            "watch_hours": 11.3,
+            "subscribers": 9
+          }
+        },
+        "others_youtube": {
+          "day8": 39,
+          "day7": 1235,
+          "day6": 1239,
+          "day5": 729,
+          "day4": 650,
+          "day3": 1381,
+          "day2": 276,
+          "day1": 795
+        },
+        "others_tiktok": {
+          "day8": 87,
+          "day7": 74,
+          "day6": 85,
+          "day5": 85
+        }
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "date": "2026-12-19",
+    "idea": "Snowball fight with the viewer: ball 1 SPLATS on her face (0.4 s), snow slides off -> 'Hey!'; ball 2 she ducks flat -> 'Ha! Missed me!'; her turn: 'My turn!' / 'Take THIS!' – arms too short, it plops right in front of her -> '…Arms too short.'; ball 3 lands on her head like a snow hat, she giggles + happy hop -> 'Okay… You win!'",
+    "caption": "Nomi started a snowball fight with you… but her arms are too short to throw back! Who would win: you or Nomi? #nomi #cutecreature #kawaii #fyp",
+    "title": "Snowball Fight With Nomi… *SPLAT* #shorts",
+    "scheduled_for": {
+      "tiktok": "2026-12-19 18:30",
+      "youtube": "2026-12-19 18:30"
     },
-    "channel": {
-     "tiktok_7d": {
-      "views": 267,
-      "profile_views": 6,
-      "likes": 16,
-      "comments": 6,
-      "shares": 0,
-      "for_you_pct": 88.1
-     },
-     "youtube_28d": {
-      "views": 2450,
-      "views_48h": 1961,
-      "watch_hours": 2.8,
-      "subscribers": 4
-     }
-    }
-   },
-   {
-    "checked": "2026-12-14 15:30",
-    "tiktok": {
-     "views": 66,
-     "likes": 4,
-     "comments": 0
-    },
-    "youtube": {
-     "views": 621,
-     "comments": 0
-    }
-   },
-   {
-    "checked": "2026-12-15 15:25",
-    "youtube": {
-     "views": 637,
-     "comments": 0
-    },
-    "tiktok": {
-     "views": 69,
-     "likes": 4,
-     "comments": 0
-    }
-   },
-   {
-    "checked": "2026-12-16 15:30",
-    "youtube": {
-     "views": 644,
-     "comments": 0
-    },
-    "tiktok": {
-     "views": 69,
-     "likes": 4,
-     "comments": 0
-    }
-   }
-  ],
-  "scheduled_for": {
-   "tiktok": "2026-12-12 18:30",
-   "youtube": "2026-12-12 18:30"
+    "youtube_id": "H12ZZWgPnM4",
+    "experiment": "Direct-to-viewer HAHA (viewer throws from the camera) – physical hit in the first 0.4 s as hook; rule of three (hit, dodge, own throw fails) + running gag 'arms too short' + sweet ending (snow hat, giggle); YouTube title not starting with 'Nomi'; question 'Who would win: you or Nomi?'; 8.5 s; TikTok AI label on",
+    "status": "scheduled",
+    "stats": []
   }
- },
- {
-  "day": 5,
-  "date": "2026-12-13",
-  "idea": "Too round to touch her toes: try 1 'Almost…', try 2 eyes squeezed 'Almost!!', try 3 leans too far -> accidental somersault -> dizzy stars -> '…Nailed it.'",
-  "caption": "Nomi tried to touch her toes… it did not go as planned! Can you touch yours? #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi Tried to Touch Her Toes… #shorts",
-  "scheduled_for": {
-   "tiktok": "2026-12-13 18:30",
-   "youtube": "2026-12-13 18:30"
-  },
-  "experiment": "Back to haha formula (rule of three + escalation + physical punchline) with running gag 'too round'; relatable question; 8.5 s; TikTok AI label on",
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-14 15:30",
-    "tiktok": {
-     "views": 80,
-     "likes": 4,
-     "comments": 2
-    },
-    "youtube": {
-     "views": 392,
-     "comments": 3,
-     "views_studio_overview": 410,
-     "likes": 3,
-     "avg_view_pct": 117
-    },
-    "channel": {
-     "tiktok_7d": {
-      "views": 337,
-      "profile_views": 6,
-      "likes": 20,
-      "comments": 2,
-      "shares": 0,
-      "for_you_pct": 90.6
-     },
-     "youtube_28d": {
-      "views": 3412,
-      "views_48h": 1560,
-      "watch_hours": 3.8,
-      "subscribers": 5
-     }
-    }
-   },
-   {
-    "checked": "2026-12-15 15:25",
-    "youtube": {
-     "views": 617,
-     "comments": 4
-    },
-    "tiktok": {
-     "views": 82,
-     "likes": 4,
-     "comments": 2
-    }
-   },
-   {
-    "checked": "2026-12-16 15:30",
-    "youtube": {
-     "views": 725,
-     "comments": 4
-    },
-    "tiktok": {
-     "views": 82,
-     "likes": 4,
-     "comments": 2
-    }
-   }
-  ]
- },
- {
-  "day": 6,
-  "date": "2026-12-14",
-  "idea": "Hug for you: Nomi opens her stubby arms, hops twice toward the camera, winds up, leaps and SQUISHES against the screen (glass sheen, hearts, happy closed eyes), peels off and plops back: 'Hug delivered!'",
-  "caption": "Nomi has a hug for you… her arms are too short, so she used her whole body! Who needed a hug today? #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi Has a Hug for You… *Squish* #shorts",
-  "scheduled_for": {
-   "tiktok": "2026-12-14 18:30",
-   "youtube": "2026-12-14 18:30"
-  },
-  "experiment": "Direct-to-viewer sweet moment (4th-wall squish against the screen) + rule-of-three hop build-up; share-able 'hug' theme; question 'Who needed a hug today?'; 8.5 s; TikTok AI label on",
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-15 15:25",
-    "youtube": {
-     "views": 1053,
-     "comments": 2,
-     "likes": 18,
-     "avg_view_pct": 196
-    },
-    "tiktok": {
-     "views": 83,
-     "likes": 3,
-     "comments": 0
-    },
-    "channel": {
-     "tiktok_7d": {
-      "views": 430,
-      "profile_views": 6,
-      "likes": 24,
-      "comments": 4,
-      "shares": 0,
-      "for_you_pct": 92
-     },
-     "youtube_28d": {
-      "views": 4679,
-      "views_48h": 1867,
-      "watch_hours": 6.5,
-      "subscribers": 5
-     }
-    }
-   },
-   {
-    "checked": "2026-12-16 15:30",
-    "youtube": {
-     "views": 1182,
-     "comments": 2
-    },
-    "tiktok": {
-     "views": 83,
-     "likes": 3,
-     "comments": 0
-    }
-   }
-  ]
- },
- {
-  "day": 7,
-  "date": "2026-12-15",
-  "idea": "Tiny winter hat: hat 1 lands and slides off her round head ('Oops.'), hat 2 – she holds very still – slides off the other side ('Nooo!'), try 3 ears down, hat stays ('It stays!!'), ears spring up *BOING*, hat flips and lands tilted: 'Perfect fit!'",
-  "caption": "Nomi got a tiny winter hat… but her head is just too round! What should Nomi wear next? #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi's Head Is Too Round for a Tiny Hat… #shorts",
-  "scheduled_for": {
-   "tiktok": "2026-12-15 18:30",
-   "youtube": "2026-12-15 18:30"
-  },
-  "experiment": "Running gag 'too round' + rule of three + seasonal prop; question asks for wishes ('What should Nomi wear next?') to collect comment ideas; 8.5 s; TikTok AI label on",
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-16 15:30",
-    "youtube": {
-     "views": 988,
-     "comments": 0,
-     "views_studio_overview": 1061,
-     "likes": 5,
-     "avg_view_pct": 125
-    },
-    "tiktok": {
-     "views": 70,
-     "likes": 0,
-     "comments": 0
-    },
-    "channel": {
-     "tiktok_7d": {
-      "views": 527,
-      "profile_views": 10,
-      "likes": 27,
-      "comments": 7,
-      "shares": 0,
-      "for_you_pct": 91.7
-     },
-     "youtube_28d": {
-      "views": 5873,
-      "views_48h": 2595,
-      "watch_hours": 10.8,
-      "subscribers": 6
-     }
-    }
-   }
-  ]
- },
- {
-  "day": 8,
-  "date": "2026-12-16",
-  "idea": "Nomi can't handle compliments: 'You're cute, Nomi.' -> shy blush; 'Like, REALLY cute.' -> redder, ears perk, happy hop + hearts; 'The CUTEST.' -> overheats (pink glow, steam), tries to hide her face but her arms are too short, melts into a happy blob: '…Thank you.'",
-  "caption": "Nomi can't handle compliments… she blushes, overheats and melts! Can you make her blush? #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi Can't Handle Compliments… *Melts* #shorts",
-  "scheduled_for": {
-   "tiktok": "2026-12-16 18:30",
-   "youtube": "2026-12-16 18:30"
-  },
-  "youtube_id": "iaOwIUZJoTM",
-  "experiment": "Direct-to-viewer SWEET (like day 6 hug) + rule of three + running gag 'arms too short'; blush escalation via material animation; question 'Can YOU make Nomi blush?' invites compliment comments; 8.5 s; TikTok AI label on",
-  "status": "posted",
-  "stats": [
-   {
-    "checked": "2026-12-18 15:30",
-    "youtube": {
-     "views": 34,
-     "likes": 1,
-     "comments": 1,
-     "avg_view_pct": 182
-    },
-    "tiktok": {
-     "views": 87,
-     "likes": 4,
-     "comments": 0
-    },
-    "channel": {
-     "tiktok_7d": {
-      "views": 631,
-      "profile_views": 12,
-      "likes": 30,
-      "comments": 7,
-      "shares": 0,
-      "for_you_pct": 92.2
-     },
-     "youtube_28d": {
-      "views": 6332,
-      "views_48h": 296,
-      "watch_hours": 11.3,
-      "subscribers": 9
-     }
-    },
-    "others_youtube": {
-     "day7": 1232,
-     "day6": 1231,
-     "day5": 728,
-     "day4": 647,
-     "day3": 1380,
-     "day2": 275,
-     "day1": 794
-    },
-    "others_tiktok": {
-     "day7": 74,
-     "day6": 85,
-     "day5": 85,
-     "day4": 71
-    }
-   }
-  ]
- },
- {
-  "day": 9,
-  "date": "2026-12-18",
-  "idea": "Nomi's first snowman: base ball drops next to her, head ball rolls off twice ('Oops.', 'Nooo!' – she holds very still), ears down 'One more try…', 3rd head stays 'It stays!!', snow ears + teal pebble diamond + pebble eyes pop on – it looks like her: 'Wait… Twins!!' + hearts",
-  "caption": "Nomi built her very first snowman… and it looks just like her! Can you name her snowman? #nomi #cutecreature #kawaii #fyp",
-  "title": "Nomi Built Her First Snowman… Twins?! #shorts",
-  "scheduled_for": {
-   "tiktok": "2026-12-18 18:30",
-   "youtube": "2026-12-18 18:30"
-  },
-  "experiment": "Back to the proven formula after the day-8 YT flop: prop + rule of three + 'round things roll off round things' + visual punchline (snowman looks like Nomi); falling object in the first second as visual hook; easy one-word comment question ('Can you name her snowman?'); seasonal; 8.5 s; TikTok AI label on",
-  "status": "scheduled",
-  "stats": []
- }
 ]
