@@ -50,24 +50,23 @@ cands.sort(key=lambda s: last_used.get(s, -1))
 perf = {}
 for e in log:
     if e.get("views") is not None and not e.get("partial"): perf.setdefault(e["theme"], []).append(e["views"])
-# one flag theme + one emoji theme per day; which half of the day gets the flags alternates daily,
-# so theme kind and posting time can be compared separately in the weekly review
+# since 2026-12-19 (Sascha): only countries, no emoji themes.  Every slot rotates
+# Plinko Drop -> Maze Race -> classic ring (flag themes).
 is_flags = lambda s: all(len(c) == 3 and c.isupper() for c, _ in themes[s]["items"])
-evening = SLOT.isdigit() and int(SLOT) >= 17
-want_flags = (today.toordinal() % 2 == 0) == evening
-cands = [s for s in cands if is_flags(s) == want_flags] or cands
-
-# ---- LBS 2.0: the flag slot of each day is a game mode (Plinko Drop / Maze Race, alternating),
-# the other slot stays the classic ring with emoji themes.  Comparison happens in the weekly review.
+cands = [s for s in cands if is_flags(s)] or [s for s in themes if is_flags(s)]
+want_flags = True
 GAMES = ["plinko", "maze"]
-if want_flags and os.environ.get("LBS_CLASSIC") != "1":
+ROTATION = ["plinko", "maze", "ring"]
+since = [e for e in log if e["date"] >= "2026-12-20"]
+mode = ROTATION[len(since) % len(ROTATION)]
+if mode != "ring" and os.environ.get("LBS_CLASSIC") != "1":
     names = {}
     for T_ in themes.values():
         for c, nm in T_["items"]:
             if len(c) == 3 and c.isupper(): names.setdefault(c, nm)
     names["MEX"] = "Mexico"
     games_done = [e for e in log if e.get("game")]
-    game = GAMES[len(games_done) % len(GAMES)]
+    game = mode
     N = 12 if game == "plinko" else 10
     used = {}
     for i, e in enumerate(log):
