@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-18.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-19.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -364,7 +364,7 @@
      "comments": 0
     },
     "ig": {
-     "views": 1513
+     "views": 1518
     },
     "yt": {
      "views": 949,
@@ -451,7 +451,7 @@
      "comments": 0
     },
     "ig": {
-     "views": 187
+     "views": 189
     },
     "yt": {
      "views": 109,
@@ -496,12 +496,12 @@
    },
    "stats": {
     "tt": {
-     "views": 252,
+     "views": 253,
      "likes": 11,
      "comments": 0
     },
     "ig": {
-     "views": 304
+     "views": 309
     },
     "yt": {
      "views": 983,
@@ -553,12 +553,12 @@
    },
    "stats": {
     "tt": {
-     "views": 236,
+     "views": 237,
      "likes": 4,
      "comments": 0
     },
     "ig": {
-     "views": 147
+     "views": 149
     },
     "yt": {
      "views": null
@@ -607,6 +607,63 @@
     "tiktok": "posted",
     "instagram": "posted",
     "youtube": "failed (Google re-sign-in required)"
+   },
+   "stats": {
+    "tt": {
+     "views": 256,
+     "likes": 0,
+     "comments": 0
+    },
+    "ig": {
+     "views": 178
+    },
+    "yt": null,
+    "as_of": "2026-12-19 (~24h)"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:40",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": 9,
+    "instagram": 3,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 2700,
+    "profile_views": 8,
+    "likes": 33,
+    "comments": 0,
+    "shares": 0,
+    "change_views_pct": -46.9
+   },
+   "note": "YouTube Studio still asks for Google identity confirmation (hello@peglas.com) -> no YT stats, no YT post."
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:35",
+   "slug": "mateo_maddie_gift",
+   "script": "archive/peglas_2026-12-19_mateo_maddie_gift.py",
+   "video": "videos/peglas_2026-12-19.mp4",
+   "characters": [
+    "maddie",
+    "mateo"
+   ],
+   "scene": "grid_maddie (white + red checker bands) + snow",
+   "format": "duo gag: big gift -> 'k.' -> anger -> sweet twist (pizza with no pineapple)",
+   "series": "Maddie x Mateo ship + Mateo 'k' running gag",
+   "caption": "Maddie got Mateo a big gift. He said k. Then this happened. Rate his gift 1 to 10! #pixelart #peglas #christmas #couple #leftonread",
+   "youtube_title": "Mateo said k. Then this #shorts",
+   "experiment": "first ship duo (Maddie x Mateo) since the dating-app video; callback to character lore (Maddie hates pineapple pizza); 1-10 rating as easiest number comment; grid background",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-19",
+    "time": "17:35",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "failed (Google identity confirmation required)"
    }
   }
  ]

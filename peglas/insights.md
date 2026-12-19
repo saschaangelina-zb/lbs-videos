@@ -1,5 +1,15 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-19 (run 17:23)
+- Enzo ep. 2 (POV love meter, studio_enzo checker) after ~24 h: TikTok 256 / 0 likes, IG 178 - flop like Maddie ep. 1.
+  Enzo ep. 1 (cafe set, 6 characters) is still the best IG reel (1518). Third weak video in a row on the neutral backgrounds/solo.
+  Open question: is it the neutral background, the solo shot, or just TikTok throttling the account (7-day views -47 %)?
+- TikTok 7 days: 2.7K views (-47 %), 33 likes, 0 comments, 0 shares, 8 profile views, 9 followers. IG 3 followers.
+  YouTube: still blocked by the Google identity confirmation -> no data, no post (2nd day).
+- Made "Maddie + Mateo: Christmas gifts" (grid_maddie + snow, duo scale 6): Maddie gives a big gift, Mateo: "k." (his gag),
+  Maddie: "K?! That is it?!", then a tiny box: pizza with NO pineapple, "I listened." Experiment: the ship that worked
+  (Maddie x Mateo) + callback to character lore + "Rate his gift 1 to 10" (number comment). Compare with Enzo ep. 2 (TT 256 / IG 178).
+
 ## 2026-12-18 (run 17:23)
 - No Peglas post on 17 Dec (no run). Maddie mom friend ep. 1 (street_night, scale 7) after ~48 h: TikTok 236 / 4 likes, IG 147 -
   weakest of the week. Mateo ep. 2: TT 252 / 11 likes (4.4 %), IG 304. Enzo ep. 1 still best on IG (1513).

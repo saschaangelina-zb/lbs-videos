@@ -55,6 +55,12 @@ Known ship that worked: Maddie x Mateo.
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
 - December: neutral background with snow particles, Secret Santa, "what they want for Christmas", New Year resolutions
 
+## Distribution status (19 Dec 2026)
+- 19 Dec: mateo_maddie_gift (ship duo, grid_maddie + snow) posted on TikTok + Instagram. YouTube NOT posted (2nd day):
+  Google identity confirmation for hello@peglas.com - Sascha must sign in again in the Peglas Chrome.
+  Enzo ep. 2 flopped (TT 256 / 0 likes, IG 178). Next background: studio_<key> (alternate). Next ideas: boys duo Jaylen x Blaze,
+  Skye ep. 3 (solo/duo), Sasha selfie count at Christmas, New Year resolutions (whole crew, big faces in 2 rows?).
+
 ## Distribution status (18 Dec 2026)
 - 17 Dec: no Peglas post. 18 Dec: enzo_tea (Enzo ep. 2, POV love meter, studio_enzo checker + snow) posted on TikTok + Instagram.
   YouTube NOT posted: Studio asks for a Google re-sign-in (Sascha must sign in again in the Peglas Chrome).
