@@ -113,3 +113,6 @@ Buffer liefert keine Wiedergabedauer für YouTube und keine Kommentartexte.
 
 ## 2026-12-19 – Slot 12: YouTube bewusst ausgelassen
 - TikTok (Maze) auf 12:00 geplant. YouTube ausgelassen, da letzter Upload 18.12. 21:20 und Limit 1 Upload / 24 h; 21-Uhr-Slot heute: YouTube frühestens ca. 21:22.
+
+## 2026-12-19 – Slot 21: YouTube auf 21:25 gelegt
+- TikTok (Plinko) 21:00. YouTube 21:25, da letzter Upload 18.12. 21:20 und Limit 1 Upload / 24 h. 12-Uhr-Slot morgen: YouTube auslassen.

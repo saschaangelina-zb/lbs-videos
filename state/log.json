@@ -1326,7 +1326,12 @@
   "first_out": 3.9,
   "caption": "Every round the red bins change. Comment your country – it might join the next game! 👇\n#countries #flags #plinko #lastballstanding #marblerace #satisfying #fyp",
   "yt_title": "Plinko Drop: Which Country Survives? 🏆 #shorts",
-  "status": "rendered",
-  "views": null
+  "status": "scheduled",
+  "views": null,
+  "buffer_ids": [
+   "6b26ddb28853afb10be1ed6a",
+   "6b26ddb3544619e160b99a57"
+  ],
+  "yt_due": "2026-12-19T21:25:00+01:00"
  }
 ]
