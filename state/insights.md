@@ -1,5 +1,35 @@
 # Last Ball Standing – Erkenntnisse (Wochenauswertung, neueste zuerst)
 
+## 2026-12-20 – Wochenauswertung (Slots 13.12. 21 Uhr bis 20.12. 12 Uhr, 14 Slots)
+Zahlen (Buffer, Stand 19./20.12.; 19./20.12. erst teilweise gemessen):
+- TikTok: 3'115 Views / 14 Posts (Ø 222), 35 Likes, 3 Kommentare, 1 Share, Ø Wiedergabe 7.0 s. Vorwoche 4'462 / 15 (Ø 297, 6.1 s) → −30 %.
+  Delle 15.–17.12.: 5 Videos nur 66–95 Views (Ring und Spiele gleich) → Konto-/Plattform-Effekt, nicht Inhalt. Peglas hatte ab 15.12. denselben Einbruch. Ab 17.12. wieder ~260.
+- YouTube: 3'492 Views / 7 Posts (Ø 499), 12 Likes, 0 Kommentare. Vorwoche 16'209 / 15 (Ø 1'081) → −78 %.
+  Gründe: nur noch 1 Upload/Tag (Limit) und 2 Plinko-Shorts mit 0 Views (16.12. jS4Mm-RGh28 nach 3 Tagen, 18.12. nach 1 Tag) – wie «music» am 10.12. (16 Views) und Nomi Tag 8 (34): YouTube spielt einzelne Shorts gar nicht aus. Sascha soll im YouTube Studio prüfen (Einschränkung/Verarbeitung?).
+- Top (gesamt): plinko 14.12. 1'343 (YT 1'111), zodiac_b 13.12. 1'267 (TT 693, aber nur 3.5 s), ocean 17.12. 1'125 (TT 7 Likes). Flop: maze 15.12. 66 (nur TT, YT error), plinko 16.12. 78 (+ YT 0), flowers 15.12. 966 (TT 79).
+- Spielarten (2 Wochen, TikTok Ø Views / Ø Wiedergabe; YouTube): Maze 295 / 7.4 s (YT 1'201, 1'018); Plinko 247 / 6.8 s (YT 1'108, 1'400, 1'111, 0, 0); Flaggen-Ring 244 / 6.3 s (YT Ø 1'290); Emoji-Ring 261 / 6.1 s (YT Ø ~1'000).
+  → Experiment LBS 2.0 (Hypothese: Spiele > Ring) nach 12 Spiel-Videos: neutral. Maze leicht vorne, Plinko leicht hinten; Kommentare trotz «Comment your country» nicht mehr (TT 3, YT 0 in der Woche). Sascha hat am 19.12. «nur Länder, Rotation Plinko → Maze → Ring» festgelegt.
+- Experiment «erster Rauswurf ≤ 1 s» (Ring, ab 13.12.): TT-Wiedergabe der Ring-Videos 6.6–7.8 s (Ø 7.1 ohne zodiac_b 3.5 s) statt 6.2 s → Hypothese (≥ 7 s) erfüllt, aber Tage mit wenig Views heben die Wiedergabe (kleineres, interessierteres Publikum). Bleibt.
+- Rundenlänge: Plinko erster Rauswurf ~4.0 s (alle 7), Maze 1.7 s – Maze hat die bessere Wiedergabe → Plinko-Experiment unten.
+- Melodien/Hintergründe: Ring nur noch mit Flaggen; stars (dinos, breakfast, drinks) TT 6.9–7.8 s, bokeh (zodiac_b, flowers, ocean) 3.5–7.2 s → bokeh weiter schwächster, dünne Basis.
+- Posting-Zeiten TikTok: 12 Uhr Ø 186 (Median 243), 21 Uhr Ø 259 (Median 232) – Delle verzerrt, kein klarer Unterschied → 12/21 bleiben. YouTube nur noch 21 Uhr.
+- Kommentare: Texte über Buffer nicht abrufbar (YouTube-Seite braucht Freigabe). 3 TT-Kommentare (dinos 2, plinko 20.12. 1), YouTube 0.
+
+Zuverlässigkeit: TikTok 14/14 pünktlich (1–3 Min.). YouTube 7 gesendet: 3 pünktlich (14., 15., 16.12.), 4 zu spät (13.12. +22, 17.12. +15, 18.12. +20, 19.12. +25 Min.), 1 Fehler (15.12. 12 Uhr «daily posting limit», 2 Nachhol-Versuche, liegt als error), 6× bewusst ausgelassen (12-Uhr-Slots). Keine Kanal-Trennung, alle Aufgaben-Läufe «succeeded».
+- Ursache: Limit ist seit 15.12. 1 Upload / rollende 24 h. Die Läufe planten YouTube auf «letzter Upload + 24 h + ~5 Min.» → Drift +5 Min./Tag (21:05 → 21:25), gen/yt_due.py rechnete noch mit 2/24 h.
+- Behebung: yt_due.py neu (Limit 1/24 h, nur 21-Uhr-Slot, letzter Upload + 24 h + 30 s → Drift ~1 Min./Tag; ab > 10 Min. Verspätung 1 Tag YouTube auslassen, dann wieder 21:00). Heute Abend greift das zum ersten Mal: YouTube 20.12. ausgelassen, ab 21.12. 21:00. RUNBOOK angepasst.
+
+### Änderungen ab 2026-12-20
+1. Experiment Plinko-Hook: Runde 1 läuft 1.6× schneller (games/plinko.py SPEED1) → erster Rauswurf ~2.6 s statt ~4 s. Hypothese: Plinko-TT-Wiedergabe ≥ 7.4 s und Views auf Maze-Niveau (~295). Messen an Plinko-Videos ab 21.12. (first_out im Log).
+2. Neue Flaggen-Themen für den Ring: xmasmarkets (saisonal), bigpop (bevölkerungsreichste), tricolor (Dreifarbige), sunny. Bringen auch neue Länder in die Spiele (NGA, MEX, ROU …). Saudi-Flagge bewusst nicht verwendet (Glaubensbekenntnis auf einem Ball, der «OUT» geht). Kein Thema entfernt (keines mit 3 schwachen Läufen; Emoji-Themen ruhen ohnehin).
+
+## Kanal-Vergleich (2026-12-20)
+- TikTok-Plateau überall: LBS ~230–290, Peglas ~250 (seit 15.12., −55 %), Tiny Kingdoms 210–250, Nomi ~75. Alle Kanäle hatten Mitte Dezember eine Delle → Plattform-/Saison-Effekt; Inhalte allein brechen das Plateau nicht.
+- YouTube ist auf allen Kanälen die stärkere Plattform, aber «Null-Ausspielungen» kommen überall vor (LBS 3×, Nomi Tag 8: 34 Views). Nomi: ein fehlender Tag kostete Schwung → bei LBS lieber 1 YouTube-Short täglich verlässlich als Nachhol-Posts.
+- Kommentare: Nur Aufrufe mit konkreter, sichtbarer Folge (It lives: «Comment a water drop to save it» 14.6/100 Views) oder leichte Ein-Wort-Fragen (Nomi «Can YOU touch your toes?», Peglas A-oder-B) bringen Antworten. LBS «Comment your country» bringt ~0.1/100 – die Folge («might join») ist zu vage und wird nicht sichtbar eingelöst.
+- Normville: Projekt-Dokument in diesem Lauf nicht lesbar (kein Projects-Tool).
+- Übertragbar: (1) Kommentar-Länder wirklich ins nächste Video holen und im Video zeigen («Requested by viewers») – braucht Kommentarzugriff; (2) Plinko-Hook schneller (umgesetzt); (3) YouTube-Kanal verifizieren, damit wieder 2 Shorts/Tag gehen.
+
 ## 2026-12-13 – Wochenauswertung (Slots 6.12. 12 Uhr bis 13.12. 12 Uhr)
 Zahlen (Buffer, Stand 12./13.12.; 12.12. erst ~1 Tag alt, 13.12. noch ohne Werte):
 - TikTok: 3'388 Views / 15 Posts (Ø 226), 19 Likes, 3 Kommentare, 1 Share, Ø Wiedergabe ~6.2 s. Vorwoche 5'149 / 16 (Ø 322, 7.35 s) → −34 %.

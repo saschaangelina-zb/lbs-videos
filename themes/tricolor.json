@@ -1,0 +1,44 @@
+{
+"slug": "tricolor",
+"title": "TRICOLOUR EDITION",
+"hint": "THREE STRIPES ONLY.",
+"next": "Which flags next?",
+"tags": "#flags #countryballs",
+"floaters": [
+"🏁"
+],
+"items": [
+[
+"FRA",
+"France"
+],
+[
+"ITA",
+"Italy"
+],
+[
+"IRL",
+"Ireland"
+],
+[
+"BEL",
+"Belgium"
+],
+[
+"ROU",
+"Romania"
+],
+[
+"NGA",
+"Nigeria"
+],
+[
+"GER",
+"Germany"
+],
+[
+"HUN",
+"Hungary"
+]
+]
+}

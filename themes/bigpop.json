@@ -1,0 +1,44 @@
+{
+"slug": "bigpop",
+"title": "GIANT EDITION",
+"hint": "MOST PEOPLE ONLY.",
+"next": "Which countries next?",
+"tags": "#population #countryballs",
+"floaters": [
+"🌍"
+],
+"items": [
+[
+"CHN",
+"China"
+],
+[
+"IND",
+"India"
+],
+[
+"USA",
+"USA"
+],
+[
+"IDN",
+"Indonesia"
+],
+[
+"BRA",
+"Brazil"
+],
+[
+"NGA",
+"Nigeria"
+],
+[
+"MEX",
+"Mexico"
+],
+[
+"PHI",
+"Philippines"
+]
+]
+}

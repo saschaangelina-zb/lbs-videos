@@ -1,0 +1,44 @@
+{
+"slug": "xmasmarkets",
+"title": "CHRISTMAS MARKET EDITION",
+"hint": "BEST CHRISTMAS MARKETS.",
+"next": "Which country has the best Christmas market?",
+"tags": "#christmasmarket #countryballs",
+"floaters": [
+"🎄"
+],
+"items": [
+[
+"GER",
+"Germany"
+],
+[
+"AUT",
+"Austria"
+],
+[
+"CZE",
+"Czechia"
+],
+[
+"SUI",
+"Switzerland"
+],
+[
+"POL",
+"Poland"
+],
+[
+"HUN",
+"Hungary"
+],
+[
+"FRA",
+"France"
+],
+[
+"EST",
+"Estonia"
+]
+]
+}
