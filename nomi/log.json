@@ -716,7 +716,11 @@
     "caption": "Nomi tried to put the star on her tree… but her arms are too short! What's on top of YOUR tree? #nomi #cutecreature #kawaii #fyp",
     "title": "Nomi Became the Christmas Star?! #shorts",
     "experiment": "Proven formula (prop falls in the first 0.4 s + rule of three + 'arms too short' gag) with a Christmas theme 5 days before Christmas; sweet visual punchline (she becomes the tree topper); question asks about the viewer's own tree; 8.5 s; TikTok AI label on",
-    "status": "rendering",
-    "stats": []
+    "status": "scheduled",
+    "stats": [],
+    "scheduled_for": {
+      "tiktok": "2026-12-20 18:30",
+      "youtube": "2026-12-20 18:30"
+    }
   }
 ]
