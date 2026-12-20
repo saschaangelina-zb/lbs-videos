@@ -15,6 +15,7 @@ if os.environ.get("GAME_ITEMS"):
     ITEMS = [tuple(x) for x in _j.load(open(os.environ["GAME_ITEMS"]))][:12]
 SUBTITLE = os.environ.get("GAME_SUB", "")
 BR = 30
+SPEED1 = 1.6                      # 2026-12-20 experiment: round 1 runs 1.6x faster -> first OUT ~2.5 s instead of ~4 s (hook)
 G = 2700.0
 X0, X1 = 70, 1010                 # board walls
 PEG_R = 11
@@ -68,14 +69,16 @@ class Plinko:
         self.t += dt
         if self.phase in ("intro", "warp"):
             if self.t - self.phase_t > (0.25 if self.phase == "intro" else 0.45):
-                self.phase = "drop"; self.phase_t = self.t
+                self.phase = "drop"; self.phase_t = self.t; self.ptime = 0.0
                 self.events.append((self.t, "drop", 0, 0))
             return
         if self.phase == "drop":
             for j, i in enumerate(self.order):
-                if self.state[i] == "wait" and self.t - self.phase_t > j * 0.06:
+                if self.state[i] == "wait" and self.ptime > j * 0.06:
                     self.state[i] = "fall"
-            self.physics(dt)
+            sp = SPEED1 if self.round == 1 else 1.0
+            self.ptime += dt * sp
+            self.physics(dt * sp)
             if all(self.state[i] == "bin" for i in self.order):
                 self.phase = "judge"; self.phase_t = self.t
             return
@@ -111,7 +114,7 @@ class Plinko:
             if p[0] < X0 + BR: p[0] = X0 + BR; v[0] = abs(v[0]) * 0.6
             if p[0] > X1 - BR: p[0] = X1 - BR; v[0] = -abs(v[0]) * 0.6
             if st == "fall":
-              if self.t - self.phase_t < 2.6:
+              if self.ptime < 2.6:
                 d = PEGS - p; dist = np.sqrt((d ** 2).sum(1))
                 hit = np.where(dist < BR + PEG_R)[0]
                 for h in hit:
