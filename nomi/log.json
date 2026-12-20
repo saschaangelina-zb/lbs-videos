@@ -651,7 +651,72 @@
     },
     "youtube_id": "H12ZZWgPnM4",
     "experiment": "Direct-to-viewer HAHA (viewer throws from the camera) – physical hit in the first 0.4 s as hook; rule of three (hit, dodge, own throw fails) + running gag 'arms too short' + sweet ending (snow hat, giggle); YouTube title not starting with 'Nomi'; question 'Who would win: you or Nomi?'; 8.5 s; TikTok AI label on",
-    "status": "scheduled",
+    "status": "posted",
+    "stats": [
+      {
+        "checked": "2026-12-20 15:20",
+        "tiktok": {
+          "views": 226,
+          "likes": 8,
+          "comments": 0
+        },
+        "youtube": {
+          "views": 7,
+          "likes": 2,
+          "comments": 2,
+          "avg_view_pct": 462
+        },
+        "channel": {
+          "tiktok_7d": {
+            "views": 717,
+            "profile_views": 7,
+            "likes": 21,
+            "comments": 5,
+            "shares": 0,
+            "for_you_pct": 92.6
+          },
+          "youtube_28d": {
+            "views": 7406,
+            "views_48h": 1086,
+            "watch_hours": 12.6,
+            "subscribers": 10
+          }
+        },
+        "others_youtube": {
+          "day9": 1052,
+          "day8": 42,
+          "day7": 1237,
+          "day6": 1243,
+          "day5": 730,
+          "day4": 651,
+          "day3": 1381,
+          "day2": 276,
+          "day1": 795
+        },
+        "others_tiktok": {
+          "day9": 247,
+          "day8": 89,
+          "day7": 75,
+          "day6": 86,
+          "day5": 86,
+          "day4": 72,
+          "day3": 77
+        },
+        "comments_read": [
+          "YT day10: 'awwwww', 'Nomi would win easily!'",
+          "YT day9: 'is a snowman and cute'"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "date": "2026-12-20",
+    "idea": "Nomi's tree needs a star: tiny Christmas tree drops in; arms too short – throw 1 not high enough, star falls back into her arms ('Almost…'); throw 2 with a hop lands on top ('Yes!!'), wobbles, tips off and bonks her head ('Nooo!' *bonk*); ears down 'One more try…', mega hop, star flies out of frame ('…Where did it go?') and lands on HER head; tree lights twinkle on: '…I'm the star now!'",
+    "caption": "Nomi tried to put the star on her tree… but her arms are too short! What's on top of YOUR tree? #nomi #cutecreature #kawaii #fyp",
+    "title": "Nomi Became the Christmas Star?! #shorts",
+    "experiment": "Proven formula (prop falls in the first 0.4 s + rule of three + 'arms too short' gag) with a Christmas theme 5 days before Christmas; sweet visual punchline (she becomes the tree topper); question asks about the viewer's own tree; 8.5 s; TikTok AI label on",
+    "status": "rendering",
     "stats": []
   }
 ]
