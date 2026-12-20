@@ -55,6 +55,12 @@ Known ship that worked: Maddie x Mateo.
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
 - December: neutral background with snow particles, Secret Santa, "what they want for Christmas", New Year resolutions
 
+## Distribution status (20 Dec 2026)
+- 20 Dec: jaylen_blaze_date (boys duo vote, studio_boys + snow) posted on TikTok + Instagram. YouTube NOT posted (3rd day):
+  Google identity confirmation for hello@peglas.com - Sascha must sign in again in the Peglas Chrome.
+  Next background: grid_<key>. Next ideas: Sasha selfie count at Christmas, Skye ep. 3, New Year resolutions,
+  one test in a richer set (cafe) to compare with the neutral backgrounds (all ~250 on TT since 15 Dec).
+
 ## Distribution status (19 Dec 2026)
 - 19 Dec: mateo_maddie_gift (ship duo, grid_maddie + snow) posted on TikTok + Instagram. YouTube NOT posted (2nd day):
   Google identity confirmation for hello@peglas.com - Sascha must sign in again in the Peglas Chrome.

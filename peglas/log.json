@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-19.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-20.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -563,7 +563,7 @@
     "yt": {
      "views": null
     },
-    "as_of": "2026-12-18 (~48h online)"
+    "as_of": "2026-12-20"
    }
   },
   {
@@ -615,10 +615,10 @@
      "comments": 0
     },
     "ig": {
-     "views": 178
+     "views": 179
     },
     "yt": null,
-    "as_of": "2026-12-19 (~24h)"
+    "as_of": "2026-12-20 (~48h)"
    }
   },
   {
@@ -661,6 +661,63 @@
    "posted": {
     "date": "2026-12-19",
     "time": "17:35",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "failed (Google identity confirmation required)"
+   },
+   "stats": {
+    "tt": {
+     "views": 261,
+     "likes": 3,
+     "comments": 0
+    },
+    "ig": {
+     "views": 209
+    },
+    "yt": null,
+    "as_of": "2026-12-20 (~24h)"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:30",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": 9,
+    "instagram": 3,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 2300,
+    "profile_views": 9,
+    "likes": 27,
+    "comments": 0,
+    "shares": 0,
+    "change_views_pct": -55.4
+   },
+   "note": "YouTube Studio still asks for Google identity confirmation (hello@peglas.com) -> no YT stats, no YT post (3rd day)."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:40",
+   "slug": "jaylen_blaze_date",
+   "script": "archive/peglas_2026-12-20_jaylen_blaze_date.py",
+   "video": "videos/peglas_2026-12-20.mp4",
+   "characters": [
+    "jaylen",
+    "blaze"
+   ],
+   "scene": "studio_boys (pastel blue checker) + snow",
+   "format": "POV vote: two boys compete to be your Christmas date (trophy vs fireworks vs half-eaten pizza)",
+   "series": "Jaylen competition gag + Blaze steals food gag (boys duo)",
+   "caption": "Jaylen and Blaze both want to be your Christmas date. Who gets your yes? #pixelart #peglas #christmas #pov #boyfriend",
+   "youtube_title": "Jaylen or Blaze? #shorts",
+   "experiment": "first boys duo since 10 Dec; A-or-B vote (one-word comment) aimed at the female audience; question in the title from frame 1",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-20",
+    "time": "17:40",
     "tiktok": "posted",
     "instagram": "posted",
     "youtube": "failed (Google identity confirmation required)"

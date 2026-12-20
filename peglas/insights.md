@@ -1,5 +1,18 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-20 (run 17:23)
+- Maddie x Mateo gift (ship duo, grid_maddie) after ~24 h: TikTok 261 / 3 likes, IG 209 - slightly above Enzo ep. 2 (256 / 179)
+  and Maddie ep. 1 (237 / 149), but still far below the cafe/street videos of early December (IG 950-1518).
+- TikTok 7 days: 2.3K views (-55 %), 27 likes, 0 comments, 0 shares, 9 profile views, 9 followers. IG 3 followers.
+  Every video since 15 Dec sits at ~250 on TikTok (not even the old 650 test pool) -> account-level throttling or the
+  neutral-background look; 0 comments for 7 days despite questions on screen.
+- YouTube: Google identity confirmation still blocks Studio (3rd day) - our strongest platform is unused. Sascha must sign in.
+- Made "Jaylen or Blaze? Your Christmas date" (studio_boys + snow, boys duo scale 6): Jaylen brings a trophy ("I won this.
+  For you."), Blaze fireworks, escalation, Blaze brought pizza ... half of it. Experiment: A-or-B vote as the easiest
+  one-word comment + boys "as seen by girls". Compare with Maddie x Mateo (TT 261 / IG 209).
+- Next week idea: test one video back in a story set (cafe/winter_street style that won early Dec) vs. neutral background,
+  to separate "background" from "throttling".
+
 ## 2026-12-19 (run 17:23)
 - Enzo ep. 2 (POV love meter, studio_enzo checker) after ~24 h: TikTok 256 / 0 likes, IG 178 - flop like Maddie ep. 1.
   Enzo ep. 1 (cafe set, 6 characters) is still the best IG reel (1518). Third weak video in a row on the neutral backgrounds/solo.
