@@ -1,5 +1,15 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-21 (run 17:23)
+- Jaylen x Blaze (boys duo vote, studio_boys) after ~24 h: TikTok 262 / 1 like, IG 223 - same ~250 plateau as every video
+  since 15 Dec; Maddie x Mateo now TT 262 / IG 210. 0 comments again, the A-or-B vote did not trigger comments either.
+- TikTok 7 days: 2.5K views (-50.5 %), 30 likes, 0 comments, 0 shares, 9 profile views. IG 3 followers, 36 posts.
+- YouTube: Google identity confirmation still blocks Studio (4th day) - no data, no post.
+- Made "Skye: 5 min away - ep. 3, Christmas dinner" (cafe set, Maddie + Skye, scale 6): clock 7:00 PM -> 11:59 PM, Skye texts
+  excuses ("On the bus!", "Choosing shoes."), cocoa freezes, Maddie falls asleep, Skye slides in sparkling: "Am I early?".
+  Experiment (planned 20 Dec): story set instead of neutral background, with our best series. If it clearly beats ~250 TT /
+  ~210 IG, the neutral background is part of the problem; if not, it is account-level throttling.
+
 ## 2026-12-20 (run 17:23)
 - Maddie x Mateo gift (ship duo, grid_maddie) after ~24 h: TikTok 261 / 3 likes, IG 209 - slightly above Enzo ep. 2 (256 / 179)
   and Maddie ep. 1 (237 / 149), but still far below the cafe/street videos of early December (IG 950-1518).

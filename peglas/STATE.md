@@ -49,11 +49,17 @@ Known ship that worked: Maddie x Mateo.
 
 ## Series / ideas backlog (update this)
 - Enzo falls in love every single day (ep. 1 cafe 11 Dec, ep. 2 POV love meter/tea 18 Dec)
-- Skye: 5 min away (done: snow 7 Dec, Secret Santa 14 Dec; next: at the cinema, at her own birthday, the bus leaves …)
+- Skye: 5 min away (done: snow 7 Dec, Secret Santa 14 Dec, Christmas dinner/cafe 21 Dec; next: at the cinema, at her own birthday, the bus leaves …)
 - Mateo replies 3 days later (ep. 1 playlist 8 Dec, ep. 2 snowman 15 Dec) · Blaze steals your food · Sasha selfie count · Kenzo rates outfits · Maddie the mom friend (ep. 1 bag/night out 16 Dec)
 - Which one is your type? (girls / boys) · Tag the friend who… · Which one are you on Monday / at a party / at 3 am
 - Girls group chat · Dating-app ships, vote · Red/green flags · Pause the video (pick a character) – keep short
 - December: neutral background with snow particles, Secret Santa, "what they want for Christmas", New Year resolutions
+
+## Distribution status (21 Dec 2026)
+- 21 Dec: skye_dinner (Skye ep. 3, Maddie + Skye, cafe set = background test) posted on TikTok + Instagram. YouTube NOT posted
+  (4th day): Google identity confirmation for hello@peglas.com - Sascha must sign in again in the Peglas Chrome.
+  Compare with the ~250 TT / ~210 IG plateau of the neutral backgrounds. Next ideas: Sasha selfie count at Christmas,
+  New Year resolutions, Mateo ep. 3. Next neutral background: grid_<key>.
 
 ## Distribution status (20 Dec 2026)
 - 20 Dec: jaylen_blaze_date (boys duo vote, studio_boys + snow) posted on TikTok + Instagram. YouTube NOT posted (3rd day):
