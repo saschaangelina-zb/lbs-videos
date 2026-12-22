@@ -1703,5 +1703,21 @@
    "6b2a53c50a319e7d2287752c"
   ],
   "yt_skipped": "YouTube nur im 21-Uhr-Slot (24h-Limit)"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "21",
+  "theme": "xmasmarkets",
+  "file": "videos/lbs_20261222_21_xmasmarkets.mp4",
+  "seed": 42059,
+  "gg": 0.9,
+  "melody": "mountain",
+  "bg": "dots",
+  "round_s": 19.1,
+  "first_out": 0.9,
+  "caption": "Best christmas markets. Comment your favorite 👇\n#christmasmarket #countryballs #lastballstanding #marblerace #satisfying #fyp",
+  "yt_title": "Who Wins? Christmas Market Edition 🏆 #shorts",
+  "status": "rendered",
+  "views": null
  }
 ]
