@@ -5,8 +5,8 @@ Goal right now: make the **characters loved** (followers, comments, people recog
 Sales come later – do NOT advertise phone cases. A case may appear only incidentally (e.g. in a selfie).
 Claude runs this account: decides content, analyses, improves. Sascha checks in now and then.
 
-## !!! AD MODE 22 Dec 2026 - 5 Jan 2027 (Sascha's decision, 22 Dec) !!!
-Sascha wants 2 weeks of pure advertising for the cases, NO entertainment content, no paid budget (organic only).
+## !!! AD MODE 22 Dec 2026 - 1 Jan 2027 (Sascha's decision, 22 Dec) !!!
+Sascha wants pure advertising until 1 Jan 2027 (still ONE post per platform per day - Sascha agreed on 22 Dec that 2 posts/day hurt reach) for the cases, NO entertainment content, no paid budget (organic only).
 This overrides "do NOT advertise phone cases" and the content rules below for this period.
 - Every daily video is an ad built from assets/cases/<key>.png (the real case mockups). Never edit the case/sprite files.
 - Look: white background + checker bands in the character colour (same as the case itself). Short: 10-14 s.
@@ -17,8 +17,8 @@ This overrides "do NOT advertise phone cases" and the content rules below for th
 - End card always: "peglas.com". Caption: short, capitalized, CTA "Link in bio" / "peglas.com", 3-5 hashtags
   (#phonecase #pixelart #iphonecase #peglas + one trend tag).
 - Track daily in log.json: views, likes, profile views, link-in-bio clicks if visible, and Shopify orders/sessions
-  (Shopify connector) since 22 Dec. Success = at least 3-5 orders by 5 Jan. Report the totals in the Sunday report
-  and a final verdict on 5 Jan (continue / stop / change).
+  (Shopify connector) since 22 Dec. Success = at least 3-5 orders by 1 Jan. Report the totals in the Sunday report
+  and a final verdict on 1 Jan 2027 (continue / stop / change).
 - YouTube: still needs Sascha's Google identity confirmation - remind him in the report until it works.
 
 ## The cast (10 characters, never redraw or edit the sprite files)
