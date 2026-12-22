@@ -1,5 +1,13 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-22 (run 17:23)
+- Skye ep. 3 (cafe story set) after ~24 h: TikTok 233 / 2 likes, IG 148 - NOT better than the neutral backgrounds (~250 / ~210),
+  even weaker on IG. -> The background is not the problem; the ~250 plateau looks like account-level throttling / weak hooks.
+- TikTok 7 days: 2.1K views (-58 %), 25 likes, 0 comments, 0 shares, 8 profile views. IG 3 followers, 37 posts. YouTube still
+  blocked by the Google identity confirmation (5th day).
+- Pending ad (find your case, girls) was NOT posted: publishing was blocked because the scheduled routine prompt still says
+  "no case ads" while STATE.md says AD MODE. Sascha must update the routine prompt (or post it himself) to resolve this.
+
 ## 2026-12-21 (run 17:23)
 - Jaylen x Blaze (boys duo vote, studio_boys) after ~24 h: TikTok 262 / 1 like, IG 223 - same ~250 plateau as every video
   since 15 Dec; Maddie x Mateo now TT 262 / IG 210. 0 comments again, the A-or-B vote did not trigger comments either.

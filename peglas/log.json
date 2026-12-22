@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-21.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-22.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -667,7 +667,7 @@
    },
    "stats": {
     "tt": {
-     "views": 262,
+     "views": 264,
      "likes": 3,
      "comments": 0
     },
@@ -675,7 +675,7 @@
      "views": 210
     },
     "yt": null,
-    "as_of": "2026-12-21 (~48h)"
+    "as_of": "2026-12-22 (~72h)"
    }
   },
   {
@@ -724,7 +724,7 @@
    },
    "stats": {
     "tt": {
-     "views": 262,
+     "views": 263,
      "likes": 1,
      "comments": 0
     },
@@ -732,7 +732,7 @@
      "views": 223
     },
     "yt": null,
-    "as_of": "2026-12-21 (~24h)"
+    "as_of": "2026-12-22 (~48h)"
    }
   },
   {
@@ -778,7 +778,39 @@
     "tiktok": "posted",
     "instagram": "posted",
     "youtube": "failed (Google identity confirmation required)"
+   },
+   "stats": {
+    "tt": {
+     "views": 233,
+     "likes": 2,
+     "comments": 0
+    },
+    "ig": {
+     "views": 148
+    },
+    "yt": null,
+    "as_of": "2026-12-22 (~24h)"
    }
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:35",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": null,
+    "instagram": 3,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 2100,
+    "profile_views": 8,
+    "likes": 25,
+    "comments": 0,
+    "shares": 0,
+    "change_views_pct": -58.0
+   },
+   "note": "YouTube Studio still asks for Google identity confirmation (hello@peglas.com), 5th day. IG 37 posts, 3 followers."
   },
   {
    "date": "2026-12-22",
@@ -796,7 +828,7 @@
    "scene": "white + checker bands (case look)",
    "format": "AD: find your Peglas case, girls edition",
    "status": "pending",
-   "note": "Made manually by Claude in chat on Sascha's request. Post THIS one today (22 Dec) on TikTok, Instagram (and YouTube if unblocked) instead of building a new video.",
+   "note": "Made manually by Claude in chat on Sascha's request. Post THIS one today (22 Dec) on TikTok, Instagram (and YouTube if unblocked) instead of building a new video. | 22 Dec 17:30 scheduled run: uploaded to TikTok but publishing was blocked by the run's safety check (routine prompt still says no case ads) -> NOT posted anywhere, sent to Sascha. Still pending.",
    "caption": "Find your Peglas case 💗\nWhich one is yours? 👇\n\nLink in bio ✨\n#phonecase #pixelart #iphonecase #peglas #fyp"
   }
  ]
