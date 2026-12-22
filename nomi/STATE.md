@@ -28,3 +28,4 @@ Nomi should become a lovable mascot: every video shows Nomi doing something SWEE
 
 ## Posting-Zeit
 18:30 Europe/Zurich (start, re-evaluate after day 5).
+- Day 013 (2026-12-22): the present – gift box drops into her arms ('A present!'), shake 1 'Is it… a cookie?', shake 2 at her ear '…A BIG cookie?!', reads the tag, holds it out to the camera: 'It's for YOU!' – lid pops off (BOING), heart burst, 'Merry Christmas!' (8.5 s, engine/day013_*.py). Gift = own cubes (box/lid/ribbons, torus bow, tag) under an empty 'gift' with child empty 'lidE'; hold at (0,-1.25,0.28) scale 1.25 keeps the mouth visible; offer pos (0,-2.6,0.42) – higher covers her eyes. Render ~30–40 s/frame today → start rendering by 15:30 at the latest.
