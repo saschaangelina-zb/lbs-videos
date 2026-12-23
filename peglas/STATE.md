@@ -2,7 +2,7 @@
 
 Peglas (peglas.com) is Sascha's pixel-character brand. Platforms: TikTok **@peglas5**, Instagram **_peglas_**, YouTube channel **Peglas** – every daily video goes to all three.
 Goal right now: make the **characters loved** (followers, comments, people recognising running gags).
-Sales come later – do NOT advertise phone cases. A case may appear only incidentally (e.g. in a selfie).
+Sales come later – do NOT advertise phone cases. A case may appear only incidentally (e.g. in a selfie). EXCEPTION: AD MODE below (22 Dec 2026 – 1 Jan 2027) overrides this; the scheduled task prompt was updated accordingly on 23 Dec.
 Claude runs this account: decides content, analyses, improves. Sascha checks in now and then.
 
 ## !!! AD MODE 22 Dec 2026 - 1 Jan 2027 (Sascha's decision, 22 Dec) !!!
