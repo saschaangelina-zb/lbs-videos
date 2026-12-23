@@ -39,6 +39,8 @@ Nomi should become a lovable mascot: every video shows Nomi doing something SWEE
 - Recurring formats to build a fan base: series ("Nomi tries…", "Nomi's first…"), a repeat ritual (Good night from Nomi in the bedroom), viewer wishes ("You asked, so Nomi…"), and later a tiny friend character.
 - Sascha 2026-12-23: NO stars stuck on/around Nomi anymore (inner jelly stars and attached stardust are removed in concept.py/anim.py/worlds.py; free stardust only in the night world's background; snow falls only behind her).
 
+- Day 014 (2026-12-23, kitchen): hot cocoa – mug drops into her arms ('Cocoa!'), sip 'HOT HOT HOT!', blow + sip 'Still hot!', giant BLOW shoots the marshmallow onto her head *plop*, cocoa mustache '…Perfect.' (8.5 s, engine/day014_*.py). Mug = empty 'mug' scale 1.6 (hold (0,-1.48,0.40), sip (0,-1.42,0.60)); marshmallow follows mug.matrix_world @ M_LOCAL until launch; mustache = two flattened brown spheres at z 0.885 parented to root; anim writes track_*.json (screen pos of mug/mouth) for steam + blow puffs in compose. ~25 s/frame in the kitchen world.
+
 ## Posting-Zeit
 18:30 Europe/Zurich (start, re-evaluate after day 5).
 - Day 013 (2026-12-22): the present – gift box drops into her arms ('A present!'), shake 1 'Is it… a cookie?', shake 2 at her ear '…A BIG cookie?!', reads the tag, holds it out to the camera: 'It's for YOU!' – lid pops off (BOING), heart burst, 'Merry Christmas!' (8.5 s, engine/day013_*.py). Gift = own cubes (box/lid/ribbons, torus bow, tag) under an empty 'gift' with child empty 'lidE'; hold at (0,-1.25,0.28) scale 1.25 keeps the mouth visible; offer pos (0,-2.6,0.42) – higher covers her eyes. Render ~30–40 s/frame today → start rendering by 15:30 at the latest.

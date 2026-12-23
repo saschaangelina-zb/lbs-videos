@@ -866,11 +866,76 @@
   "caption": "Nomi found a present… and it's for YOU! What do you hope is inside? #nomi #cutecreature #kawaii #fyp",
   "title": "Nomi Has a Present for YOU #shorts",
   "experiment": "Proven formula (prop drops in within 0.4 s + rule of three) with a direct-to-viewer SWEET payoff (like day 6 hug, best YT like rate): the present is for the viewer; callback to day 12 (cookie); Christmas 3 days ahead; question invites one-word guesses; 8.5 s; TikTok AI label on",
-  "status": "scheduled",
-  "stats": [],
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-23 15:30",
+    "tiktok": {
+     "views": 254,
+     "likes": 4,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 8,
+     "likes": 2,
+     "comments": 2,
+     "avg_view_pct": 181
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": "1.2K (+656, +124.5 %)",
+      "profile_views": 7,
+      "likes": 35,
+      "comments": 4,
+      "shares": 0,
+      "for_you_pct": 95.9
+     },
+     "youtube_28d": {
+      "views": 7453,
+      "views_48h": 30,
+      "watch_hours": 12.7,
+      "subscribers": 10
+     }
+    },
+    "others_tiktok": {
+     "day12": 227,
+     "day11": 233,
+     "day10": 229,
+     "day9": 248
+    },
+    "others_youtube": {
+     "day12": 10,
+     "day11": 3,
+     "day10": 6,
+     "day9": 1044,
+     "day8": 45
+    },
+    "comments_new": [
+     "YT day 13: 'thank you nomi!!'",
+     "YT day 13: 'yes'",
+     "YT day 12: 'Its okay Nomi deserves all cookies'"
+    ]
+   }
+  ],
   "scheduled_for": {
    "tiktok": "2026-12-22 18:30",
    "youtube": "2026-12-22 18:30"
   }
+ },
+ {
+  "day": 14,
+  "date": "2026-12-23",
+  "world": "kitchen",
+  "idea": "Hot cocoa (kitchen world): a mug of cocoa drops into Nomi's arms ('Cocoa!'); sip 1 -> 'HOT HOT HOT!' (ears flap, jitter hops); blows on it, sip 2 -> 'Still hot!'; giant BLOW -> the marshmallow shoots out and lands on her head *plop*; sip 3 -> cocoa mustache, happy closed eyes: '…Perfect.'",
+  "caption": "Nomi made hot cocoa… but it's SO hot! How do YOU like your cocoa? #nomi #cutecreature #kawaii #fyp",
+  "title": "Hot Cocoa Is TOO HOT for Nomi #shorts",
+  "youtube_id": "IzvbXXVUTwk",
+  "scheduled_for": {
+   "tiktok": "2026-12-23 18:30",
+   "youtube": "2026-12-23 18:30"
+  },
+  "experiment": "First video in a new world (kitchen) – first visual change of the opening frame since day 1; proven prop drop in 0.4 s + rule of three (hot, still hot, giant blow) + marshmallow plop + sweet cocoa-mustache payoff; question about the viewer's cocoa; 8.5 s; TikTok AI label on",
+  "status": "scheduled",
+  "stats": []
  }
 ]
