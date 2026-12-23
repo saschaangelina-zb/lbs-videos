@@ -26,6 +26,19 @@ Nomi should become a lovable mascot: every video shows Nomi doing something SWEE
 - Platforms: TikTok + YouTube Shorts, posted automatically at the best time (Sascha 2026-12-09).
 - Day 002 (2026-12-10): first snow – flake lands on her nose, cross-eyed, giant glitter sneeze "ACHOO!", "Bless you, Nomi." (8 s, engine/day002_*.py). Nomi is "her".
 
+## Nomi's worlds (Sascha 2026-12-23: more variety, Nomi experiences funny + sweet things in different worlds; goal: the most loved mascot on the internet)
+- engine/worlds.py: `exec(open(os.path.join(HERE, "worlds.py")).read()); set_world("snow")` right after exec(anim.py); call `world_tick(t)` every frame (snow falls, bubbles rise, fairy lights twinkle). Preview: `WORLD=snow python3 world_preview.py out.png` (~20 s at 360x640).
+- Worlds (lens 38 = wider shot so the world reads; props at x > ±1.3 stay visible):
+  - bedroom – cozy room at night: rug, window with moon, bed, lamp, fairy lights. Ideas: bedtime, pillow fight with the pillow, monster under the bed is a sock, good-night ritual, can't reach the light switch.
+  - snow – snowy forest clearing at dusk, pine trees, falling snow. Ideas: sledding (rolls instead), snow angel (too round), catching snowflakes on the tongue, building an igloo.
+  - kitchen – Nomi on the kitchen table: giant cocoa mug, cookies. Ideas: baking (flour explosion), falls into the marshmallows, tries to drink cocoa bigger than her, pancake flip lands on her head.
+  - bath – bubble bath: foam, rubber duck, rising soap bubbles. Ideas: blows a bubble and floats away in it, duck friendship/jealousy, bubble beard, sneezes foam.
+  - meadow – sunny spring meadow, flowers, clouds. Ideas: butterfly lands on her nose, smells a flower and sneezes petals, rolls down the hill, cloud shapes ("that one is me!").
+  - night – the original starry stage (only for special/emotional moments).
+- Rotation rules: never the same world two days in a row; every world at most 2× per week; pick the idea that fits the world; mention the world in title/thumbnail (first frame shows the set). New worlds may be added to worlds.py (own simple shapes only; never touch Nomi).
+- Recurring formats to build a fan base: series ("Nomi tries…", "Nomi's first…"), a repeat ritual (Good night from Nomi in the bedroom), viewer wishes ("You asked, so Nomi…"), and later a tiny friend character.
+- Sascha 2026-12-23: NO stars stuck on/around Nomi anymore (inner jelly stars and attached stardust are removed in concept.py/anim.py/worlds.py; free stardust only in the night world's background; snow falls only behind her).
+
 ## Posting-Zeit
 18:30 Europe/Zurich (start, re-evaluate after day 5).
 - Day 013 (2026-12-22): the present – gift box drops into her arms ('A present!'), shake 1 'Is it… a cookie?', shake 2 at her ear '…A BIG cookie?!', reads the tag, holds it out to the camera: 'It's for YOU!' – lid pops off (BOING), heart burst, 'Merry Christmas!' (8.5 s, engine/day013_*.py). Gift = own cubes (box/lid/ribbons, torus bow, tag) under an empty 'gift' with child empty 'lidE'; hold at (0,-1.25,0.28) scale 1.25 keeps the mouth visible; offer pos (0,-2.6,0.42) – higher covers her eyes. Render ~30–40 s/frame today → start rendering by 15:30 at the latest.

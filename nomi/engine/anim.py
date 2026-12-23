@@ -69,6 +69,7 @@ for o in list(sc.objects):
     if mn.startswith("dust"):
         r = math.hypot(o.location.x, o.location.y - 0.4)
         if r > 1.3: continue          # floating stardust stays in the world
+        bpy.data.objects.remove(o, do_unlink=True); continue   # no stars stuck on Nomi (Sascha 2026-12-23)
     if mn in ("eye", "iris", "hl"):
         parent_keep(o, eyeL if o.location.x < 0 else eyeR)
     elif mn in ("ear", "earin"):

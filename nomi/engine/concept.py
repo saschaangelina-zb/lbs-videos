@@ -124,8 +124,8 @@ for i in range(70):
                                           location=(r*math.cos(a), r*math.sin(a)*0.6 + 0.4, z))
     bpy.context.object.data.materials.append(random.choice(DUST))
 
-# ---- tiny stars inside the jelly (particle DNA)
-for i in range(160):
+# ---- tiny stars inside the jelly: REMOVED (Sascha 2026-12-23: no stars stuck on Nomi)
+for i in range(0):
     th = random.uniform(0, 2*math.pi); ph = math.acos(random.uniform(-1, 1)); r = 1.025
     x = r*math.sin(ph)*math.cos(th); y = r*math.sin(ph)*math.sin(th); z = r*math.cos(ph)
     x *= 1.05 + 0.10*max(0, -z); y *= 0.95 + 0.08*max(0, -z); z = 1.0 + z*0.92

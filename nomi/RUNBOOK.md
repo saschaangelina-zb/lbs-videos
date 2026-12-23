@@ -9,3 +9,7 @@ texts, timings and sounds. Root empty `root` (squash/hop/tilt), `eyeL/eyeR` (sca
    Run in the background (nohup) and wait with sleeps under 10 min.
 3. `FRAMES_DIR=frames python3 dayNNN_compose.py` -> nomi_dayNNN.mp4 (text style: Fredoka, white/lilac fill, thick dark-violet outline, soft glow).
 4. Upload version < 3.6 MB: 720x1280 2-pass H.264 at ~3.2 MB (see itlives runbook formula).
+
+0. WORLD FIRST: pick today's world from STATE.md «Nomi's worlds» (not the same as yesterday, see log.json field `world`), then an idea that fits it.
+   In dayNNN_anim.py: after exec(anim.py) call `exec(open(os.path.join(HERE, "worlds.py")).read()); set_world("<world>")`, and `world_tick(t)` in the frame loop.
+   Log the world in log.json (`"world": "<name>"`).
