@@ -1756,5 +1756,31 @@
    "6b2ba565b205fc5c2e39161d"
   ],
   "yt_skipped": "YouTube nur im 21-Uhr-Slot (24h-Limit)"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "21",
+  "theme": "maze",
+  "game": "maze",
+  "countries": [
+   "UKR",
+   "CHL",
+   "AUT",
+   "USA",
+   "THA",
+   "TUR",
+   "ARG",
+   "FRA",
+   "VNM",
+   "GBR"
+  ],
+  "file": "videos/lbs_20261223_21_maze.mp4",
+  "seed": 44007,
+  "round_s": 19.8,
+  "first_out": 1.7,
+  "caption": "The lava monster eats the last one 👀 Comment your country – it might join the next game! 👇\n#countries #flags #mazegame #lastballstanding #marblerace #satisfying #fyp",
+  "yt_title": "Maze Race: Which Country Escapes? 🏆 #shorts",
+  "status": "rendered",
+  "views": null
  }
 ]
