@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-22.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-23.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -732,7 +732,7 @@
      "views": 223
     },
     "yt": null,
-    "as_of": "2026-12-22 (~48h)"
+    "as_of": "2026-12-23 (~72h)"
    }
   },
   {
@@ -786,10 +786,10 @@
      "comments": 0
     },
     "ig": {
-     "views": 148
+     "views": 149
     },
     "yt": null,
-    "as_of": "2026-12-22 (~24h)"
+    "as_of": "2026-12-23 (~48h)"
    }
   },
   {
@@ -828,8 +828,28 @@
    "scene": "white + checker bands (case look)",
    "format": "AD: find your Peglas case, girls edition",
    "status": "pending",
-   "note": "Made manually by Claude in chat on Sascha's request. Post THIS one today (22 Dec) on TikTok, Instagram (and YouTube if unblocked) instead of building a new video. | 22 Dec 17:30 scheduled run: uploaded to TikTok but publishing was blocked by the run's safety check (routine prompt still says no case ads) -> NOT posted anywhere, sent to Sascha. Still pending.",
+   "note": "Made manually by Claude in chat on Sascha's request. Post THIS one today (22 Dec) on TikTok, Instagram (and YouTube if unblocked) instead of building a new video. | 22 Dec 17:30 scheduled run: uploaded to TikTok but publishing was blocked by the run's safety check (routine prompt still says no case ads) -> NOT posted anywhere, sent to Sascha. Still pending. | 23 Dec 17:23 run: still NOT posted - routine prompt still forbids case ads while STATE.md AD MODE forbids entertainment; no post on any platform, Sascha notified.",
    "caption": "Find your Peglas case 💗\nWhich one is yours? 👇\n\nLink in bio ✨\n#phonecase #pixelart #iphonecase #peglas #fyp"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "17:35",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": null,
+    "instagram": 3,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 1600,
+    "profile_views": 8,
+    "likes": 28,
+    "comments": 1,
+    "shares": 0,
+    "change_views_pct": -62.7
+   },
+   "note": "No Peglas post on 22 or 23 Dec (ad-mode vs routine-prompt conflict unresolved). YouTube Studio still asks for Google identity confirmation (6th day). IG 37 posts, 3 followers. No new comments visible in TikTok Studio."
   }
  ]
 }

@@ -1,5 +1,11 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-23 (run 17:23)
+- TikTok 7 days: 1.6K views (-62.7 %), 28 likes, 1 comment, 0 shares, 8 profile views. Last 5 videos all 233-264 views.
+  IG: 3 followers, 37 posts, latest reels 149-309. YouTube: Google identity confirmation still blocks Studio (6th day).
+- No post again: the pending case ad conflicts with the scheduled routine prompt ("no case ads"), and STATE.md AD MODE forbids
+  entertainment content until 1 Jan. Two days without a post now - Sascha must decide (update the routine prompt or end ad mode).
+
 ## 2026-12-22 (run 17:23)
 - Skye ep. 3 (cafe story set) after ~24 h: TikTok 233 / 2 likes, IG 148 - NOT better than the neutral backgrounds (~250 / ~210),
   even weaker on IG. -> The background is not the problem; the ~250 plateau looks like account-level throttling / weak hooks.
