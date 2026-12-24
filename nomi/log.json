@@ -935,7 +935,71 @@
    "youtube": "2026-12-23 18:30"
   },
   "experiment": "First video in a new world (kitchen) – first visual change of the opening frame since day 1; proven prop drop in 0.4 s + rule of three (hot, still hot, giant blow) + marshmallow plop + sweet cocoa-mustache payoff; question about the viewer's cocoa; 8.5 s; TikTok AI label on",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-24 15:30",
+    "tiktok": {
+     "views": 73,
+     "likes": 1,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 5,
+     "likes": 1,
+     "comments": 1,
+     "avg_view_pct": 290
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": "1.4K (+775, +128.1 %)",
+      "profile_views": 8,
+      "likes": 40,
+      "comments": 1,
+      "shares": 1,
+      "for_you_pct": 97.5
+     },
+     "youtube_28d": {
+      "views": 7445,
+      "views_48h": 20,
+      "watch_hours": 12.6,
+      "subscribers": 10
+     }
+    },
+    "others_tiktok": {
+     "day13": 254,
+     "day12": 227,
+     "day11": 233,
+     "day10": 229
+    },
+    "others_youtube": {
+     "day13": 8,
+     "day12": 10,
+     "day11": 3,
+     "day10": 6,
+     "day9": 1045,
+     "day8": 46
+    },
+    "comments_new": [
+     "YT day 14: 'nomi got a home now??'"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 15,
+  "date": "2026-12-24",
+  "world": "bedroom",
+  "idea": "Waiting for Santa (bedroom, Christmas Eve): her pink knit hat from day 7 drops onto her head ('Waiting for Santa…'); she nods off -> jolts awake 'I'm up!'; nods deeper -> 'Still up!!'; third time she melts into a sleepy blob, z's + dream bubbles ('Zzz…'); a present drops onto the rug next to her *jingle*, ear twitch, sleepy smile: 'Merry Christmas, Nomi.'",
+  "caption": "Nomi tried SO hard to stay up for Santa… Did YOU stay up for Santa? #nomi #cutecreature #kawaii #fyp",
+  "title": "Waiting for Santa in Nomi's Room… Zzz #shorts",
+  "experiment": "First bedroom-world video: proven sleepy formula (day 4) + callback props (day 7 knit hat drops on her head in 0.4 s, day 13 present drops while she sleeps); answers the YT comment 'nomi got a home now??'; Christmas Eve; title without 'Nomi' opener and naming the set; question 'Did YOU stay up for Santa?'; 8.5 s; TikTok AI label on",
   "status": "scheduled",
-  "stats": []
+  "stats": [],
+  "youtube_id": "tqui2QW3xVk",
+  "scheduled_for": {
+   "tiktok": "2026-12-24 18:30",
+   "youtube": "2026-12-24 18:30"
+  }
  }
 ]
