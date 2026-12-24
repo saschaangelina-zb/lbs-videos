@@ -1,5 +1,16 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-24 (run 17:23)
+- Today's ad (find your case, girls) was already posted on TikTok + Instagram at 13:42 from the chat -> no second post today.
+  YouTube Studio still blocked by the Google identity confirmation (7th day).
+- Ad after ~4 h: TikTok 237 / 3 likes / 0 comments (same ~250 plateau as entertainment); Instagram only 2 views (!) - check
+  tomorrow whether IG held the reel back (link/sales caption?) or it is just slow.
+- TikTok 7 days: 1.4K views (-64.7 %), 16 likes, 1 comment, 0 shares, 8 profile views. Search terms: "pixel art logo de
+  téléphone", "pixel characters website" -> phone-case intent exists in search.
+- Shopify since 22 Dec: 0 orders, 2 sessions. Ad phase target (3-5 orders by 4 Jan) is far away.
+- Next ad (25 Dec): change format - "POV: your phone gets a glow-up" or "Case of the day" with ONE big case in frame 1
+  (the girls lineup opens with a mostly white frame - thumbnail looked empty in TT Studio).
+
 ## 2026-12-23 (run 17:23)
 - TikTok 7 days: 1.6K views (-62.7 %), 28 likes, 1 comment, 0 shares, 8 profile views. Last 5 videos all 233-264 views.
   IG: 3 followers, 37 posts, latest reels 149-309. YouTube: Google identity confirmation still blocks Studio (6th day).

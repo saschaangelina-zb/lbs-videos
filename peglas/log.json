@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-23.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-24.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -834,6 +834,18 @@
     "tiktok": "2026-12-24 13:42 posted (Alle)",
     "instagram": "2026-12-24 ~13:50 posted (reel)",
     "youtube": "failed - Google identity confirmation still required"
+   },
+   "stats": {
+    "tt": {
+     "views": 237,
+     "likes": 3,
+     "comments": 0
+    },
+    "ig": {
+     "views": 2
+    },
+    "yt": null,
+    "as_of": "2026-12-24 17:30 (~4h)"
    }
   },
   {
@@ -855,6 +867,30 @@
     "change_views_pct": -62.7
    },
    "note": "No Peglas post on 22 or 23 Dec (ad-mode vs routine-prompt conflict unresolved). YouTube Studio still asks for Google identity confirmation (6th day). IG 37 posts, 3 followers. No new comments visible in TikTok Studio."
+  },
+  {
+   "date": "2026-12-24",
+   "time": "17:35",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": null,
+    "instagram": 3,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 1400,
+    "profile_views": 8,
+    "likes": 16,
+    "comments": 1,
+    "shares": 0,
+    "change_views_pct": -64.7
+   },
+   "shopify_since_2026-12-22": {
+    "orders": 0,
+    "sessions": 2
+   },
+   "note": "Today's ad already posted on TT+IG at 13:42 (chat). No second post. YouTube Studio still asks for Google identity confirmation (7th day). IG ad reel only 2 views after ~4h."
   }
  ]
 }
