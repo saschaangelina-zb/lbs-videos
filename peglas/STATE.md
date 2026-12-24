@@ -2,11 +2,12 @@
 
 Peglas (peglas.com) is Sascha's pixel-character brand. Platforms: TikTok **@peglas5**, Instagram **_peglas_**, YouTube channel **Peglas** – every daily video goes to all three.
 Goal right now: make the **characters loved** (followers, comments, people recognising running gags).
-Sales come later – do NOT advertise phone cases. A case may appear only incidentally (e.g. in a selfie). EXCEPTION: AD MODE below (22 Dec 2026 – 1 Jan 2027) overrides this; the scheduled task prompt was updated accordingly on 23 Dec.
+Sales come later – do NOT advertise phone cases. A case may appear only incidentally (e.g. in a selfie). EXCEPTION: AD MODE below (22 Dec 2026 – 4 Jan 2027) overrides this; the scheduled task prompt was updated accordingly on 23 Dec.
 Claude runs this account: decides content, analyses, improves. Sascha checks in now and then.
 
-## !!! AD MODE 22 Dec 2026 - 1 Jan 2027 (Sascha's decision, 22 Dec) !!!
-Sascha wants pure advertising until 1 Jan 2027 (still ONE post per platform per day - Sascha agreed on 22 Dec that 2 posts/day hurt reach) for the cases, NO entertainment content, no paid budget (organic only).
+## !!! AD MODE 22 Dec 2026 - 4 Jan 2027 (extended on 24 Dec) (Sascha's decision, 22 Dec) !!!
+Sascha (24 Dec): if this ad phase does not work, he will stop the Peglas project. Post reliably every day, honest verdict on 4 Jan.
+Sascha wants pure advertising until 4 Jan 2027 incl. (still ONE post per platform per day - Sascha agreed on 22 Dec that 2 posts/day hurt reach) for the cases, NO entertainment content, no paid budget (organic only).
 This overrides "do NOT advertise phone cases" and the content rules below for this period.
 - Every daily video is an ad built from assets/cases/<key>.png (the real case mockups). Never edit the case/sprite files.
 - Look: white background + checker bands in the character colour (same as the case itself). Short: 10-14 s.
@@ -17,8 +18,8 @@ This overrides "do NOT advertise phone cases" and the content rules below for th
 - End card always: "peglas.com". Caption: short, capitalized, CTA "Link in bio" / "peglas.com", 3-5 hashtags
   (#phonecase #pixelart #iphonecase #peglas + one trend tag).
 - Track daily in log.json: views, likes, profile views, link-in-bio clicks if visible, and Shopify orders/sessions
-  (Shopify connector) since 22 Dec. Success = at least 3-5 orders by 1 Jan. Report the totals in the Sunday report
-  and a final verdict on 1 Jan 2027 (continue / stop / change).
+  (Shopify connector) since 22 Dec. Success = at least 3-5 orders by 4 Jan. Report the totals in the Sunday report
+  and a final verdict on 4 Jan 2027 (continue / stop / change).
 - YouTube: still needs Sascha's Google identity confirmation - remind him in the report until it works.
 
 ## The cast (10 characters, never redraw or edit the sprite files)
