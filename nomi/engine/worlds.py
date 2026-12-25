@@ -2,7 +2,7 @@
 # Use in a day script right after `exec(src)` of anim.py:
 #     exec(open(os.path.join(HERE, "worlds.py")).read()); set_world("bedroom")
 # and inside the per-frame loop call `world_tick(t)` (falling snow, floating bubbles, twinkling lights).
-# Worlds: night (original), bedroom, snow, kitchen, bath, meadow.  Nomi stands at the origin on z = 0.
+# Worlds: night (original), bedroom, snow, kitchen, bath, meadow, crystal (Nomi's underground home).  Nomi stands at the origin on z = 0.
 import bpy, math, random
 from mathutils import Vector
 
@@ -283,7 +283,91 @@ def w_meadow():
     bpy.ops.object.light_add(type="SUN", rotation=(math.radians(50), 0, math.radians(-35))); s = _obj()
     s.data.energy = 3.0; s.data.color = (1.0, 0.95, 0.85); s.data.angle = math.radians(8); s.visible_glossy = False
 
-WORLDS = {"night": w_night, "bedroom": w_bedroom, "snow": w_snow, "kitchen": w_kitchen, "bath": w_bath, "meadow": w_meadow}
+CRYSTAL_FRIENDS = []      # the other Nomis of the crystal world (empties; day scripts may animate them)
+
+def _mini_nomi(x, y, s, col, gem, seed, z=0.0):
+    """A simple background Nomi in another colour (own primitives; our Nomi stays untouched)."""
+    root_ = bpy.data.objects.new(f"friend{seed}", None); bpy.context.scene.collection.objects.link(root_)
+    body = _m(f"fbody{seed}", col, rough=0.35, sss=0.4, sss_col=col, emit=col, emit_s=0.45)
+    earm = _m(f"fear{seed}", tuple(min(1, c*1.08) for c in col), rough=0.6, emit=col, emit_s=0.35)
+    eye = _m(f"feye{seed}", (0.06, 0.03, 0.14), rough=0.1)
+    hl = _m(f"fhl{seed}", (1, 1, 1), emit=(1, 1, 1), emit_s=3)
+    gm = _m(f"fgem{seed}", gem, rough=0.2, emit=gem, emit_s=3)
+    blush = _m(f"fblush{seed}", (1.0, 0.55, 0.7), rough=0.6)
+    parts = [_prim("uv_sphere", (0, 0, 0.62), body, scale=(1.0, 0.9, 0.85), radius=0.72, segments=32, ring_count=16, sm=1)]
+    for sx in (-1, 1):
+        parts.append(_prim("uv_sphere", (sx*0.42, 0.05, 1.2), earm, scale=(0.75, 0.55, 1.3), rot=(0.1, sx*0.55, 0), radius=0.24, segments=20, ring_count=10, sm=1))
+        parts.append(_prim("uv_sphere", (sx*0.27, -0.6, 0.72), eye, scale=(0.8, 0.5, 1.0), radius=0.13, segments=20, ring_count=10, sm=1))
+        parts.append(_prim("uv_sphere", (sx*0.24, -0.68, 0.78), hl, radius=0.035, segments=10, ring_count=6))
+        parts.append(_prim("uv_sphere", (sx*0.47, -0.55, 0.55), blush, scale=(1, 0.4, 0.6), radius=0.07, segments=12, ring_count=6))
+        parts.append(_prim("uv_sphere", (sx*0.5, -0.25, -0.0), body, scale=(1.0, 1.0, 0.6), radius=0.16, segments=16, ring_count=8, sm=1))
+    parts.append(_prim("ico_sphere", (0, -0.62, 1.02), gm, scale=(1, 0.5, 1.2), radius=0.07, subdivisions=1))
+    for o in parts: o.parent = root_
+    root_.location = (x, y, z); root_.scale = (s, s, s)
+    CRYSTAL_FRIENDS.append(root_)
+    return root_
+
+def w_crystal():
+    """Nomi's home underground: a glowing crystal cave, glow mushrooms, floating light motes, many Nomis in other colours."""
+    _clear()
+    def rock(nt, b):
+        tc = nt.nodes.new("ShaderNodeTexCoord"); nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 2.5
+        nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+        r = _ramp(nt, nz.outputs["Fac"], (0.07, 0.04, 0.14), (0.16, 0.10, 0.28), 0.35, 0.7); nt.links.new(r.outputs["Color"], b.inputs["Base Color"])
+        b.inputs["Roughness"].default_value = 0.45
+        bm = nt.nodes.new("ShaderNodeBump"); nz2 = nt.nodes.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = 14
+        nt.links.new(tc.outputs["Object"], nz2.inputs["Vector"]); nt.links.new(nz2.outputs["Fac"], bm.inputs["Height"])
+        bm.inputs["Strength"].default_value = 0.4; nt.links.new(bm.outputs["Normal"], b.inputs["Normal"])
+    rk = _nodes_mat("caverock", rock); _floor(rk)
+    # cave walls: big lumpy rocks around the back and sides
+    rnd = random.Random(31)
+    for (x, y, sx, sz) in [(-5.2, 4.5, 2.4, 3.8), (5.3, 4.8, 2.6, 4.0), (-3.0, 10.5, 3.5, 5.0), (3.2, 10.8, 3.8, 5.2), (0, 13, 6, 6.5), (-5.6, 0.5, 1.6, 2.6), (5.6, 0.6, 1.6, 2.6)]:
+        _prim("ico_sphere", (x, y, sz*0.35), rk, scale=(sx, sx*0.8, sz), subdivisions=3, sm=1)
+    # crystal clusters (glowing)
+    cols = [(0.05, 0.85, 0.75), (0.55, 0.15, 1.0), (1.0, 0.2, 0.6), (0.2, 0.45, 1.0)]
+    cms = [_m(f"crystal{i}", c, rough=0.08, emit=c, emit_s=2.5) for i, c in enumerate(cols)]
+    glow = []
+    for (x, y, sc_) in [(-1.9, 0.6, 1.0), (2.0, 1.0, 1.2), (-2.6, 2.4, 1.4), (2.7, 2.6, 1.3), (-1.2, 4.2, 1.6), (1.0, 4.8, 1.5), (-3.2, 5.6, 1.8), (3.4, 6.0, 1.8), (-1.6, -0.9, 0.6), (1.6, -0.8, 0.7)]:
+        m = rnd.choice(cms)
+        for k in range(rnd.randint(3, 5)):
+            h = sc_*rnd.uniform(0.45, 1.0); r = sc_*rnd.uniform(0.08, 0.14)
+            tilt = (rnd.uniform(-0.5, 0.5), rnd.uniform(-0.5, 0.5), 0)
+            o = _prim("cone", (x + rnd.uniform(-0.2, 0.2)*sc_, y + rnd.uniform(-0.15, 0.15)*sc_, h*0.45), m, rot=tilt, vertices=6, radius1=r, radius2=r*0.15, depth=h)
+            glow.append(o)
+        if y > 1.5: _point((x, y - 0.6, 0.8*sc_), 6*sc_, m.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value[:3], 0.6)
+    _twinkle(glow, 2.5, 0.35, 1.6)
+    # glow mushrooms
+    stem = _m("mstem", (0.85, 0.85, 0.95), rough=0.6)
+    caps = [_m("mcap0", (0.3, 0.95, 0.8), emit=(0.3, 0.95, 0.8), emit_s=3), _m("mcap1", (1.0, 0.6, 0.9), emit=(1.0, 0.6, 0.9), emit_s=3)]
+    for i in range(14):
+        x = rnd.uniform(-3.0, 3.0); y = rnd.uniform(-1.6, 3.5)
+        if abs(x) < 1.3 and y < 1.2: continue
+        s = rnd.uniform(0.6, 1.2)
+        _prim("cylinder", (x, y, 0.08*s), stem, scale=(0.03*s, 0.03*s, 0.08*s))
+        _prim("uv_sphere", (x, y, 0.17*s), rnd.choice(caps), scale=(0.12*s, 0.12*s, 0.06*s), segments=16, ring_count=8, sm=1)
+    # the other Nomis, hopping in the background
+    friends = [(-1.5, 5.0, 0.6, (0.35, 0.95, 0.7), (1.0, 0.55, 0.8), 1.1), (1.6, 5.4, 0.62, (1.0, 0.62, 0.4), (0.5, 0.8, 1.0), 1.4),
+               (-0.75, 7.6, 0.6, (0.45, 0.65, 1.0), (1.0, 0.9, 0.5), 2.3), (2.2, 2.6, 0.48, (1.0, 0.55, 0.78), (0.4, 1.0, 0.9), 0.0),
+               (-2.2, 2.4, 0.48, (0.98, 0.9, 0.5), (0.75, 0.45, 1.0), 0.0)]
+    for (x, y, s, c, g, z) in friends:                 # rock ledges for the friends in the back
+        if z > 0: _prim("ico_sphere", (x, y + 0.25, z*0.45), rk, scale=(0.8, 0.65, z*0.55), subdivisions=2, sm=1)
+    fr = [_mini_nomi(x, y, s, c, g, i, z) for i, (x, y, s, c, g, z) in enumerate(friends)]
+    ph = [rnd.uniform(0, 6.28) for _ in fr]; sp = [rnd.uniform(2.4, 3.4) for _ in fr]
+    base = [o.location.copy() for o in fr]; s0 = [o.scale.x for o in fr]
+    def hop(t):
+        for o, b, p, w, s in zip(fr, base, ph, sp, s0):
+            u = (t*w/(2*math.pi) + p) % 1.0
+            h = max(0.0, math.sin(u*2*math.pi))
+            o.location = (b.x + 0.06*math.sin(t*0.7 + p), b.y, b.z + 0.35*s*h)
+            sq = 0.12*max(0.0, -math.sin(u*2*math.pi))
+            o.scale = (s*(1 + sq), s*(1 + sq), s*(1 - sq + 0.05*h))
+    WORLD_TICKS.append(hop)
+    # floating light motes (rise slowly)
+    _falling(40, [(0.6, 1.0, 0.95), (0.85, 0.6, 1.0), (1.0, 0.75, 0.9)], (0.012, 0.03), (-3.2, 3.2, 0.6, 5, -0.2, 4.5), -0.25, seed=41, emit_s=6)
+    _sky((0.05, 0.03, 0.10), (0.10, 0.06, 0.20), 0.3, 0.0, 0.6)
+    _area((-2, -4, 5), (0, 0, 0.8), 4, 160, (0.8, 0.75, 1.0))          # soft key so Nomi reads (no glossy reflection)
+
+WORLDS = {"night": w_night, "bedroom": w_bedroom, "snow": w_snow, "kitchen": w_kitchen, "bath": w_bath, "meadow": w_meadow, "crystal": w_crystal}
 
 WORLD_LENS = {"night": 50}          # wider shot in the sets so the world reads (Nomi stays the star)
 
