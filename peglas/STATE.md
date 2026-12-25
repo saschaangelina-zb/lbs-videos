@@ -20,7 +20,8 @@ This overrides "do NOT advertise phone cases" and the content rules below for th
 - Track daily in log.json: views, likes, profile views, link-in-bio clicks if visible, and Shopify orders/sessions
   (Shopify connector) since 22 Dec. Success = at least 3-5 orders by 4 Jan. Report the totals in the Sunday report
   and a final verdict on 4 Jan 2027 (continue / stop / change).
-- YouTube: still needs Sascha's Google identity confirmation - remind him in the report until it works.
+- YouTube: identity confirmation solved (works again since 25 Dec) - post every ad there too (strongest platform).
+- Ads so far: 24 Dec find your case (girls), 25 Dec POV glow-up (mixed). Next: Case of the day (one character), boys edition, Tag your bestie.
 
 ## The cast (10 characters, never redraw or edit the sprite files)
 Girls

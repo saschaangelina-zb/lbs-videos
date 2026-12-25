@@ -1,5 +1,18 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-25 (run 17:23)
+- YouTube Studio works again (Google identity confirmation solved) -> today's ad went to all three platforms for the first time.
+  YT 28 days: 16.4K views, 30 subscribers (+7); old Shorts still bring views (Maddie 1289, Mateo 1071) -> YT is the best ad channel.
+- Ad 'find your case' (24 Dec) after ~28 h: TikTok 242 / 3 likes, Instagram only 12 views (IG plateau was ~150-220) -> IG seems to
+  hold back reels with a sales caption/link CTA, or the mostly white first frame flopped. Watch today's reel to tell which.
+- TikTok 7 days: 1.1K views (-66.9 %), 11 likes, 1 comment, 0 shares, 7 profile views.
+- Shopify since 22 Dec: 0 orders, 2 sessions (case price CHF 19.90). Still nothing driven to the shop.
+- Made "POV: your phone gets a glow-up" (Sasha, Kenzo, Sienna, Enzo): frame 1 = Before (plain grey phone) / After (Sasha case),
+  then 4 glow-ups with a flash, character hops out, end card 'Which glow-up is yours?' + peglas.com.
+  Hypothesis: a before/after thumbnail with a big colourful case beats the white lineup frame; compare with 242 TT / 12 IG.
+- Tech: in the YouTube upload dialog a second Escape closes the dialog (video stays as draft, title/description kept) -
+  reopen via Shorts -> 'Entwurf bearbeiten'. Press Escape only once, right after typing a hashtag.
+
 ## 2026-12-24 (run 17:23)
 - Today's ad (find your case, girls) was already posted on TikTok + Instagram at 13:42 from the chat -> no second post today.
   YouTube Studio still blocked by the Google identity confirmation (7th day).
