@@ -93,3 +93,10 @@
 - TikTok 7 days: 1.4K views (+128 %), 8 profile views, 40 likes, 1 comment, 1 share (first share in weeks), 97.5 % For You.
 - YouTube day 14: 5 views after ~21 h, but 290 % avg view percentage, 1 like and a comment "nomi got a home now??" – a viewer noticed the new world right away. Channel: 20 views in 48 h, 28 days 7,445, 12.6 watch hours, 10 subscribers. Still no Shorts-feed push since day 9 (six Shorts).
 - Experiment day 15: proven sleepy formula (day 4: nod off, jolt twice, melt into a blob) + callback props (pink knit hat from day 7 drops on her head in the first 0.4 s, present from day 13 drops in while she sleeps) in the new bedroom world – answers the "got a home now?" comment ("Nomi's room"). Christmas Eve timing; question "Did YOU stay up for Santa?". Start of the "Good night from Nomi" bedroom ritual.
+
+## 2026-12-25 (after day 15; Christmas Day)
+- TikTok day 15 (waiting for Santa, first bedroom video) 85 views / 2 likes after ~21 h; day 14 (kitchen) stays at 73. The two new-world videos sit clearly below the 227–254 plateau of days 9–13 (all violet night stage or snow). Christmas Eve/Day are low-scroll days too, so not conclusive yet – but the first non-night worlds have not helped TikTok so far.
+- TikTok 7 days: 1.4K views (+114.6 %), 6 profile views, 35 likes, 1 comment, 1 share.
+- YouTube: day 15 6 views, day 14 6 views (each 1 comment), no Shorts-feed push since day 9 (seven Shorts). Leaders unchanged: hug 1,243, hat 1,239, snowman 1,045.
+- New YT comment on day 15: "I need a nomi plushie" – first merch wish (for Sascha: plushie/sticker demand signal; decision is his).
+- Experiment day 16: first video in the SNOW world (closest to the winning snowman/snowball look of days 9–10, which had the best TikTok plateau) + proven rule of three with fails (flake on the nose – cross-eyed, flake on the ear – flick, shuffle + GULP "Got one!!") + new escalation beat "BRAIN FREEZE!" (shiver lines, ears straight up) and sweet "…Worth it." Opening frame: mouth open with tiny tongue looking up at a big snowflake. Question "Do YOU catch snowflakes too?". Tests whether the snowy look brings TikTok back to the ~250 plateau.

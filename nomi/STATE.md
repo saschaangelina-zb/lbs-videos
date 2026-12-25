@@ -43,6 +43,8 @@ Nomi should become a lovable mascot: every video shows Nomi doing something SWEE
 
 - Day 015 (2026-12-24, bedroom): waiting for Santa – knit hat (day 7) drops on her head ('Waiting for Santa…'), nods off/jolts 'I'm up!' / 'Still up!!', melts asleep (z's, dream bubbles to the left), present (day 13 build) drops on the rug at (1.28,-0.75) *jingle*: 'Merry Christmas, Nomi.' (8.5 s, engine/day015_*.py). Hat parented to root (follows nods); ~23 s/frame in the bedroom world.
 
+- Day 016 (2026-12-25, snow): catching snowflakes – tongue out, flake 1 on her nose (cross-eyed) '…Nose.', flake 2 on her right ear (flick) '…Ear.', shuffle to x -0.32 'This one!', flake 3 into the open mouth *gulp* 'Got one!!', BRAIN FREEZE (shiver lines in compose, ears up), '…Worth it.' (8.5 s, engine/day016_*.py). Flakes = day-2 build via make_flake(scale); keep them unrotated around x (rotation x 90° makes them edge-on = white line). Ear tip = earR local (0.24,-0.2,0.52). Open mouth r 0.11 + pink tongue sphere. ~18 s/frame (2 procs) in the snow world.
+
 ## Posting-Zeit
 18:30 Europe/Zurich (start, re-evaluate after day 5).
 - Day 013 (2026-12-22): the present – gift box drops into her arms ('A present!'), shake 1 'Is it… a cookie?', shake 2 at her ear '…A BIG cookie?!', reads the tag, holds it out to the camera: 'It's for YOU!' – lid pops off (BOING), heart burst, 'Merry Christmas!' (8.5 s, engine/day013_*.py). Gift = own cubes (box/lid/ribbons, torus bow, tag) under an empty 'gift' with child empty 'lidE'; hold at (0,-1.25,0.28) scale 1.25 keeps the mouth visible; offer pos (0,-2.6,0.42) – higher covers her eyes. Render ~30–40 s/frame today → start rendering by 15:30 at the latest.
