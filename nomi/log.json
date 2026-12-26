@@ -1053,6 +1053,60 @@
    "youtube": "2026-12-25 18:30"
   },
   "experiment": "First snow-world video (look closest to the days 9–10 TikTok plateau); proven rule of three with fails (nose, ear, gulp) + new escalation beat BRAIN FREEZE + sweet '…Worth it.'; opening frame mouth open with tiny tongue; title without 'Nomi' opener; 8.5 s; TikTok AI label on",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-26 15:25",
+    "tiktok": {
+     "views": 79,
+     "likes": 0,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 5,
+     "comments": 0
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": "1.4K (+886, +159.4 %)",
+      "profile_views": 5,
+      "likes": 37,
+      "comments": 1,
+      "shares": 1,
+      "for_you": "97.3 %"
+     }
+    },
+    "others_tiktok": {
+     "day15": 86,
+     "day14": 73,
+     "day13": 254,
+     "day12": 227
+    },
+    "others_youtube": {
+     "day15": 9,
+     "day14": 9,
+     "day13": 10,
+     "day12": 11,
+     "day9": 1045,
+     "day7": 1239,
+     "day6": 1243
+    },
+    "comments_new": []
+   }
+  ]
+ },
+ {
+  "day": 17,
+  "date": "2026-12-26",
+  "world": "crystal",
+  "idea": "How Nomi came to our world · Part 1 (crystal cave, story arc): Nomi at home among other coloured Nomis; a crystal drops into her arms, crunch, crunch, CRUNCH; her teal diamond GLOWS ('Crystal snack = GLOW!', happy hop); a bright light falls slowly from the cave ceiling ('…Huh?'), she follows it with big eyes, ears up ('What's THAT?!'), leans toward it – 'To be continued…'",
+  "caption": "Part 1: Nomi's home is a glowing crystal cave… until a mysterious light falls from the sky. Should Nomi follow the light? #nomi #cutecreature #kawaii #fyp",
+  "title": "How Nomi Came to Our World – Part 1 #shorts",
+  "experiment": "First story/series episode with cliffhanger instead of a standalone gag; new crystal-cave world with 5 other Nomis; crystal snack -> diamond glow as recurring trait; hook = crystal drop < 0.5 s; 'Part 1' in title; question about following the light; 8.5 s; TikTok AI label on",
+  "scheduled_for": {
+   "tiktok": "2026-12-26 18:30",
+   "youtube": "2026-12-26 18:30"
+  },
   "status": "scheduled",
   "stats": []
  }
