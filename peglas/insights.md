@@ -1,5 +1,13 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-26 (run 17:23, ad phase day 5)
+- Ad format comparison after ~24-48 h: "POV glow-up" (big real case + before/after in frame 1) IG 123 / YT 935 (73 % avg view, rank 4/10) / TT 236
+  vs. "Find your case" (mostly white first frame, small cases) IG 12 / TT 242. -> Big real case in frame 1 wins off TikTok. TikTok stays in the ~240 pool for both.
+- Shopify since 22 Dec: 0 orders, 4 sessions (was 2). TikTok 7 d: 1.4K views, 9 profile views. Link clicks not visible.
+- Today: "Case of the day: Skye" (one character, big case in frame 1, 3 reasons, end card). Hypothesis: one big case + a known character
+  (Skye best on IG/YT) gets more YT/IG views than a 4-character ad. Next: boys edition (Mateo/Kenzo case of the day), Tag your bestie.
+- Tech: in YouTube's upload dialog, Escape after typing the title CLOSES the dialog (saved as draft) - click elsewhere instead, reopen via Shorts -> Entwurf bearbeiten.
+
 ## 2026-12-25 (run 17:23)
 - YouTube Studio works again (Google identity confirmation solved) -> today's ad went to all three platforms for the first time.
   YT 28 days: 16.4K views, 30 subscribers (+7); old Shorts still bring views (Maddie 1289, Mateo 1071) -> YT is the best ad channel.

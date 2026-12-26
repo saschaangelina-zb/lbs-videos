@@ -949,6 +949,72 @@
     "instagram": "posted",
     "youtube": "posted"
    }
+  },
+  {
+   "date": "2026-12-26",
+   "time": "17:35",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": null,
+    "instagram": 3,
+    "youtube": 30
+   },
+   "tiktok_7d": {
+    "views": 1400,
+    "profile_views": 9,
+    "likes": 13,
+    "comments": 1,
+    "shares": 0,
+    "change_views_pct": -48.8
+   },
+   "youtube_28d": {
+    "views": 17114,
+    "watch_hours": 27.7,
+    "subscribers": 30
+   },
+   "per_video": {
+    "ad_glow_up_mixed": {
+     "tiktok": 236,
+     "instagram": 123,
+     "youtube": 935,
+     "yt_avg_view_pct": 73.2,
+     "yt_likes": 3
+    },
+    "ad_find_your_case_girls": {
+     "tiktok": 242,
+     "instagram": 12
+    }
+   },
+   "shopify_since_2026-12-22": {
+    "orders": 0,
+    "sessions": 4
+   },
+   "note": "Glow-up (big real case in frame 1) beat find-your-case on IG (123 vs 12); YT 935 in 24h = rank 4/10. TikTok still in the ~240 test pool. TikTok search terms: Peglas 40%, pixel characters website, capinha de celular pix art."
+  },
+  {
+   "date": "2026-12-26",
+   "time": "17:27",
+   "slug": "ad_case_of_the_day_skye",
+   "script": "archive/peglas_2026-12-26_ad_case_of_the_day.py",
+   "video": "videos/peglas_2026-12-26.mp4",
+   "characters": [
+    "skye"
+   ],
+   "scene": "white + checker bands (case look)",
+   "format": "AD: Case of the day (one character): real case big in frame 1, Skye hops out, 3 personality reasons as pills, end card 'Is this your case?' + peglas.com",
+   "series": "ad phase",
+   "caption": "Case of the day: Skye. Loves new outfits, big shades only, always 5 min away. Is this your case? Link in bio. #phonecase #pixelart #iphonecase #peglas #caseoftheday",
+   "youtube_title": "Case of the day: Skye #shorts",
+   "experiment": "Single character + big case in frame 1 (vs. 4 characters in glow-up); Skye is strongest on IG/YT",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-26",
+    "time": "17:27-17:50",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "posted"
+   }
   }
  ]
 }
