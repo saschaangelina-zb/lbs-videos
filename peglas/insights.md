@@ -1,5 +1,14 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-27 (run 17:23, ad phase day 6)
+- Posted "Tag your bestie" (3 girl duos, two real cases big side by side in frame 1, number comment + tag CTA) on TikTok, IG Reel, YouTube Short.
+- Ads after 24-72 h: glow-up still best (YT 1102, IG 123, TT 236). Case of the day Skye: YT 295 but 211 % avg view duration (rewatched), IG 28, TT 250.
+  Find your case: TT 243, IG 12. -> Before/after + several characters reaches most people; single character gets rewatched but small reach.
+- TikTok 7 d: 1.4K views (-41 %), 6 profile views, 13 likes, 1 comment, 0 shares. All ads stuck in the ~240 test pool.
+- YouTube 28 d: 17.7K views, 30 subscribers. IG 3 followers.
+- Shopify since 22 Dec: 0 orders, 6 sessions. Honest status: ads bring almost no visits to peglas.com yet (target 3-5 orders by 4 Jan).
+- Next: another before/after (glow-up boys edition, Kenzo/Jaylen/Blaze/Mateo) since that format reaches most; then "Name a better phone case".
+
 ## 2026-12-26 (run 17:23, ad phase day 5)
 - Ad format comparison after ~24-48 h: "POV glow-up" (big real case + before/after in frame 1) IG 123 / YT 935 (73 % avg view, rank 4/10) / TT 236
   vs. "Find your case" (mostly white first frame, small cases) IG 12 / TT 242. -> Big real case in frame 1 wins off TikTok. TikTok stays in the ~240 pool for both.
