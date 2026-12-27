@@ -1107,6 +1107,76 @@
    "tiktok": "2026-12-26 18:30",
    "youtube": "2026-12-26 18:30"
   },
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-27 15:25",
+    "tiktok": {
+     "views": 74,
+     "likes": 2,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 4,
+     "likes": 1,
+     "comments": 1,
+     "avg_view_pct": "243 %"
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": "1.3K (+548, +76.4 %)",
+      "profile_views": 6,
+      "likes": 33,
+      "comments": 1,
+      "shares": 1,
+      "for_you": "97.8 %",
+      "followers": 8,
+      "net_followers": -1
+     },
+     "youtube": {
+      "views_48h": 19,
+      "views_28d": 7483,
+      "watch_hours_28d": 12.7,
+      "subscribers": 10
+     }
+    },
+    "others_tiktok": {
+     "day16": 79,
+     "day15": 86,
+     "day14": 73,
+     "day13": 254,
+     "day12": 227,
+     "day11": 233
+    },
+    "others_youtube": {
+     "day16": 5,
+     "day15": 10,
+     "day14": 9,
+     "day13": 10,
+     "day12": 11,
+     "day11": 3,
+     "day10": 6,
+     "day9": 1045
+    },
+    "comments_new": [
+     "YT day 17: 'yes!!' (answer to 'Should Nomi follow the light?')"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 18,
+  "date": "2026-12-27",
+  "world": "crystal",
+  "idea": "How Nomi came to our world · Part 2 (crystal cave, story arc): the light from Part 1 zips away – Nomi hops after it ('Wait!'), higher hop ('Come back!'), it floats to the ceiling crack; wind-up ('One BIG jump…'), mega jump – a beam catches her, she floats and spins (WHOOOSH!) and gets sucked up out of frame (*pop*); two friends hop to the spot and look up ('…Nomi?', '?'); 'To be continued… Where will Nomi land?'",
+  "caption": "Part 2: You said YES… so Nomi followed the light. WHOOSH! Where do you think Nomi will land? #nomi #cutecreature #kawaii #fyp",
+  "title": "How Nomi Came to Our World – Part 2 #shorts",
+  "youtube_id": "RU_pMQtCcY0",
+  "scheduled_for": {
+   "tiktok": "2026-12-27 18:30",
+   "youtube": "2026-12-27 18:30"
+  },
+  "experiment": "Story Part 2 answering the YT comment 'yes!!' ('You said YES…' in caption); action hook (light zips away in 0.2 s, hop at 0.4 s); rule of three (hop, higher hop, BIG jump); beam drawn in compose; friends react at the end; 8.5 s; TikTok AI label on",
   "status": "scheduled",
   "stats": []
  }
