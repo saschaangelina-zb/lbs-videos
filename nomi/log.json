@@ -1177,6 +1177,75 @@
    "youtube": "2026-12-27 18:30"
   },
   "experiment": "Story Part 2 answering the YT comment 'yes!!' ('You said YES…' in caption); action hook (light zips away in 0.2 s, hop at 0.4 s); rule of three (hop, higher hop, BIG jump); beam drawn in compose; friends react at the end; 8.5 s; TikTok AI label on",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-28 15:25",
+    "tiktok": {
+     "views": 82,
+     "likes": 1,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 2,
+     "comments": 0
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": "1.1K (+201, +22.4 %)",
+      "profile_views": 4,
+      "likes": 23,
+      "comments": 1,
+      "shares": 1,
+      "for_you": "97.2 %",
+      "followers": 8,
+      "total_likes": 59
+     },
+     "youtube": {
+      "top_shorts": {
+       "hiccups": 1381,
+       "hug": 1243,
+       "hat": 1239,
+       "snowman": 1045
+      }
+     }
+    },
+    "others_tiktok": {
+     "day17": 75,
+     "day16": 79,
+     "day15": 86,
+     "day14": 73
+    },
+    "others_youtube": {
+     "day17": 4,
+     "day16": 5,
+     "day15": 9,
+     "day14": 9,
+     "day13": 10,
+     "day12": 11
+    },
+    "monday_profiles": {
+     "peglas5": "7 followers / 285 likes",
+     "normville": "4 followers / 70 likes",
+     "lastballstanding4": "account not found",
+     "tinykingdoms44": "account not found"
+    }
+   }
+  ]
+ },
+ {
+  "day": 19,
+  "date": "2026-12-28",
+  "world": "snow",
+  "idea": "How Nomi came to our world · Part 3 (snow world, story finale): the light streaks into a snow pile and Nomi POPS out (*PLOP!*) with a snow cap, dizzy; looks around 'Where… am I?', shakes off the snow 'Brrr!'; a shopping bag drops next to her (*gasp* / 'WHAT is that?!' – the first human, only hinted), an apple rolls to her feet – sparkly eyes, diamond glows '…A crystal?!'; she looks up at the camera and waves: 'Hi! I'm Nomi.' – 'Welcome to our world, Nomi.' / 'What should she discover next?'",
+  "caption": "Part 3: Nomi landed in OUR world… and met her first human! What should Nomi discover next? #nomi #cutecreature #kawaii #fyp",
+  "title": "How Nomi Came to Our World – Part 3 #shorts",
+  "youtube_id": "up3I-ddEeqE",
+  "scheduled_for": {
+   "tiktok": "2026-12-28 18:30",
+   "youtube": "2026-12-28 18:30"
+  },
+  "experiment": "Series finale + start of 'Nomi in the human world': pop-out hook < 0.4 s, human hinted (bag drop, *gasp*, 'WHAT is that?!'), apple mistaken for a crystal (diamond glow callback), 'Hi! I'm Nomi.' callback to day 1, open question to collect viewer wishes; snow world; 8.5 s; TikTok AI label on",
   "status": "scheduled",
   "stats": []
  }
