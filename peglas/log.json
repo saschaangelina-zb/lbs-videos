@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-25.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-28.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -1085,6 +1085,79 @@
    "posted": {
     "date": "2026-12-27",
     "time": "17:30-17:50",
+    "tiktok": "posted",
+    "instagram": "posted",
+    "youtube": "posted"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "time": "17:24",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": null,
+    "instagram": 3,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 1300,
+    "profile_views": 6,
+    "likes": 11,
+    "comments": 1,
+    "shares": 0,
+    "change_views_pct": -46.9
+   },
+   "per_video": {
+    "ad_tag_your_bestie_girls": {
+     "tiktok": 256,
+     "tt_likes": 2,
+     "instagram": 27,
+     "youtube": 922
+    },
+    "ad_case_of_the_day_skye": {
+     "tiktok": 250,
+     "instagram": 28,
+     "youtube": 287
+    },
+    "ad_glow_up_mixed": {
+     "tiktok": 236,
+     "instagram": 123,
+     "youtube": 1112
+    },
+    "ad_find_your_case_girls": {
+     "tiktok": 243,
+     "instagram": 12
+    }
+   },
+   "shopify_since_2026-12-22": {
+    "orders": 0,
+    "sessions": null
+   },
+   "note": "Tag your bestie: YT 922 in 24h (2nd best ad), IG only 27, TT 256. TikTok search: Peglas 40%, pixel characters website, capinha de celular pix art. 0 orders since 22 Dec (sessions not re-read today)."
+  },
+  {
+   "date": "2026-12-28",
+   "time": "17:26",
+   "slug": "ad_glow_up_boys",
+   "script": "archive/peglas_2026-12-28_ad_glow_up_boys.py",
+   "video": "videos/peglas_2026-12-28.mp4",
+   "characters": [
+    "kenzo",
+    "jaylen",
+    "blaze",
+    "mateo"
+   ],
+   "scene": "white + checker bands (case look)",
+   "format": "AD: POV glow-up BOYS edition - frame 1 Before (grey phone) / After (Kenzo case), 4 glow-ups, end card 'Which one is your type?' + peglas.com",
+   "series": "ad phase",
+   "caption": "POV: His phone gets a glow-up. Which one is your type? Link in bio. #phonecase #pixelart #iphonecase #peglas #glowup",
+   "youtube_title": "POV: His phone gets a glow-up #shorts",
+   "experiment": "Repeat best ad format (before/after) with boys + 'your type' question (worked for entertainment) - does glow-up reach hold?",
+   "status": "posted",
+   "posted": {
+    "date": "2026-12-28",
+    "time": "17:26-17:45",
     "tiktok": "posted",
     "instagram": "posted",
     "youtube": "posted"

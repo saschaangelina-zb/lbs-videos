@@ -1,5 +1,12 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-28 (run 17:23, ad phase day 7)
+- Posted "POV: His phone gets a glow-up" (boys edition: Kenzo, Jaylen, Blaze, Mateo; before/after frame 1, end card 'Which one is your type?') on TikTok, IG Reel, YouTube Short.
+- Tag your bestie after 24 h: YT 922 (2nd best ad after glow-up 1112), IG 27, TT 256 / 2 likes. YouTube keeps carrying the ads; IG only took off for the glow-up (123).
+- TikTok 7 d: 1.3K views (-47 %), 6 profile views, 11 likes, 1 comment, 0 shares. Still stuck in the ~250 pool.
+- Shopify since 22 Dec: 0 orders. Honest: 1 week of ads, ~2.5K YT views on ads, no sale yet.
+- Next: "Name a better phone case" (one big case + challenge text), case of the day Mateo/Kenzo; consider glow-up girls part 2 if boys glow-up beats ~900 on YT.
+
 ## 2026-12-27 (run 17:23, ad phase day 6)
 - Posted "Tag your bestie" (3 girl duos, two real cases big side by side in frame 1, number comment + tag CTA) on TikTok, IG Reel, YouTube Short.
 - Ads after 24-72 h: glow-up still best (YT 1102, IG 123, TT 236). Case of the day Skye: YT 295 but 211 % avg view duration (rewatched), IG 28, TT 250.
