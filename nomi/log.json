@@ -1246,7 +1246,56 @@
    "youtube": "2026-12-28 18:30"
   },
   "experiment": "Series finale + start of 'Nomi in the human world': pop-out hook < 0.4 s, human hinted (bag drop, *gasp*, 'WHAT is that?!'), apple mistaken for a crystal (diamond glow callback), 'Hi! I'm Nomi.' callback to day 1, open question to collect viewer wishes; snow world; 8.5 s; TikTok AI label on",
+  "status": "posted",
+  "stats": [
+   {
+    "checked": "2026-12-29 15:20",
+    "tiktok": {
+     "views": 76,
+     "likes": 0,
+     "comments": 0
+    },
+    "youtube": {
+     "views": 0,
+     "comments": 0
+    },
+    "channel": {
+     "tiktok_7d": {
+      "views": "951 (-93, -8.9 %)",
+      "profile_views": "3 (-70 %)",
+      "likes": "14 (-60 %)",
+      "comments": 1,
+      "shares": 1,
+      "followers": 8,
+      "net_followers": -1
+     },
+     "youtube": {
+      "recent_shorts": {
+       "part3": 0,
+       "part2": 4,
+       "part1": 5,
+       "snowflakes": 5,
+       "santa": 9
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "day": 20,
+  "date": "2026-12-29",
+  "world": "kitchen",
+  "idea": "Nomi in the human world: her first lemon. A lemon slice drops into her arms ('A yellow crystal?!'), CHOMP – SOUR!!! (>< squeezed eyes, pucker mouth, scrunch, ears up + tremble, shiver lines, juice drops), suspicious look '…Not a crystal.', looks at the viewer '…One more bite.', CHOMP – SOOOUR!!! (jitter hops), melts happy: '…I love it!'",
+  "caption": "Nomi thought a lemon was a crystal… SOUR!!! But she wants more. What should Nomi taste next? #nomi #cutecreature #kawaii #fyp",
+  "title": "Nomi's First Lemon… SOUR!!! #shorts",
+  "experiment": "Back to a standalone physical gag (like the first-week hits) inside the new 'human world' frame: food mistaken for a crystal, extreme reaction face (new >< squeezed eyes) in the first 1.2 s, rule of two + twist ending ('I love it!'), no 'Part N'; 8.5 s; kitchen world; TikTok AI label on",
+  "scheduled_for": {
+   "tiktok": "2026-12-29 18:30",
+   "youtube": "2026-12-29 18:30"
+  },
   "status": "scheduled",
-  "stats": []
+  "stats": [],
+  "youtube_id": "bqAL5vecW2o"
  }
 ]
