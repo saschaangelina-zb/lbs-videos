@@ -21,7 +21,7 @@ This overrides "do NOT advertise phone cases" and the content rules below for th
   (Shopify connector) since 22 Dec. Success = at least 3-5 orders by 4 Jan. Report the totals in the Sunday report
   and a final verdict on 4 Jan 2027 (continue / stop / change).
 - YouTube: identity confirmation solved (works again since 25 Dec) - post every ad there too (strongest platform).
-- Ads so far: 24 Dec find your case (girls), 25 Dec POV glow-up (mixed), 26 Dec case of the day Skye (script takes key: skye/mateo/sasha reasons), 27 Dec tag your bestie (3 girl duos), 28 Dec glow-up boys edition (script archive/peglas_2026-12-28_ad_glow_up_boys.py).
+- Ads so far: 24 Dec find your case (girls), 25 Dec POV glow-up (mixed), 26 Dec case of the day Skye (script takes key: skye/mateo/sasha reasons), 27 Dec tag your bestie (3 girl duos), 28 Dec glow-up boys edition (script archive/peglas_2026-12-28_ad_glow_up_boys.py), 29 Dec name a better phone case (PENDING - Chrome offline, post first next run).
   Learning: big real case in frame 1 wins (IG 123 vs 12). Glow-up (before/after) reaches most (YT 1.1K). Tag your bestie YT 922. Next: Name a better phone case, case of the day Mateo/Kenzo.
 
 ## The cast (10 characters, never redraw or edit the sprite files)

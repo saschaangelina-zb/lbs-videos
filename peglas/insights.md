@@ -1,5 +1,12 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-29 (run 17:23, ad phase day 8)
+- Built "Name a better phone case" (frame 1 one big Mateo case + challenge + clock, fast carousel of the other 9 cases, end card all 10 + peglas.com).
+  NOT posted: the Peglas Chrome disconnected during the TikTok upload and was not back after 11 min -> status pending, video sent to Sascha.
+- TikTok 7 d: 1.4K views (-34 %), 4 profile views, 11 likes, 1 comment, 0 shares. Glow-up boys 248 / 3 likes - every ad still ~240-256 on TikTok.
+  Search terms show case intent: Arabic "pixel art phone case" 20 %, "capinha de celular pix art" 20 %. IG/YT not read today.
+- Shopify since 22 Dec: 0 orders, 8 sessions. One week left; the 3-5 order target looks very unlikely without a change.
+
 ## 2026-12-28 (run 17:23, ad phase day 7)
 - Posted "POV: His phone gets a glow-up" (boys edition: Kenzo, Jaylen, Blaze, Mateo; before/after frame 1, end card 'Which one is your type?') on TikTok, IG Reel, YouTube Short.
 - Tag your bestie after 24 h: YT 922 (2nd best ad after glow-up 1112), IG 27, TT 256 / 2 likes. YouTube keeps carrying the ads; IG only took off for the glow-up (123).

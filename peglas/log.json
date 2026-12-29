@@ -1162,6 +1162,81 @@
     "instagram": "posted",
     "youtube": "posted"
    }
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:40",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "followers": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+   },
+   "tiktok_7d": {
+    "views": 1400,
+    "profile_views": 4,
+    "likes": 11,
+    "comments": 1,
+    "shares": 0,
+    "change_views_pct": -34.3
+   },
+   "per_video": {
+    "ad_glow_up_boys": {
+     "tiktok": 248,
+     "tt_likes": 3
+    },
+    "ad_tag_your_bestie_girls": {
+     "tiktok": 256
+    },
+    "ad_case_of_the_day_skye": {
+     "tiktok": 250
+    },
+    "ad_glow_up_mixed": {
+     "tiktok": 236
+    },
+    "ad_find_your_case_girls": {
+     "tiktok": 243
+    }
+   },
+   "shopify_since_2026-12-22": {
+    "orders": 0,
+    "sessions": 8
+   },
+   "note": "Only TikTok read (Chrome disconnected before IG/YT). TikTok search terms: Peglas 40%, Arabic 'pixel art phone case' 20%, capinha de celular pix art 20%."
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:25",
+   "slug": "ad_name_a_better_case",
+   "script": "archive/peglas_2026-12-29_ad_name_a_better_case.py",
+   "video": "videos/peglas_2026-12-29.mp4",
+   "characters": [
+    "mateo",
+    "sasha",
+    "kenzo",
+    "skye",
+    "enzo",
+    "ivy",
+    "jaylen",
+    "sienna",
+    "blaze",
+    "maddie"
+   ],
+   "scene": "white + checker bands (case look)",
+   "format": "AD: Name a better phone case - frame 1 ONE big Mateo case + 'Name a better phone case' + clock 'I will wait.', fast carousel of the other 9 cases (0.72 s each, character pops in, 'Still waiting...'), end card all 10 cases 'You cannot. Which one is you?' + peglas.com",
+   "series": "ad phase",
+   "caption": "Name a better phone case. I will wait. Which one is you? Link in bio. #phonecase #pixelart #iphonecase #peglas #caseoftheday",
+   "youtube_title": "Name a better phone case #shorts",
+   "experiment": "Challenge hook + all 10 cases fast (shows the full range, rewatch-friendly) vs. before/after glow-up",
+   "status": "pending",
+   "posted": {
+    "date": null,
+    "tiktok": "failed",
+    "instagram": "failed",
+    "youtube": "failed"
+   },
+   "note": "Chrome (bda6f24c) disconnected during the TikTok upload (file_upload failed, page hung), not back after 11 min. Video sent to Sascha. Next run: check TikTok drafts + all three profiles first (Sascha may have posted it -> posted_by_sascha), else post this first."
   }
  ]
 }
