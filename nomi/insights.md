@@ -124,3 +124,7 @@
 - YouTube day 19: 0 views after ~21 h (Part 2 4, Part 1 5, snowflakes 5, Santa 9). Eleven Shorts without a Shorts-feed push since day 9; YouTube is effectively stalled for new uploads.
 - Likes per view fell from ~2–3 % (first week) to ~0–1 % in the series. Hypothesis: story episodes need context, cold viewers in the For You feed do not get the payoff; the first-week hits were self-contained physical gags with a clear reaction face.
 - Experiment day 20: back to a self-contained gag in the "human world" frame – Nomi's first lemon (mistaken for a crystal), extreme SOUR face with new >< squeezed eyes within 1.2 s, rule of two + twist ending "…I love it!", question "What should Nomi taste next?". Compare likes/view with days 17–19.
+
+## 2026-12-30 (day 21; no analysis)
+- Chrome 'Browser 3' was not connected the whole afternoon (only Browser 1, which is off-limits), so no TikTok/YouTube stats could be read and day 21 could not be posted automatically. Video sent to Sascha with caption/title for manual upload.
+- Experiment day 21: first video in the bath world (very bright pastel look – opposite of the violet night stage of the first-week hits); keeps the day-20 structure (mistaken crystal, POP reaction < 1.5 s, rule of two, sweet twist 'Bubble hat!') + 'arms too short' running gag. Question 'What should Nomi try next?'. Compare with day 20 (lemon) once stats are readable.
