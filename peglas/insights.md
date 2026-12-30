@@ -1,5 +1,10 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-30 (run 17:23, ad phase day 9)
+- Peglas Chrome (bda6f24c) not connected for the 2nd day (rechecked after 10 min) -> no post, no platform stats. Pending "Name a better phone case" sent to Sascha again.
+- Built no new ad: the pending one is posted first next run (only 1 post/platform/day, so a backlog would not help).
+- Shopify since 22 Dec: 0 orders, 8 sessions (unchanged). Two lost posting days in the last week of the ad phase weaken the 4 Jan verdict.
+
 ## 2026-12-29 (run 17:23, ad phase day 8)
 - Built "Name a better phone case" (frame 1 one big Mateo case + challenge + clock, fast carousel of the other 9 cases, end card all 10 + peglas.com).
   NOT posted: the Peglas Chrome disconnected during the TikTok upload and was not back after 11 min -> status pending, video sent to Sascha.
