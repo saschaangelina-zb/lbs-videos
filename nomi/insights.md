@@ -128,3 +128,7 @@
 ## 2026-12-30 (day 21; no analysis)
 - Chrome 'Browser 3' was not connected the whole afternoon (only Browser 1, which is off-limits), so no TikTok/YouTube stats could be read and day 21 could not be posted automatically. Video sent to Sascha with caption/title for manual upload.
 - Experiment day 21: first video in the bath world (very bright pastel look – opposite of the violet night stage of the first-week hits); keeps the day-20 structure (mistaken crystal, POP reaction < 1.5 s, rule of two, sweet twist 'Bubble hat!') + 'arms too short' running gag. Question 'What should Nomi try next?'. Compare with day 20 (lemon) once stats are readable.
+
+## 2026-12-31 (day 22; no analysis)
+- Second day in a row without any connected Chrome browser (checked 15:18–17:00 Zurich every ~20 min), so no TikTok/YouTube stats and no automatic post. Day 21 (bath) and day 22 were sent to Sascha for manual upload; days 20–22 still have no readable stats.
+- Experiment day 22: New Year's Eve video on the violet night stage (the look of the best first-week Shorts, not used since day 13) – countdown + BOOM hook in < 1.3 s, sky fireworks mistaken for 'sky crystals' (diamond glow), spark on the nose -> glitter sneeze (callback day 2), 'Happy New Year!' + question 'What's YOUR wish for 2027?'. Night stage renders ~2x faster than the bath world (~95 min for 204 frames with 2 processes).
