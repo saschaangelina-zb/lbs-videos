@@ -1,5 +1,9 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2026-12-31 (run 17:23, ad phase day 10)
+- No browser connected at all (rechecked after 10 min) -> 3rd day without a post or platform stats. Pending "Name a better phone case" sent to Sascha again.
+- Shopify since 22 Dec: 0 orders, 9 sessions (+1). Only 4 ad days left; with 3 lost days the 4 Jan verdict rests on 6 posted ads.
+
 ## 2026-12-30 (run 17:23, ad phase day 9)
 - Peglas Chrome (bda6f24c) not connected for the 2nd day (rechecked after 10 min) -> no post, no platform stats. Pending "Name a better phone case" sent to Sascha again.
 - Built no new ad: the pending one is posted first next run (only 1 post/platform/day, so a backlog would not help).
