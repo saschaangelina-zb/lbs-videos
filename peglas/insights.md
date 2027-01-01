@@ -1,5 +1,9 @@
 # Peglas – insights & experiments (newest on top)
 
+## 2027-01-01 (run 17:23, ad phase day 11)
+- No browser connected at all (rechecked after 10 min) -> 4th day in a row without a post or platform stats. Pending "Name a better phone case" sent to Sascha again.
+- Shopify since 22 Dec: 0 orders, 10 sessions (+1). Only 3 ad days left; the 4 Jan verdict will rest on 6 posted ads (22-28 Dec).
+
 ## 2026-12-31 (run 17:23, ad phase day 10)
 - No browser connected at all (rechecked after 10 min) -> 3rd day without a post or platform stats. Pending "Name a better phone case" sent to Sascha again.
 - Shopify since 22 Dec: 0 orders, 9 sessions (+1). Only 4 ad days left; with 3 lost days the 4 Jan verdict rests on 6 posted ads.

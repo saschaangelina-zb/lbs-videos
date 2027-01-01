@@ -1,6 +1,6 @@
 {
  "account": "@peglas5",
- "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2026-12-31.",
+ "note": "Stats per platform (tt=TikTok, ig=Instagram, yt=YouTube), last update 2027-01-01.",
  "entries": [
   {
    "date": "2026-11-25",
@@ -1236,7 +1236,7 @@
     "instagram": "failed",
     "youtube": "failed"
    },
-   "note": "Chrome (bda6f24c) disconnected during the TikTok upload (file_upload failed, page hung), not back after 11 min. Video sent to Sascha. Next run: check TikTok drafts + all three profiles first (Sascha may have posted it -> posted_by_sascha), else post this first. | 30 Dec: Chrome offline again, not posted, sent to Sascha again."
+   "note": "Chrome (bda6f24c) disconnected during the TikTok upload (file_upload failed, page hung), not back after 11 min. Video sent to Sascha. Next run: check TikTok drafts + all three profiles first (Sascha may have posted it -> posted_by_sascha), else post this first. | 30 Dec: Chrome offline again, not posted, sent to Sascha again. | 1 Jan: no browser connected, not posted, sent to Sascha again (4th day)."
   },
   {
    "date": "2026-12-30",
@@ -1259,6 +1259,17 @@
     "sessions": 9
    },
    "note": "Peglas Chrome (bda6f24c) not connected (no browser at all), rechecked after 10 min. No platform stats, no post. Pending ad_name_a_better_case still unposted, sent to Sascha again (3rd day)."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "17:35",
+   "slug": "account_snapshot",
+   "status": "analysis",
+   "shopify_since_2026-12-22": {
+    "orders": 0,
+    "sessions": 10
+   },
+   "note": "No browser connected at all (rechecked after 10 min). No platform stats, no post. Pending ad_name_a_better_case sent to Sascha again (4th day)."
   }
  ]
 }
